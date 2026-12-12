@@ -400,6 +400,10 @@ All files in this repository, organized by period, category, and type. Existing 
 
 - [jacky-liang-global-vigils-map-12-11-poster.jpg](posters/12-11/jacky-liang-global-vigils-map-12-11-poster.jpg)
 
+**文档 Documents**
+
+- [jacky-liang-governor-event-attachments.pdf](documents/12-11/jacky-liang-governor-event-attachments.pdf)
+
 ### 12-12 · National Jacky Liang Day | 全国梁杰才纪念日
 
 **海报 Posters (JPG)**
