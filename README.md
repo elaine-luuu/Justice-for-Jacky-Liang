@@ -42,7 +42,8 @@ Justice-for-Jacky-Liang/
 │   ├── 12-10/  (4)
 │   ├── 12-11/  (2)
 │   └── 12-12/  (1)    全球游行建议
-└── 原始素材包/  (24)
+├── 原始素材包/  (33)   原始素材
+└── source code-posters/  (4)   海报制作源码 (Python + LaTeX)
 ```
 
 ---
@@ -498,7 +499,7 @@ All files in this repository, organized by period, category, and type. Files liv
 - [jacky-liang-global-vigils-portrait-live-map-poster.jpg](posters/12-12/jacky-liang-global-vigils-portrait-live-map-poster.jpg)
 - [jacky-liang-global-vigils-ny-combined-poster.jpg](posters/12-12/jacky-liang-global-vigils-ny-combined-poster.jpg)
 - [jacky-liang-global-vigils-ny-combined-portrait.jpg](posters/12-12/jacky-liang-global-vigils-ny-combined-portrait.jpg)
-- [jacky-liang-global-vigils-ny-combined-portrait.tex](posters/12-12/jacky-liang-global-vigils-ny-combined-portrait.tex) — LaTeX source (open source, MIT; compile with XeLaTeX)
+- [source code-posters/](source%20code-posters/) — 海报制作源码 (Python + LaTeX, open source)
 
 **视频 Videos**
 
