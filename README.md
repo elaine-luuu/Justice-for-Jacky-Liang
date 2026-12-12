@@ -26,7 +26,7 @@ Justice-for-Jacky-Liang/
 │   ├── 12-09/  (4)
 │   ├── 12-10/  (2)
 │   ├── 12-11/  (2)
-│   ├── 12-12/  (10)   全球悼念集会
+│   ├── 12-12/  (11)   全球悼念集会
 │   └── general/ (2)    通用 + 仓库二维码
 ├── videos/             视频
 │   ├── 12-05/  (2)     演讲视频+字幕
@@ -97,6 +97,17 @@ Justice for Jacky. Safety for All.
 - Location 地点：44th Street & Fort Hamilton Parkway, Brooklyn, NY 11219
 
 ![Brooklyn Community Vigil Poster](posters/12-12/brooklyn-community-vigil-dec12-poster.jpg)
+
+### Times Square Billboard | 时代广场大屏
+
+**SAFE WAY HOME — 24-Hour Billboard Tribute 24小时公益纪念投放**
+Everyone deserves to come home safely.
+
+- Date & Time 投放时间：December 12, 2026 · All Day（纽约当地时间全天）
+- Location 投放地点：7th Avenue & West 41st Street, above Yard House（纽约第七大道与西41街交汇处，Yard House 餐厅上方）
+
+![Times Square Safe Way Home Billboard](posters/12-12/times-square-safe-way-home-billboard-dec12.jpg)
+
 
 
 ---
@@ -480,6 +491,7 @@ All files in this repository, organized by period, category, and type. Files liv
 - [dec12-fundraising-appeal-icec.jpg](posters/12-12/dec12-fundraising-appeal-icec.jpg)
 - [national-jacky-liang-day-dec12-new-york-icec-bcra.jpg](posters/12-12/national-jacky-liang-day-dec12-new-york-icec-bcra.jpg)
 - [brooklyn-community-vigil-dec12-poster.jpg](posters/12-12/brooklyn-community-vigil-dec12-poster.jpg)
+- [times-square-safe-way-home-billboard-dec12.jpg](posters/12-12/times-square-safe-way-home-billboard-dec12.jpg)
 
 **视频 Videos**
 
