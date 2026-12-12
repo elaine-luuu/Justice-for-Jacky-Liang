@@ -34,7 +34,18 @@ rows=[
 # QR size = navy footer height / phi = 500/1.618 = 309; thirds: each column 360 wide
 for i,(url,octo,zh,en,link) in enumerate(rows):
     cx=int(W*(i+0.5)/3)
-    qr=make_qr(url,334,octocat=octo)  # 3 QR areas = navy box area / phi
+    qr=make_qr(url,334,octocat=octo).convert('RGB')  # 3 QR areas = navy box area / phi
+    # Cosette print texture: color wash + black hatching, still scannable
+    tint=[(190,60,50),(60,70,150),(150,90,40)][i]
+    px=qr.load()
+    for yy in range(qr.height):
+        for xx in range(qr.width):
+            r,g,b=px[xx,yy]
+            if r>200:
+                f=xx/qr.width
+                px[xx,yy]=(int(250-30*f),int(246-40*f),int(238-20*f))
+            elif r<80:
+                px[xx,yy]=tint if (xx*7+yy*13)%23==0 else (25,22,20)
     out.paste(qr,(cx-167,fy+20))
     d.text((cx,fy+396),zh,font=F(40),fill=(255,255,255),anchor="mm")
     d.text((cx,fy+440),en,font=F(28,False),fill=(230,230,230),anchor="mm")
