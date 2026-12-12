@@ -1,0 +1,21 @@
+% Les Miserables Cosette reference poster -- XeLaTeX, MIT
+% Requires: IMFellEnglish font, Noto Serif CJK SC, les-miserables-cosette-reference.jpg
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\usepackage{tikz}
+\setmainfont{IM Fell English}
+\setCJKmainfont{Noto Serif CJK SC}
+\definecolor{cream}{RGB}{250,246,238}
+\definecolor{bronze}{RGB}{122,95,55}
+\begin{document}
+\begin{tikzpicture}[x=1pt,y=1pt]
+  \fill[cream] (0,0) rectangle (1080,1620);
+  \node at (540,1556) {\fontsize{30}{36}\selectfont REFERENCE · 参考};
+  \node[bronze] at (540,1450) {\fontsize{110}{120}\selectfont Les Misérables};
+  \node[bronze] at (540,1358) {\fontsize{64}{72}\selectfont Cosette · 珂赛特};
+  \node[inner sep=0] at (540,820) {\includegraphics[width=880pt]{les-miserables-cosette-reference.jpg}};
+  \draw[line width=6pt] (100,340) rectangle (980,1300);
+  \node at (540,250) {\fontsize{34}{40}\selectfont 版画线条 · 黑框 · 米白底 · 青铜色旧印字体};
+\end{tikzpicture}
+\end{document}
