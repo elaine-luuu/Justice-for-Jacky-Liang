@@ -15,6 +15,25 @@ Our goals are to honor the victim, support his family, advocate for accountabili
 
 ---
 
+## 🌍 Global Tracker | 全球活动追踪
+
+**147 events · 126 cities or areas** across North America and Europe (as of December 12, 2026, 1:37 AM ET; continuously updated).
+
+- December 12 (Saturday): **119 gatherings**
+- December 13 (Sunday): **15 gatherings**
+- Coverage: memorial events from December 9 to December 20, local times
+
+Live map, schedules, venues, and organizer announcements: https://houniaohome.com/tracker/jacky-liang/
+
+**147 场活动 · 126 个城市或地区**（北美及欧洲，截至 2026 年 12 月 12 日凌晨 1:37 美东时间，持续更新）。12 月 12 日周六 119 场集会，12 月 13 日周日 15 场集会，统计 12 月 9 日至 20 日的悼念集会。实时地图、时间、地点与组织者公告见上方链接。来源：北美候鸟社区 HouniaoHome。
+
+Share photos, videos, and media coverage via the tracker page, or share Google Doc files with houniaohome@gmail.com.
+
+欢迎各地分享和上传现场照片、视频及媒体报道；Google Doc 文件分享时，请将 houniaohome@gmail.com 设置为共享人。
+
+
+---
+
 ## 📂 Repository Directory | 海报及资源目录
 
 ```
@@ -362,7 +381,7 @@ Justice for Jacky Liang — Posters & Community Resources
 
 Maintained by Elaine Lu and community contributors.
 
-Last updated: December 11, 2026.
+Last updated: December 12, 2026.
 
 ---
 
@@ -426,6 +445,7 @@ All files in this repository, organized by period, category, and type. Existing 
 **文档 Documents**
 
 - [national-jacky-liang-day-dec12-new-york-announcement.md](national-jacky-liang-day-dec12-new-york-announcement.md)
+- [global-march-guidelines-houniaohome-12-12.md](documents/12-12/global-march-guidelines-houniaohome-12-12.md)
 
 **打印版 Print PDFs**
 
