@@ -34,11 +34,11 @@ rows=[
 # QR size = navy footer height / phi = 500/1.618 = 309; thirds: each column 360 wide
 for i,(url,octo,zh,en,link) in enumerate(rows):
     cx=int(W*(i+0.5)/3)
-    qr=make_qr(url,309,octocat=octo)
-    out.paste(qr,(cx-154,fy+28))
-    d.text((cx,fy+382),zh,font=F(40),fill=(255,255,255),anchor="mm")
-    d.text((cx,fy+430),en,font=F(28,False),fill=(230,230,230),anchor="mm")
-    d.text((cx,fy+470),link,font=F(20,False),fill=BRONZE,anchor="mm")
+    qr=make_qr(url,334,octocat=octo)  # 3 QR areas = navy box area / phi
+    out.paste(qr,(cx-167,fy+20))
+    d.text((cx,fy+396),zh,font=F(40),fill=(255,255,255),anchor="mm")
+    d.text((cx,fy+440),en,font=F(28,False),fill=(230,230,230),anchor="mm")
+    d.text((cx,fy+476),link,font=F(20,False),fill=BRONZE,anchor="mm")
 for x in (W//3, 2*W//3):
     d.line([x,fy+28,x,fy+478],fill=(60,85,110),width=2)
 out.save('jacky-liang-global-vigils-ny-combined-portrait.jpg',quality=92)
