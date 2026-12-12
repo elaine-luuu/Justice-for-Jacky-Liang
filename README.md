@@ -15,6 +15,38 @@ Our goals are to honor the victim, support his family, advocate for accountabili
 
 ---
 
+## 📂 Directory Tree | 目录树
+
+```
+Justice-for-Jacky-Liang/
+├── README.md
+├── posters/            海报
+│   ├── 12-05/  (1)     12-05 集会
+│   ├── 12-08/  (7)
+│   ├── 12-09/  (4)
+│   ├── 12-10/  (2)
+│   ├── 12-11/  (2)
+│   ├── 12-12/  (8)    全球悼念集会
+│   └── general/ (2)    通用 + 仓库二维码
+├── videos/             视频
+│   ├── 12-05/  (2)     演讲视频+字幕
+│   ├── 12-09/  (2)
+│   ├── 12-10/  (1)
+│   └── 12-11/  (1)
+├── photos/             照片
+│   ├── 12-05/  (2)
+│   └── 12-09/  (2)
+├── documents/          文件/打印版
+│   ├── 12-08/  (13)
+│   ├── 12-09/  (3)
+│   ├── 12-10/  (4)
+│   ├── 12-11/  (2)
+│   └── 12-12/  (1)    全球游行建议
+└── 原始素材包/  (24)
+```
+
+---
+
 ## 🌍 Global Tracker | 全球活动追踪
 
 **147 events · 126 cities or areas** across North America and Europe (as of December 12, 2026, 1:37 AM ET; continuously updated).
@@ -34,34 +66,6 @@ Share photos, videos, and media coverage via the tracker page, or share Google D
 
 ---
 
-## 📂 Repository Directory | 海报及资源目录
-
-```
-Justice-for-Jacky-Liang-Posters/
-│
-├── README.md
-│
-├── 01-Regional-Rallies/
-│   ├── New-York/
-│   ├── San-Francisco-Bay-Area/
-│   └── Other-Regions/
-│
-├── 02-NYC-Candlelight-Vigil/
-│
-├── 03-Stop-Asian-Hate/
-│
-├── 04-Asian-Lives-Matter/
-│
-├── 05-Petitions/
-│
-├── 06-Government-and-Judicial-Action/
-│
-└── 07-Case-Tracking/
-```
-
-Directory structure proposed for organizing the existing poster collection. File locations should be updated to match the actual repository.
-
----
 
 ## 📍 01. Regional Rally Posters | 各地区声援集会
 
@@ -387,31 +391,31 @@ Last updated: December 12, 2026.
 
 ## 🗂️ File Index | 文件索引（按时期 / 种类 / 类型）
 
-All files in this repository, organized by period, category, and type. Existing file locations are unchanged so that shared links and poster QR codes keep working; new files go into folders named by specific date, such as `posters/12-12/`, `documents/12-11/`, or `videos/12-05/`.
+All files in this repository, organized by period, category, and type. Files live in folders named by type and specific date, such as `posters/12-12/`, `documents/12-11/`, or `videos/12-05/`; 12-05 rally materials are grouped separately under `12-05/` folders.
 
-本索引按时期、种类、类型整理仓库全部文件。现有文件位置保持不变，以确保已分享的链接和海报二维码继续有效；新文件统一放入按具体日期命名的文件夹，如 `posters/12-12/`、`documents/12-11/`、`videos/12-05/`。
+本索引按时期、种类、类型整理仓库全部文件。文件按类型与具体日期归入文件夹，如 `posters/12-12/`、`documents/12-11/`、`videos/12-05/`；12-05 集会素材单独归类于 `12-05/` 文件夹。
 
 ### 12-05 · City Hall Rally | 12月5日市政厅集会
 
 **视频 Videos**
 
-- [dec5-city-hall-rally-speech-banner-qr.mp4](dec5-city-hall-rally-speech-banner-qr.mp4)
-- [dec5-city-hall-rally-speech-subtitles.srt](dec5-city-hall-rally-speech-subtitles.srt)
+- [dec5-city-hall-rally-speech-banner-qr.mp4](videos/12-05/dec5-city-hall-rally-speech-banner-qr.mp4)
+- [dec5-city-hall-rally-speech-subtitles.srt](videos/12-05/dec5-city-hall-rally-speech-subtitles.srt)
 
 **海报与照片 Posters & Photos**
 
-- [dec5-rally-city-hall-crowd.jpg](dec5-rally-city-hall-crowd.jpg)
-- [dec5-rally-city-hall-reject-silence.jpg](dec5-rally-city-hall-reject-silence.jpg)
-- [uca-no-more-silence-dec5-rally-march.jpg](uca-no-more-silence-dec5-rally-march.jpg)
+- [dec5-rally-city-hall-crowd.jpg](photos/12-05/dec5-rally-city-hall-crowd.jpg)
+- [dec5-rally-city-hall-reject-silence.jpg](photos/12-05/dec5-rally-city-hall-reject-silence.jpg)
+- [uca-no-more-silence-dec5-rally-march.jpg](posters/12-05/uca-no-more-silence-dec5-rally-march.jpg)
 
 ### 12-09–12-10 · Court Hearing & Town Halls | 庭审与镇民会
 
 **海报 Posters**
 
-- [court-hearing-poster-dec10.jpg](court-hearing-poster-dec10.jpg)
-- [dec10-mom-i-just-wanna-go-home-safe-justice-for-jacky-liang-poster.jpg](dec10-mom-i-just-wanna-go-home-safe-justice-for-jacky-liang-poster.jpg)
-- [public-safety-town-hall-poster-dec9.jpg](public-safety-town-hall-poster-dec9.jpg)
-- [susan-zhuang-town-hall-facebook-dec9.jpg](susan-zhuang-town-hall-facebook-dec9.jpg)
+- [court-hearing-poster-dec10.jpg](posters/12-09/court-hearing-poster-dec10.jpg)
+- [dec10-mom-i-just-wanna-go-home-safe-justice-for-jacky-liang-poster.jpg](posters/12-11/dec10-mom-i-just-wanna-go-home-safe-justice-for-jacky-liang-poster.jpg)
+- [public-safety-town-hall-poster-dec9.jpg](posters/12-08/public-safety-town-hall-poster-dec9.jpg)
+- [susan-zhuang-town-hall-facebook-dec9.jpg](documents/12-08/susan-zhuang-town-hall-facebook-dec9.jpg)
 
 ### 12-11 · Global Vigils Map | 全球守夜活动地图
 
@@ -427,115 +431,118 @@ All files in this repository, organized by period, category, and type. Existing 
 
 **海报 Posters (JPG)**
 
-- [national-jacky-liang-day-dec12-new-york.jpg](national-jacky-liang-day-dec12-new-york.jpg)
-- [national-jacky-liang-day-dec12-new-york-march-route-poster.jpg](national-jacky-liang-day-dec12-new-york-march-route-poster.jpg)
-- [national-jacky-liang-day-dec12-nyc-rally-map.jpg](national-jacky-liang-day-dec12-nyc-rally-map.jpg)
-- [national-jacky-liang-day-dec12-nyc-rally-poster.jpg](national-jacky-liang-day-dec12-nyc-rally-poster.jpg)
-- [uca-national-jacky-liang-day-dec12.jpg](uca-national-jacky-liang-day-dec12.jpg)
+- [national-jacky-liang-day-dec12-new-york.jpg](posters/12-09/national-jacky-liang-day-dec12-new-york.jpg)
+- [national-jacky-liang-day-dec12-new-york-march-route-poster.jpg](posters/12-10/national-jacky-liang-day-dec12-new-york-march-route-poster.jpg)
+- [national-jacky-liang-day-dec12-nyc-rally-map.jpg](posters/12-09/national-jacky-liang-day-dec12-nyc-rally-map.jpg)
+- [national-jacky-liang-day-dec12-nyc-rally-poster.jpg](posters/12-09/national-jacky-liang-day-dec12-nyc-rally-poster.jpg)
+- [uca-national-jacky-liang-day-dec12.jpg](posters/12-08/uca-national-jacky-liang-day-dec12.jpg)
 - [hochul-open-invitation-dec12-rally.jpg](posters/12-12/hochul-open-invitation-dec12-rally.jpg)
 - [jacky-liang-global-vigils-portrait-qr-poster.jpg](posters/12-12/jacky-liang-global-vigils-portrait-qr-poster.jpg)
 - [jacky-liang-global-vigils-ig-square-qr-poster.jpg](posters/12-12/jacky-liang-global-vigils-ig-square-qr-poster.jpg)
+- [jacky-liang-global-vigils-ig-square-white.jpg](posters/12-12/jacky-liang-global-vigils-ig-square-white.jpg)
+- [jacky-liang-global-vigils-ig-square-red.jpg](posters/12-12/jacky-liang-global-vigils-ig-square-red.jpg)
 - [philadelphia-justice-for-jacky-liang-poster.jpg](posters/12-12/philadelphia-justice-for-jacky-liang-poster.jpg)
 - [sipa-memorial-joint-letters-poster.jpg](posters/12-12/sipa-memorial-joint-letters-poster.jpg)
 - [dec12-fundraising-appeal-icec.jpg](posters/12-12/dec12-fundraising-appeal-icec.jpg)
 
 **视频 Videos**
 
-- [dec10-national-jacky-liang-day-12-12-new-york-video.mp4](dec10-national-jacky-liang-day-12-12-new-york-video.mp4)
-- [new-york-brooklyn-parade-national-jacky-liang-day-12-12-justice-for-jacky-foley-square-city-hall.mp4](new-york-brooklyn-parade-national-jacky-liang-day-12-12-justice-for-jacky-foley-square-city-hall.mp4)
+- [dec10-national-jacky-liang-day-12-12-new-york-video.mp4](videos/12-11/dec10-national-jacky-liang-day-12-12-new-york-video.mp4)
+- [new-york-brooklyn-parade-national-jacky-liang-day-12-12-justice-for-jacky-foley-square-city-hall.mp4](videos/12-10/new-york-brooklyn-parade-national-jacky-liang-day-12-12-justice-for-jacky-foley-square-city-hall.mp4)
 
 **文档 Documents**
 
-- [national-jacky-liang-day-dec12-new-york-announcement.md](national-jacky-liang-day-dec12-new-york-announcement.md)
+- [national-jacky-liang-day-dec12-new-york-announcement.md](documents/12-09/national-jacky-liang-day-dec12-new-york-announcement.md)
 - [global-march-guidelines-houniaohome-12-12.md](documents/12-12/global-march-guidelines-houniaohome-12-12.md)
 
 **打印版 Print PDFs**
 
-- [Jacky-Liang-Letter-Color.pdf](Jacky-Liang-Letter-Color.pdf)
-- [jacky-liang-letter-color-old-enough-to-kill-qr-single-sided.pdf](jacky-liang-letter-color-old-enough-to-kill-qr-single-sided.pdf)
+- [Jacky-Liang-Letter-Color.pdf](documents/12-10/Jacky-Liang-Letter-Color.pdf)
+- [jacky-liang-letter-color-old-enough-to-kill-qr-single-sided.pdf](documents/12-10/jacky-liang-letter-color-old-enough-to-kill-qr-single-sided.pdf)
 
 ### 通用悼念与倡议 | General Memorial & Advocacy
 
 **海报 Posters**
 
-- [poster1-demand-justice.jpg](poster1-demand-justice.jpg)
-- [poster2-chrad.jpg](poster2-chrad.jpg)
-- [poster3-handwritten.jpg](poster3-handwritten.jpg)
-- [poster4-vigil.jpg](poster4-vigil.jpg)
-- [poster5-tea-eggs.jpg](poster5-tea-eggs.jpg)
+- [poster1-demand-justice.jpg](posters/12-08/poster1-demand-justice.jpg)
+- [poster2-chrad.jpg](posters/12-08/poster2-chrad.jpg)
+- [poster3-handwritten.jpg](posters/12-08/poster3-handwritten.jpg)
+- [poster4-vigil.jpg](posters/12-08/poster4-vigil.jpg)
+- [poster5-tea-eggs.jpg](posters/12-08/poster5-tea-eggs.jpg)
 - [old-enough-to-kill-old-enough-to-jail.jpg](posters/general/old-enough-to-kill-old-enough-to-jail.jpg)
+- [github-repo-qr.png](posters/general/github-repo-qr.png)
 
 **照片 Photos**
 
-- [jacky-liang-chef-kitchen-photo.jpg](jacky-liang-chef-kitchen-photo.jpg)
-- [jacky-liang-enping-story-weibo.jpg](jacky-liang-enping-story-weibo.jpg)
+- [jacky-liang-chef-kitchen-photo.jpg](photos/12-09/jacky-liang-chef-kitchen-photo.jpg)
+- [jacky-liang-enping-story-weibo.jpg](photos/12-09/jacky-liang-enping-story-weibo.jpg)
 
 **打印版 Print PDFs / PNG**
 
-- [color_asian-lives-matter-single-letter.pdf](color_asian-lives-matter-single-letter.pdf)
-- [color_vigil-candle-double-letter.pdf](color_vigil-candle-double-letter.pdf)
-- [jacky-liang-bw-photo-letter.pdf](jacky-liang-bw-photo-letter.pdf)
-- [jacky-liang-new-posters-letter.pdf](jacky-liang-new-posters-letter.pdf)
-- [jacky-liang-posters-a4-fullbleed.pdf](jacky-liang-posters-a4-fullbleed.pdf)
-- [jacky-liang-posters-a4-fullbleed-4pages.pdf](jacky-liang-posters-a4-fullbleed-4pages.pdf)
-- [jacky-liang-posters-letter.pdf](jacky-liang-posters-letter.pdf)
-- [jacky-liang-vigil-posters-letter.pdf](jacky-liang-vigil-posters-letter.pdf)
-- [jacky-vigil-poster1-bw-letter.pdf](jacky-vigil-poster1-bw-letter.pdf)
-- [jacky-vigil-poster2-bw-letter.pdf](jacky-vigil-poster2-bw-letter.pdf)
-- [justice-for-jacky-liang-single-sided-color-letter.pdf](justice-for-jacky-liang-single-sided-color-letter.pdf)
-- [old-enough-to-kill-old-enough-to-jail-single-sided-color-letter.pdf](old-enough-to-kill-old-enough-to-jail-single-sided-color-letter.pdf)
-- [old-enough-to-kill-old-enough-to-jail-single-sided-color-letter.png](old-enough-to-kill-old-enough-to-jail-single-sided-color-letter.png)
-- [vigil-black_white-double-letter.pdf](vigil-black_white-double-letter.pdf)
+- [color_asian-lives-matter-single-letter.pdf](documents/12-08/color_asian-lives-matter-single-letter.pdf)
+- [color_vigil-candle-double-letter.pdf](documents/12-08/color_vigil-candle-double-letter.pdf)
+- [jacky-liang-bw-photo-letter.pdf](documents/12-08/jacky-liang-bw-photo-letter.pdf)
+- [jacky-liang-new-posters-letter.pdf](documents/12-08/jacky-liang-new-posters-letter.pdf)
+- [jacky-liang-posters-a4-fullbleed.pdf](documents/12-08/jacky-liang-posters-a4-fullbleed.pdf)
+- [jacky-liang-posters-a4-fullbleed-4pages.pdf](documents/12-08/jacky-liang-posters-a4-fullbleed-4pages.pdf)
+- [jacky-liang-posters-letter.pdf](documents/12-08/jacky-liang-posters-letter.pdf)
+- [jacky-liang-vigil-posters-letter.pdf](documents/12-08/jacky-liang-vigil-posters-letter.pdf)
+- [jacky-vigil-poster1-bw-letter.pdf](documents/12-08/jacky-vigil-poster1-bw-letter.pdf)
+- [jacky-vigil-poster2-bw-letter.pdf](documents/12-08/jacky-vigil-poster2-bw-letter.pdf)
+- [justice-for-jacky-liang-single-sided-color-letter.pdf](documents/12-10/justice-for-jacky-liang-single-sided-color-letter.pdf)
+- [old-enough-to-kill-old-enough-to-jail-single-sided-color-letter.pdf](documents/12-10/old-enough-to-kill-old-enough-to-jail-single-sided-color-letter.pdf)
+- [old-enough-to-kill-old-enough-to-jail-single-sided-color-letter.png](posters/12-10/old-enough-to-kill-old-enough-to-jail-single-sided-color-letter.png)
+- [vigil-black_white-double-letter.pdf](documents/12-08/vigil-black_white-double-letter.pdf)
 
 **文档与声明 Documents & Statements**
 
-- [jacky-liang-cousin-tribute.md](jacky-liang-cousin-tribute.md)
-- [jacky-liang-statement-against-racial-division.md](jacky-liang-statement-against-racial-division.md)
+- [jacky-liang-cousin-tribute.md](documents/12-09/jacky-liang-cousin-tribute.md)
+- [jacky-liang-statement-against-racial-division.md](documents/12-09/jacky-liang-statement-against-racial-division.md)
 - [linkedin-hochul-demand-post-dec11.jpg](documents/12-11/linkedin-hochul-demand-post-dec11.jpg)
 
 **视频 Videos**
 
-- [nail-salon-attack-les-dec2026-subtitled.mp4](nail-salon-attack-les-dec2026-subtitled.mp4)
-- [nail-salon-attack-les-dec2026-subtitles.srt](nail-salon-attack-les-dec2026-subtitles.srt)
+- [nail-salon-attack-les-dec2026-subtitled.mp4](videos/12-09/nail-salon-attack-les-dec2026-subtitled.mp4)
+- [nail-salon-attack-les-dec2026-subtitles.srt](videos/12-09/nail-salon-attack-les-dec2026-subtitles.srt)
 
 **社交媒体截图 Social Screenshots**
 
-- [azealia-banks-x-post-about-case.jpg](azealia-banks-x-post-about-case.jpg)
+- [azealia-banks-x-post-about-case.jpg](documents/12-08/azealia-banks-x-post-about-case.jpg)
 
 ### 原始素材包 | Raw Materials
 
 **肖像与照片 Portraits & Photos**
 
-- [jacky-liang-memorial-portrait.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/jacky-liang-memorial-portrait.jpg)
-- [jacky-liang-portrait-clean.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/jacky-liang-portrait-clean.jpg)
-- [jacky-liang-hospital-42-clean.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/jacky-liang-hospital-42-clean.jpg)
-- [jacky-liang-interview-street-clean.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/jacky-liang-interview-street-clean.jpg)
-- [mother-doorway-alone-clean.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/mother-doorway-alone-clean.jpg)
-- [tea-eggs-bowl.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/tea-eggs-bowl.jpg)
+- [jacky-liang-memorial-portrait.jpg](原始素材包/jacky-liang-memorial-portrait.jpg)
+- [jacky-liang-portrait-clean.jpg](原始素材包/jacky-liang-portrait-clean.jpg)
+- [jacky-liang-hospital-42-clean.jpg](原始素材包/jacky-liang-hospital-42-clean.jpg)
+- [jacky-liang-interview-street-clean.jpg](原始素材包/jacky-liang-interview-street-clean.jpg)
+- [mother-doorway-alone-clean.jpg](原始素材包/mother-doorway-alone-clean.jpg)
+- [tea-eggs-bowl.jpg](原始素材包/tea-eggs-bowl.jpg)
 
 **集会现场 Rally Scenes (Dec 5)**
 
-- [dec5-march-brooklyn-bridge-crowd-1-clean.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/dec5-march-brooklyn-bridge-crowd-1-clean.jpg)
-- [dec5-march-brooklyn-bridge-crowd-2-clean.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/dec5-march-brooklyn-bridge-crowd-2-clean.jpg)
-- [dec5-march-brooklyn-bridge-my-dad-sign-clean.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/dec5-march-brooklyn-bridge-my-dad-sign-clean.jpg)
-- [dec5-march-brooklyn-bridge-punish-clean.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/dec5-march-brooklyn-bridge-punish-clean.jpg)
-- [dec5-march-street-wide-clean.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/dec5-march-street-wide-clean.jpg)
-- [dec5-rally-crowd-fence-clean.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/dec5-rally-crowd-fence-clean.jpg)
-- [elaine-megaphone-no-more-violence-clean.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/elaine-megaphone-no-more-violence-clean.jpg)
-- [elaine-megaphone-rally-close-clean.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/elaine-megaphone-rally-close-clean.jpg)
-- [justice-for-jie-cai-liang-sign-clean.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/justice-for-jie-cai-liang-sign-clean.jpg)
-- [susan-zhuang-speaking-next-liang-clean.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/susan-zhuang-speaking-next-liang-clean.jpg)
-- [susan-zhuang-speaking-we-dont-want-anyone-clean.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/susan-zhuang-speaking-we-dont-want-anyone-clean.jpg)
+- [dec5-march-brooklyn-bridge-crowd-1-clean.jpg](原始素材包/dec5-march-brooklyn-bridge-crowd-1-clean.jpg)
+- [dec5-march-brooklyn-bridge-crowd-2-clean.jpg](原始素材包/dec5-march-brooklyn-bridge-crowd-2-clean.jpg)
+- [dec5-march-brooklyn-bridge-my-dad-sign-clean.jpg](原始素材包/dec5-march-brooklyn-bridge-my-dad-sign-clean.jpg)
+- [dec5-march-brooklyn-bridge-punish-clean.jpg](原始素材包/dec5-march-brooklyn-bridge-punish-clean.jpg)
+- [dec5-march-street-wide-clean.jpg](原始素材包/dec5-march-street-wide-clean.jpg)
+- [dec5-rally-crowd-fence-clean.jpg](原始素材包/dec5-rally-crowd-fence-clean.jpg)
+- [elaine-megaphone-no-more-violence-clean.jpg](原始素材包/elaine-megaphone-no-more-violence-clean.jpg)
+- [elaine-megaphone-rally-close-clean.jpg](原始素材包/elaine-megaphone-rally-close-clean.jpg)
+- [justice-for-jie-cai-liang-sign-clean.jpg](原始素材包/justice-for-jie-cai-liang-sign-clean.jpg)
+- [susan-zhuang-speaking-next-liang-clean.jpg](原始素材包/susan-zhuang-speaking-next-liang-clean.jpg)
+- [susan-zhuang-speaking-we-dont-want-anyone-clean.jpg](原始素材包/susan-zhuang-speaking-we-dont-want-anyone-clean.jpg)
 
 **手写笔记 Handwritten Notes**
 
-- [note-handwritten-gold-2.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/note-handwritten-gold-2.jpg)
-- [note-handwritten-gold-qr.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/note-handwritten-gold-qr.jpg)
-- [note-handwritten-red.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/note-handwritten-red.jpg)
-- [note-handwritten-red-qr-hashtags.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/note-handwritten-red-qr-hashtags.jpg)
-- [story-handwritten-gold-qr.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/story-handwritten-gold-qr.jpg)
+- [note-handwritten-gold-2.jpg](原始素材包/note-handwritten-gold-2.jpg)
+- [note-handwritten-gold-qr.jpg](原始素材包/note-handwritten-gold-qr.jpg)
+- [note-handwritten-red.jpg](原始素材包/note-handwritten-red.jpg)
+- [note-handwritten-red-qr-hashtags.jpg](原始素材包/note-handwritten-red-qr-hashtags.jpg)
+- [story-handwritten-gold-qr.jpg](原始素材包/story-handwritten-gold-qr.jpg)
 
 **海报与截图 Posters & Screenshots**
 
-- [court-hearing-dec10-poster-scales.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/court-hearing-dec10-poster-scales.jpg)
-- [gofundme-story-screenshot.jpg](%E5%8E%9F%E5%A7%8B%E7%B4%A0%E6%9D%90%E5%8C%85/gofundme-story-screenshot.jpg)
+- [court-hearing-dec10-poster-scales.jpg](原始素材包/court-hearing-dec10-poster-scales.jpg)
+- [gofundme-story-screenshot.jpg](原始素材包/gofundme-story-screenshot.jpg)
