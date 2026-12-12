@@ -440,7 +440,6 @@ All files in this repository, organized by period, category, and type. Files liv
 - [jacky-liang-global-vigils-portrait-qr-poster.jpg](posters/12-12/jacky-liang-global-vigils-portrait-qr-poster.jpg)
 - [jacky-liang-global-vigils-ig-square-qr-poster.jpg](posters/12-12/jacky-liang-global-vigils-ig-square-qr-poster.jpg)
 - [jacky-liang-global-vigils-ig-square-white.jpg](posters/12-12/jacky-liang-global-vigils-ig-square-white.jpg)
-- [jacky-liang-global-vigils-ig-square-red.jpg](posters/12-12/jacky-liang-global-vigils-ig-square-red.jpg)
 - [philadelphia-justice-for-jacky-liang-poster.jpg](posters/12-12/philadelphia-justice-for-jacky-liang-poster.jpg)
 - [sipa-memorial-joint-letters-poster.jpg](posters/12-12/sipa-memorial-joint-letters-poster.jpg)
 - [dec12-fundraising-appeal-icec.jpg](posters/12-12/dec12-fundraising-appeal-icec.jpg)
