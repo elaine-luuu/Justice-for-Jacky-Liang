@@ -26,7 +26,7 @@ Justice-for-Jacky-Liang/
 │   ├── 12-09/  (4)
 │   ├── 12-10/  (2)
 │   ├── 12-11/  (2)
-│   ├── 12-12/  (9)    全球悼念集会
+│   ├── 12-12/  (10)   全球悼念集会
 │   └── general/ (2)    通用 + 仓库二维码
 ├── videos/             视频
 │   ├── 12-05/  (2)     演讲视频+字幕
@@ -474,6 +474,7 @@ All files in this repository, organized by period, category, and type. Files liv
 - [jacky-liang-global-vigils-portrait-qr-poster.jpg](posters/12-12/jacky-liang-global-vigils-portrait-qr-poster.jpg)
 - [jacky-liang-global-vigils-ig-square-qr-poster.jpg](posters/12-12/jacky-liang-global-vigils-ig-square-qr-poster.jpg)
 - [jacky-liang-global-vigils-ig-square-white.jpg](posters/12-12/jacky-liang-global-vigils-ig-square-white.jpg)
+- [jacky-liang-global-vigils-ig-square-white-1212.jpg](posters/12-12/jacky-liang-global-vigils-ig-square-white-1212.jpg)
 - [philadelphia-justice-for-jacky-liang-poster.jpg](posters/12-12/philadelphia-justice-for-jacky-liang-poster.jpg)
 - [sipa-memorial-joint-letters-poster.jpg](posters/12-12/sipa-memorial-joint-letters-poster.jpg)
 - [dec12-fundraising-appeal-icec.jpg](posters/12-12/dec12-fundraising-appeal-icec.jpg)
