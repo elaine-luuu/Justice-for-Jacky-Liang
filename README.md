@@ -394,6 +394,12 @@ All files in this repository, organized by period, category, and type. Existing 
 - [public-safety-town-hall-poster-dec9.jpg](public-safety-town-hall-poster-dec9.jpg)
 - [susan-zhuang-town-hall-facebook-dec9.jpg](susan-zhuang-town-hall-facebook-dec9.jpg)
 
+### 12-11 · Global Vigils Map | 全球守夜活动地图
+
+**海报 Posters**
+
+- [jacky-liang-global-vigils-map-12-11-poster.jpg](posters/12-11/jacky-liang-global-vigils-map-12-11-poster.jpg)
+
 ### 12-12 · National Jacky Liang Day | 全国梁杰才纪念日
 
 **海报 Posters (JPG)**
