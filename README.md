@@ -26,7 +26,7 @@ Justice-for-Jacky-Liang/
 │   ├── 12-09/  (4)
 │   ├── 12-10/  (2)
 │   ├── 12-11/  (2)
-│   ├── 12-12/  (11)   全球悼念集会
+│   ├── 12-12/  (12)   全球悼念集会
 │   └── general/ (2)    通用 + 仓库二维码
 ├── videos/             视频
 │   ├── 12-05/  (2)     演讲视频+字幕
@@ -492,6 +492,7 @@ All files in this repository, organized by period, category, and type. Files liv
 - [national-jacky-liang-day-dec12-new-york-icec-bcra.jpg](posters/12-12/national-jacky-liang-day-dec12-new-york-icec-bcra.jpg)
 - [brooklyn-community-vigil-dec12-poster.jpg](posters/12-12/brooklyn-community-vigil-dec12-poster.jpg)
 - [times-square-safe-way-home-billboard-dec12.jpg](posters/12-12/times-square-safe-way-home-billboard-dec12.jpg)
+- [times-square-safe-way-home-billboard-dec12-landscape.jpg](posters/12-12/times-square-safe-way-home-billboard-dec12-landscape.jpg)
 
 **视频 Videos**
 
