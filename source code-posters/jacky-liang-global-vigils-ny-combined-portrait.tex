@@ -1,0 +1,53 @@
+% Justice for Jacky Liang — Global Vigils + New York combined portrait poster
+% Open source (MIT). Compile with XeLaTeX:
+%   xelatex jacky-liang-global-vigils-ny-combined-portrait.tex
+% Requires: tracker map image "tracker-map-1212.jpg" in the same folder
+% (from https://houniaohome.com/tracker/jacky-liang/), a CJK font
+% (Noto Serif CJK SC), and the qrcode package (TeX Live: qrcode).
+\documentclass[11pt]{article}
+\usepackage[paperwidth=108mm,paperheight=184mm,margin=0mm]{geometry}
+\usepackage{xcolor,graphicx,tikz,fontspec,xeCJK,qrcode}
+\setmainfont{TeX Gyre Termes}
+\setCJKmainfont{Noto Serif CJK SC}
+\definecolor{navy}{HTML}{122A43}
+\definecolor{cream}{HTML}{FAF6EE}
+\definecolor{deepred}{HTML}{A5192D}
+\definecolor{bronze}{HTML}{C9B08D}
+\pagestyle{empty}
+\begin{document}
+\noindent\begin{tikzpicture}[x=1mm,y=1mm]
+  % ---- Header (navy) ----
+  \fill[navy] (0,150) rectangle (108,184);
+  \node[bronze] at (54,171) {\fontsize{30}{34}\selectfont Justice for Jacky Liang};
+  \node[bronze] at (54,159) {\fontsize{20}{24}\selectfont Safety for All};
+  % ---- Stats (cream) ----
+  \fill[cream] (0,52) rectangle (108,150);
+  \node[deepred] at (27,140) {\fontsize{34}{38}\selectfont\bfseries 147};
+  \node[gray] at (27,132) {\large 场活动 · events};
+  \node[deepred] at (81,140) {\fontsize{34}{38}\selectfont\bfseries 126};
+  \node[gray] at (81,132) {\large 城市或地区 · cities};
+  \draw[gray!50] (54,128) -- (54,146);
+  % ---- Tracker map ----
+  \node at (54,107) {\includegraphics[width=104mm]{tracker-map-1212.jpg}};
+  % ---- New York schedule ----
+  \node[navy] at (54,84) {\fontsize{14}{17}\selectfont\bfseries 纽约 · New York — 12/12 National Jacky Liang Day};
+  \draw[deepred,line width=0.6mm] (6,80.5) -- (102,80.5);
+  \node[anchor=west] at (7,75) {\textcolor{deepred}{\bfseries 12:00--2:00 PM}\quad Foley Square 集会演讲 · Rally \& chants};
+  \node[anchor=west] at (7,69) {\textcolor{deepred}{\bfseries 2:00 PM}\quad 游行前往市政厅 · March to City Hall};
+  \node[anchor=west] at (7,63) {\textcolor{deepred}{\bfseries At City Hall}\quad 系黄丝带 · Tie yellow ribbons};
+  \node[anchor=west] at (7,57) {\textcolor{deepred}{\bfseries 3:00 PM}\quad 抵达市政厅公园 · Arrive at City Hall Park};
+  % ---- Footer: three QR codes in one row (navy) ----
+  \fill[navy] (0,0) rectangle (108,44);
+  \foreach \x/\url/\zh/\en/\link in {
+    18/https://houniaohome.com/tracker/jacky-liang//扫码看实时地图/Scan for the live map/houniaohome.com/tracker,
+    54/https://github.com/elaine-luuu/Justice-for-Jacky-Liang/扫码看海报素材/Scan for posters \& media/github.com/elaine-luuu,
+    90/https://hayami1-tech.github.io/justice-for-jacky-toolkit//全球集会/Global Assembly/justice-for-jacky-toolkit} {
+    \node[fill=white,inner sep=1.2mm] at (\x,31) {\qrcode[height=22mm]{\url}};
+    \node[white] at (\x,15) {\fontsize{13}{15}\selectfont\bfseries \zh};
+    \node[white!85] at (\x,10) {\small \en};
+    \node[bronze] at (\x,5.5) {\footnotesize \link};
+  }
+  \draw[white!25] (36,2) -- (36,42);
+  \draw[white!25] (72,2) -- (72,42);
+\end{tikzpicture}
+\end{document}
