@@ -26,7 +26,7 @@ Justice-for-Jacky-Liang/
 │   ├── 12-09/  (4)
 │   ├── 12-10/  (2)
 │   ├── 12-11/  (2)
-│   ├── 12-12/  (17)   全球悼念集会
+│   ├── 12-12/  (18)   全球悼念集会
 │   └── general/ (2)    通用 + 仓库二维码
 ├── videos/             视频
 │   ├── 12-05/  (2)     演讲视频+字幕
@@ -498,6 +498,7 @@ All files in this repository, organized by period, category, and type. Files liv
 - [jacky-liang-global-vigils-portrait-live-map-poster.jpg](posters/12-12/jacky-liang-global-vigils-portrait-live-map-poster.jpg)
 - [jacky-liang-global-vigils-ny-combined-poster.jpg](posters/12-12/jacky-liang-global-vigils-ny-combined-poster.jpg)
 - [jacky-liang-global-vigils-ny-combined-portrait.jpg](posters/12-12/jacky-liang-global-vigils-ny-combined-portrait.jpg)
+- [jacky-liang-global-vigils-ny-combined-portrait.tex](posters/12-12/jacky-liang-global-vigils-ny-combined-portrait.tex) — LaTeX source (open source, MIT; compile with XeLaTeX)
 
 **视频 Videos**
 
