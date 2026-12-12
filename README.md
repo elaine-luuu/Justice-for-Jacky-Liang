@@ -26,7 +26,7 @@ Justice-for-Jacky-Liang/
 │   ├── 12-09/  (4)
 │   ├── 12-10/  (2)
 │   ├── 12-11/  (2)
-│   ├── 12-12/  (16)   全球悼念集会
+│   ├── 12-12/  (17)   全球悼念集会
 │   └── general/ (2)    通用 + 仓库二维码
 ├── videos/             视频
 │   ├── 12-05/  (2)     演讲视频+字幕
@@ -497,6 +497,7 @@ All files in this repository, organized by period, category, and type. Files liv
 - [mom-i-just-wanna-go-home-safe-poster-qr.jpg](posters/12-12/mom-i-just-wanna-go-home-safe-poster-qr.jpg)
 - [jacky-liang-global-vigils-portrait-live-map-poster.jpg](posters/12-12/jacky-liang-global-vigils-portrait-live-map-poster.jpg)
 - [jacky-liang-global-vigils-ny-combined-poster.jpg](posters/12-12/jacky-liang-global-vigils-ny-combined-poster.jpg)
+- [jacky-liang-global-vigils-ny-combined-portrait.jpg](posters/12-12/jacky-liang-global-vigils-ny-combined-portrait.jpg)
 
 **视频 Videos**
 
