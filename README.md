@@ -26,7 +26,7 @@ Justice-for-Jacky-Liang/
 │   ├── 12-09/  (4)
 │   ├── 12-10/  (2)
 │   ├── 12-11/  (2)
-│   ├── 12-12/  (8)    全球悼念集会
+│   ├── 12-12/  (9)    全球悼念集会
 │   └── general/ (2)    通用 + 仓库二维码
 ├── videos/             视频
 │   ├── 12-05/  (2)     演讲视频+字幕
@@ -66,6 +66,40 @@ Share photos, videos, and media coverage via the tracker page, or share Google D
 
 ---
 
+
+## 🗽 New York · December 12 | 纽约 12 月 12 日活动
+
+**12/12 National Jacky Liang Day — New York**
+In Loving Memory of Jacky Jie Cai Liang
+
+| Time 时间 | Event 活动 |
+|---|---|
+| 12:00 – 2:00 PM | Foley Square: Rally and gathering with speeches and chants 集会、演讲与口号 |
+| 2:00 PM | March to City Hall 游行前往市政厅 |
+| At City Hall | Tie yellow ribbons on the exterior of City Hall 在市政厅外系黄丝带 |
+| 3:00 PM | Arrive at City Hall Park 抵达市政厅公园 |
+
+March route: Foley Square → Broadway → City Hall Park. 游行路线：Foley Square → Broadway → City Hall Park。
+
+**Stand for Justice. Stand Against Violence.**
+
+Organizers 主办：International Culture Exchange Center (ICEC) · Blue Community Relationship Association (BCRA 警民社安协会)
+
+Poster 海报：[national-jacky-liang-day-dec12-new-york-icec-bcra.jpg](posters/12-12/national-jacky-liang-day-dec12-new-york-icec-bcra.jpg)
+
+### Brooklyn Community Vigil | 布鲁克林社区守夜
+
+**Community Vigil to Honor Jie Cai "Jacky" Liang**
+Justice for Jacky. Safety for All.
+
+- Date 日期：Saturday, December 12, 2026
+- Time 时间：4:00 to 5:00 PM
+- Location 地点：44th Street & Fort Hamilton Parkway, Brooklyn, NY 11219
+
+![Brooklyn Community Vigil Poster](posters/12-12/brooklyn-community-vigil-dec12-poster.jpg)
+
+
+---
 
 ## 📍 01. Regional Rally Posters | 各地区声援集会
 
@@ -443,6 +477,8 @@ All files in this repository, organized by period, category, and type. Files liv
 - [philadelphia-justice-for-jacky-liang-poster.jpg](posters/12-12/philadelphia-justice-for-jacky-liang-poster.jpg)
 - [sipa-memorial-joint-letters-poster.jpg](posters/12-12/sipa-memorial-joint-letters-poster.jpg)
 - [dec12-fundraising-appeal-icec.jpg](posters/12-12/dec12-fundraising-appeal-icec.jpg)
+- [national-jacky-liang-day-dec12-new-york-icec-bcra.jpg](posters/12-12/national-jacky-liang-day-dec12-new-york-icec-bcra.jpg)
+- [brooklyn-community-vigil-dec12-poster.jpg](posters/12-12/brooklyn-community-vigil-dec12-poster.jpg)
 
 **视频 Videos**
 
