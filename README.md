@@ -368,11 +368,11 @@ Last updated: December 11, 2026.
 
 ## 🗂️ File Index | 文件索引（按时期 / 种类 / 类型）
 
-All files in this repository, organized by period, category, and type. Existing file locations are unchanged so that shared links and poster QR codes keep working; new files go into `posters/YYYY-MM/`, `documents/YYYY-MM/`, or `videos/YYYY-MM/` folders.
+All files in this repository, organized by period, category, and type. Existing file locations are unchanged so that shared links and poster QR codes keep working; new files go into folders named by specific date, such as `posters/12-12/`, `documents/12-11/`, or `videos/12-05/`.
 
-本索引按时期、种类、类型整理仓库全部文件。现有文件位置保持不变，以确保已分享的链接和海报二维码继续有效；新文件统一放入 `posters/YYYY-MM/`、`documents/YYYY-MM/` 或 `videos/YYYY-MM/` 文件夹。
+本索引按时期、种类、类型整理仓库全部文件。现有文件位置保持不变，以确保已分享的链接和海报二维码继续有效；新文件统一放入按具体日期命名的文件夹，如 `posters/12-12/`、`documents/12-11/`、`videos/12-05/`。
 
-### 2026-12-05 · City Hall Rally | 12月5日市政厅集会
+### 12-05 · City Hall Rally | 12月5日市政厅集会
 
 **视频 Videos**
 
@@ -385,7 +385,7 @@ All files in this repository, organized by period, category, and type. Existing 
 - [dec5-rally-city-hall-reject-silence.jpg](dec5-rally-city-hall-reject-silence.jpg)
 - [uca-no-more-silence-dec5-rally-march.jpg](uca-no-more-silence-dec5-rally-march.jpg)
 
-### 2026-12-09–10 · Court Hearing & Town Halls | 庭审与镇民会
+### 12-09–12-10 · Court Hearing & Town Halls | 庭审与镇民会
 
 **海报 Posters**
 
@@ -394,7 +394,7 @@ All files in this repository, organized by period, category, and type. Existing 
 - [public-safety-town-hall-poster-dec9.jpg](public-safety-town-hall-poster-dec9.jpg)
 - [susan-zhuang-town-hall-facebook-dec9.jpg](susan-zhuang-town-hall-facebook-dec9.jpg)
 
-### 2026-12-12 · National Jacky Liang Day | 全国梁杰才纪念日
+### 12-12 · National Jacky Liang Day | 全国梁杰才纪念日
 
 **海报 Posters (JPG)**
 
@@ -403,10 +403,10 @@ All files in this repository, organized by period, category, and type. Existing 
 - [national-jacky-liang-day-dec12-nyc-rally-map.jpg](national-jacky-liang-day-dec12-nyc-rally-map.jpg)
 - [national-jacky-liang-day-dec12-nyc-rally-poster.jpg](national-jacky-liang-day-dec12-nyc-rally-poster.jpg)
 - [uca-national-jacky-liang-day-dec12.jpg](uca-national-jacky-liang-day-dec12.jpg)
-- [hochul-open-invitation-dec12-rally.jpg](posters/2026-12/hochul-open-invitation-dec12-rally.jpg)
-- [philadelphia-justice-for-jacky-liang-poster.jpg](posters/2026-12/philadelphia-justice-for-jacky-liang-poster.jpg)
-- [sipa-memorial-joint-letters-poster.jpg](posters/2026-12/sipa-memorial-joint-letters-poster.jpg)
-- [dec12-fundraising-appeal-icec.jpg](posters/2026-12/dec12-fundraising-appeal-icec.jpg)
+- [hochul-open-invitation-dec12-rally.jpg](posters/12-12/hochul-open-invitation-dec12-rally.jpg)
+- [philadelphia-justice-for-jacky-liang-poster.jpg](posters/12-12/philadelphia-justice-for-jacky-liang-poster.jpg)
+- [sipa-memorial-joint-letters-poster.jpg](posters/12-12/sipa-memorial-joint-letters-poster.jpg)
+- [dec12-fundraising-appeal-icec.jpg](posters/12-12/dec12-fundraising-appeal-icec.jpg)
 
 **视频 Videos**
 
@@ -431,7 +431,7 @@ All files in this repository, organized by period, category, and type. Existing 
 - [poster3-handwritten.jpg](poster3-handwritten.jpg)
 - [poster4-vigil.jpg](poster4-vigil.jpg)
 - [poster5-tea-eggs.jpg](poster5-tea-eggs.jpg)
-- [old-enough-to-kill-old-enough-to-jail.jpg](posters/2026-12/old-enough-to-kill-old-enough-to-jail.jpg)
+- [old-enough-to-kill-old-enough-to-jail.jpg](posters/general/old-enough-to-kill-old-enough-to-jail.jpg)
 
 **照片 Photos**
 
@@ -459,7 +459,7 @@ All files in this repository, organized by period, category, and type. Existing 
 
 - [jacky-liang-cousin-tribute.md](jacky-liang-cousin-tribute.md)
 - [jacky-liang-statement-against-racial-division.md](jacky-liang-statement-against-racial-division.md)
-- [linkedin-hochul-demand-post-dec11.jpg](documents/2026-12/linkedin-hochul-demand-post-dec11.jpg)
+- [linkedin-hochul-demand-post-dec11.jpg](documents/12-11/linkedin-hochul-demand-post-dec11.jpg)
 
 **视频 Videos**
 
