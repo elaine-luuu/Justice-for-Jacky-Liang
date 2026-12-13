@@ -20,6 +20,12 @@ Our goals are to honor the victim, support his family, advocate for accountabili
 ```
 Justice-for-Jacky-Liang/
 ├── README.md
+├── 12-12-manhattan/  New York (Manhattan) · 纽约曼哈顿
+├── 12-12-LA/  Los Angeles · 洛杉矶 (photography by Liwen)
+├── 12-12-Seattle/  Seattle · 西雅图
+├── 12-12-DC/  Washington, DC · 华盛顿特区
+├── 12-12-Pittsburgh/  Pittsburgh · 匹兹堡 (photo credit: Ming Gong)
+├── 12-14-court/  Brooklyn court · 布鲁克林法院
 ├── posters/            海报
 │   ├── 12-05/  (1)     12-05 集会
 │   ├── 12-08/  (7)
@@ -43,6 +49,8 @@ Justice-for-Jacky-Liang/
 │   ├── 12-11/  (2)
 │   └── 12-12/  (1)    全球游行建议
 ├── 原始素材包/  (33)   原始素材
+├── references/  参考资料
+├── 二维码/  QR codes
 └── source code-posters/  (4)   海报制作源码 (Python + LaTeX)
 ```
 
@@ -50,7 +58,9 @@ Justice-for-Jacky-Liang/
 
 ## 🌍 Global Tracker | 全球活动追踪
 
-**147 events · 126 cities or areas** across North America and Europe (as of December 12, 2026, 1:37 AM ET; continuously updated).
+**Live tracker (authoritative, updates continuously): https://houniaohome.com/tracker/jacky-liang/** — regions, times, venues, and counts change there; check the live tracker for the current list. The regional list in this README is a December 12 snapshot and is **not exhaustive**. 静态列表为 12 月 12 日快照，并非完整清单；请以实时追踪页面为准。
+
+Snapshot count: **169 events · 140 cities or areas** across North America and Europe (tracker as of December 13, 2026, 2:01 AM ET).
 
 - December 12 (Saturday): **119 gatherings**
 - December 13 (Sunday): **15 gatherings**
@@ -58,7 +68,7 @@ Justice-for-Jacky-Liang/
 
 Live map, schedules, venues, and organizer announcements: https://houniaohome.com/tracker/jacky-liang/
 
-**147 场活动 · 126 个城市或地区**（北美及欧洲，截至 2026 年 12 月 12 日凌晨 1:37 美东时间，持续更新）。12 月 12 日周六 119 场集会，12 月 13 日周日 15 场集会，统计 12 月 9 日至 20 日的悼念集会。实时地图、时间、地点与组织者公告见上方链接。来源：北美候鸟社区 HouniaoHome。
+**169 场活动 · 140 个城市或地区**（北美及欧洲，追踪页截至 2026 年 12 月 13 日凌晨 2:01 美东时间，持续更新；地区、时间与地点以实时追踪页为准，静态列表并非完整清单）。12 月 12 日周六 119 场集会，12 月 13 日周日 15 场集会（当地时间，覆盖 12 月 9 日至 12 月 20 日，快照数据）。
 
 Share photos, videos, and media coverage via the tracker page, or share Google Doc files with houniaohome@gmail.com.
 
@@ -69,6 +79,8 @@ Share photos, videos, and media coverage via the tracker page, or share Google D
 
 
 ## 🗽 New York · December 12 | 纽约 12 月 12 日活动
+
+📁 New York folder: [`12-12-manhattan/`](12-12-manhattan/) · Brooklyn court (Dec 14): [`12-14-court/`](12-14-court/)
 
 **12/12 National Jacky Liang Day — New York**
 In Loving Memory of Jacky Jie Cai Liang
@@ -113,28 +125,50 @@ Everyone deserves to come home safely.
 
 ---
 
-## 📍 01. Regional Rally Posters | 各地区声援集会
+## 📍 Regional Folders & National Jacky Liang Day — December 12 | 各地文件夹与全美梁杰才日（12 月 12 日）
 
-Community rally posters organized by location, date, and time.
+> **Live source / 实时来源:** https://houniaohome.com/tracker/jacky-liang/ — regions, times, and venues update on the live tracker. The list below is a December 12 snapshot grouped by time zone and is **not exhaustive**; always check the tracker for current details. 以下为 12 月 12 日按时区整理的快照，并非完整清单；地区、时间与地点以实时追踪页为准。
 
-按地区整理的声援活动海报，包含集会时间、地点及组织者信息。
+### 📁 Folders in this repository | 本仓库文件夹
 
-### San Francisco Bay Area | 旧金山湾区
+- 🗽 **New York (Manhattan)** — [`12-12-manhattan/`](12-12-manhattan/)
+- 🌴 **Los Angeles** — [`12-12-LA/`](12-12-LA/) — photography by Liwen
+- 🌲 **Seattle** — [`12-12-Seattle/`](12-12-Seattle/)
+- 🏛️ **Washington, DC** — [`12-12-DC/`](12-12-DC/)
+- **Pittsburgh** — [`12-12-Pittsburgh/`](12-12-Pittsburgh/) — photo credit: Ming Gong
+- ⚖️ **Brooklyn court (Dec 14)** — [`12-14-court/`](12-14-court/)
+- 🖼️ **Posters** — [`posters/`](posters/)
+- 🎥 **Videos** — [`videos/`](videos/)
 
-Nationwide Victims Day Rally — December 12–13, 2026
+### 🕐 Eastern Time (ET) — December 12
 
-| City 城市 | Date 日期 | Time 时间 | Location 地点 |
-|---|---|---|---|
-| San Francisco | Dec 12 | 10:00 AM | 843 Stockton Street |
-| San José | Dec 12 | 12:00 PM | San José City Hall, 200 E. Santa Clara St. |
-| Cupertino | Dec 12 | 10:00 AM | Cupertino Library, 10800 Torre Ave. |
-| Oakland | Dec 12 | 12:00 PM | Oakland Chinatown, Pacific Renaissance Plaza |
-| Fremont | Dec 12 | 3:30–4:30 PM | Paseo Padre Pkwy & Walnut Ave. |
-| Dublin | Dec 13 | 3:00 PM | Emerald Glen Park |
+- **New York City (Brooklyn)** — 16:00–17:00, 44th St & Fort Hamilton Pkwy · New York folder: [`12-12-manhattan/`](12-12-manhattan/)
+- **Boston** — 15:00, Beach St & Hudson St
+- **Philadelphia** — 12:00–15:00, 10th St & Arch St
+- **Livingston, NJ** — 15:30–17:00, 357 S Livingston Ave
+- **Millburn, NJ** — 16:00, Taylor Park
+- **Washington, DC** — 13:00–16:00, 2 Lincoln Memorial Cir NW · Folder: [`12-12-DC/`](12-12-DC/)
+- **Atlanta (Doraville)** — 14:00–16:00, 5150 Buford Hwy
+- **Raleigh, NC** — 13:00–14:00, 1 E Edenton St
+- **Charlotte, NC** — 13:30–14:30
+- **Cary, NC** — 17:00–18:30, 101 Dry Ave
+- **Columbia, SC** — TBD, 1100 Gervais St
 
-Poster collection:
+### 🕑 Central Time (CT) — December 12
 
-01-Regional-Rallies/San-Francisco-Bay-Area/
+- **Chicago** — 13:00, 2189 S Wentworth Ave
+- **Houston** — 13:00–16:00, Galleria, Post Oak & Westheimer
+- **Twin Cities (St. Paul)** — 14:00–15:00, Minnesota State Capitol
+
+### 🕒 Pacific Time (PT) — December 12
+
+- **San Francisco** — 10:00, 843 Stockton St
+- **Cupertino** — 10:00, 10800 Torre Ave
+- **Bellevue** — 11:00–12:00, 10201 NE 4th St · Seattle-area folder: [`12-12-Seattle/`](12-12-Seattle/)
+- **San Jose** — 12:00, 200 E Santa Clara St
+- **Oakland** — 12:00, Pacific Renaissance Plaza
+- **Fremont** — 15:30–16:30, Paseo Padre Pkwy & Walnut Ave
+- **Dublin** — December 13, 15:00 PT, Emerald Glen Park
 
 ---
 
@@ -151,9 +185,7 @@ December 12, 2026
 纽约烛光守夜活动旨在悼念梁杰才先生，表达对家属的支持，并呼吁社区关注公共安全与受害者权益。
 
 Poster collection:
-
-02-NYC-Candlelight-Vigil/
-
+📁 Folders: [`12-12-manhattan/`](12-12-manhattan/) (New York) · [`posters/`](posters/)
 We remember. We mourn. We stand together.
 
 ---
@@ -174,7 +206,7 @@ This section contains awareness posters addressing:
 
 Poster collection:
 
-03-Stop-Asian-Hate/
+📁 Folder: [`posters/`](posters/)
 
 Campaign hashtags:
 
@@ -204,7 +236,7 @@ EVERYONE DESERVES TO MAKE IT HOME SAFELY
 
 Poster collection:
 
-04-Asian-Lives-Matter/
+📁 Folder: [`posters/`](posters/)
 
 Campaign hashtags:
 
@@ -413,7 +445,7 @@ Justice for Jacky Liang — Posters & Community Resources
 
 Maintained by Elaine Lu and community contributors.
 
-Last updated: December 12, 2026.
+Last updated: December 13, 2026.
 
 ---
 
