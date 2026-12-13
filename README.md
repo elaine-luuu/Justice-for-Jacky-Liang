@@ -1,3 +1,5 @@
+![CourtWatchUpdate—Dec14](court-watch-update-dec14.jpg)
+
 ## 庭审进展 / Court Watch Updates
 
 **Dec 14, 2026, 2:30 PM — Kings Supreme Criminal Court, 320 Jay Street, Brooklyn, NY 11201**
