@@ -1,3 +1,19 @@
+## 庭审进展 / Court Watch Updates
+
+**Dec 14, 2026, 2:30 PM — Kings Supreme Criminal Court, 320 Jay Street, Brooklyn, NY 11201**
+
+## Virtual Memorial — May We All Get Home
+
+二水做的虚拟悼念空间 / A virtual 3D memorial space by 二水. Light a candle or leave a flower in memory of Jacky Liang.
+
+**Visit: https://mayweallgethome.org**
+
+![May We All Get Home — flower](may-we-all-get-home-flower.jpg)
+
+![May We All Get Home — 3D memorial](may-we-all-get-home-3d-memorial.jpg)
+
+![May We All Get Home — portrait](may-we-all-get-home-portrait.jpg)
+
 # Justice for Jacky Liang | 为梁杰才讨公道
 
 Justice · Accountability · Stop Asian Hate
