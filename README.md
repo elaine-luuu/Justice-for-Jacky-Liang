@@ -136,24 +136,6 @@ Poster collection:
 
 01-Regional-Rallies/San-Francisco-Bay-Area/
 
-### New York | 纽约
-
-New York rally posters and announcements.
-
-纽约地区声援活动及集会海报。
-
-Poster collection:
-
-01-Regional-Rallies/New-York/
-
-### Other Regions | 其他地区
-
-Additional community rallies and solidarity events across the United States.
-
-其他美国城市的声援活动海报可持续补充。
-
-Note: Event information is reproduced from community posters and should be independently confirmed with organizers before attending.
-
 ---
 
 ## 🕯️ 02. NYC Candlelight Vigil | 纽约烛光守夜
