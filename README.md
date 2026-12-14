@@ -167,6 +167,7 @@ Everyone deserves to come home safely.
 - 🎥 **Videos** — [`videos/`](videos/)
 
 ### 🕐 Eastern Time (ET) — December 13 | 美东时间（12 月 13 日）
+
 - **Leonia, NJ 利奥尼亚** — 13:00–15:00 ET, Erika & David Boyd Sculpture Garden（Broad Ave 与 Beechwood Pl 路口，Leonia, NJ 07605）
 - **Nashua, NH 纳舒厄** — 13:00–14:00 ET, Nashua City Hall（229 Main St）
 - **Queens, NY — Kew Gardens 邱园** — 13:00–14:30 ET, Queens Borough Hall（120-55 Queens Blvd）
