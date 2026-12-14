@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d32">
+  <meta name="description" content="A community-led memorial and resource hub for Justice for Jacky Liang, with live event updates, court-watch materials, petitions, and advocacy resources.">
+  <link rel="canonical" href="https://elaine-luuu.github.io/Justice-for-Jacky-Liang/">
+  <title>Justice for Jacky Liang</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17243a;
+      --muted: #59677a;
+      --navy: #101d32;
+      --red: #b9413c;
+      --gold: #d3a64a;
+      --paper: #f7f4ed;
+      --white: #fffefa;
+      --line: #e6dfd1;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); background: var(--paper); line-height: 1.65; }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+    .shell { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+    .topbar { background: var(--navy); color: #fff; }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; color: white; text-decoration: none; font-weight: 750; letter-spacing: .01em; }
+    .brand-mark { width: 34px; height: 34px; display: grid; place-items: center; border: 1px solid #d3a64a; border-radius: 50%; color: #f0cf83; font-family: Georgia, serif; font-size: 19px; }
+    .nav-links { display: flex; gap: 26px; align-items: center; font-size: .92rem; }
+    .nav-links a { color: #e7eaf0; text-decoration: none; }
+    .nav-links a:hover { color: #f0cf83; }
+    .hero { background: var(--navy); color: white; overflow: hidden; }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(36px, 7vw, 90px); align-items: center; padding-block: clamp(64px, 9vw, 112px); }
+    .eyebrow { color: #f0cf83; text-transform: uppercase; letter-spacing: .16em; font-size: .77rem; font-weight: 750; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; font-size: clamp(3.2rem, 7vw, 6.4rem); line-height: .98; letter-spacing: -.045em; margin: 18px 0 22px; }
+    .hero-cn { color: #d8dfe8; font-size: 1.08rem; margin: 0 0 8px; }
+    .hero-lede { max-width: 580px; color: #e7eaf0; font-size: clamp(1.05rem, 2vw, 1.22rem); margin: 22px 0 28px; }
+    .hero-lede-cn { color: #c3ceda; margin: -16px 0 30px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .button { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; padding: 11px 18px; border-radius: 4px; font-size: .95rem; font-weight: 750; text-decoration: none; transition: transform .18s ease, background .18s ease; }
+    .button:hover { transform: translateY(-2px); }
+    .button-primary { background: #e1b654; color: #17243a; }
+    .button-primary:hover { background: #f0cf83; }
+    .button-outline { border: 1px solid #78879b; color: white; }
+    .button-outline:hover { background: #23344e; }
+    .hero-image { position: relative; }
+    .hero-image::before { content: ""; position: absolute; inset: 18px -18px -18px 18px; border: 1px solid #d3a64a; }
+    .hero-image img { position: relative; display: block; width: 100%; max-height: 490px; object-fit: cover; object-position: center 35%; background: #26354b; }
+    .image-caption { position: relative; margin: 12px 0 0; color: #c3ceda; font-size: .84rem; }
+    .intro { padding-block: 74px 48px; text-align: center; }
+    .kicker { color: var(--red); text-transform: uppercase; letter-spacing: .14em; font-weight: 800; font-size: .76rem; }
+    h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; letter-spacing: -.025em; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin: 12px 0 16px; }
+    .intro p { max-width: 760px; margin: 0 auto; color: var(--muted); font-size: 1.08rem; }
+    .intro .cn { margin-top: 12px; font-size: 1rem; }
+    .tracker { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 24px; margin: 24px auto 70px; padding: 26px 30px; max-width: 920px; background: #eee8dc; border-left: 4px solid var(--red); }
+    .tracker h3 { margin: 0 0 4px; font-family: Georgia, serif; font-size: 1.38rem; font-weight: 500; }
+    .tracker p { margin: 0; color: var(--muted); }
+    .tracker a { white-space: nowrap; color: #8c2827; font-weight: 750; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+    .resources { padding: 68px 0 82px; background: var(--white); }
+    .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 30px; }
+    .section-heading h2 { margin-bottom: 0; }
+    .section-heading p { max-width: 400px; margin: 0; color: var(--muted); }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { min-height: 230px; padding: 25px; border: 1px solid var(--line); background: #fff; display: flex; flex-direction: column; }
+    .card-number { color: var(--red); font-family: Georgia, serif; font-size: .9rem; letter-spacing: .1em; }
+    .card h3 { margin: 17px 0 8px; font: 500 1.45rem Georgia, serif; }
+    .card p { margin: 0 0 20px; color: var(--muted); font-size: .95rem; }
+    .card a { margin-top: auto; color: #8c2827; font-weight: 750; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+    .card a:hover, .tracker a:hover { color: #bd4d44; }
+    .values { padding: 76px 0; background: #eee8dc; }
+    .values-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 56px; align-items: start; }
+    .values h2 { margin-top: 0; }
+    .values blockquote { margin: 0; padding: 0 0 0 26px; border-left: 3px solid var(--gold); font: 500 clamp(1.45rem, 3vw, 2.2rem)/1.35 Georgia, serif; }
+    .values blockquote span { display: block; margin-top: 12px; color: var(--muted); font: 400 1rem/1.6 var(--font, sans-serif); }
+    .footer { padding: 38px 0; background: var(--navy); color: #e7eaf0; }
+    .footer-grid { display: flex; align-items: start; justify-content: space-between; gap: 28px; }
+    .footer p { max-width: 660px; margin: 0; color: #c3ceda; font-size: .9rem; }
+    .footer a { color: #f0cf83; }
+    .footer-note { margin-top: 16px !important; font-size: .82rem !important; }
+    @media (max-width: 760px) {
+      .shell { width: min(100% - 32px, 600px); }
+      .nav { min-height: 66px; }
+      .nav-links { gap: 14px; font-size: .82rem; }
+      .nav-links a:first-child { display: none; }
+      .hero-grid { grid-template-columns: 1fr; padding-block: 58px; gap: 42px; }
+      .hero-image { width: min(88%, 420px); }
+      .hero-image img { max-height: 420px; }
+      .intro { padding-top: 58px; }
+      .tracker { grid-template-columns: 1fr; margin-bottom: 54px; padding: 22px; }
+      .tracker a { justify-self: start; }
+      .resources, .values { padding-block: 58px; }
+      .section-heading, .values-grid { grid-template-columns: 1fr; display: grid; gap: 14px; }
+      .cards { grid-template-columns: 1fr; }
+      .card { min-height: 190px; }
+      .footer-grid { flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">J</span><span>Justice for Jacky Liang</span></a>
+      <div class="nav-links">
+        <a href="#story">Our purpose</a>
+        <a href="#resources">Resources</a>
+        <a href="https://github.com/elaine-luuu/Justice-for-Jacky-Liang" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-grid shell">
+        <div>
+          <div class="eyebrow">In loving memory · 永远怀念</div>
+          <h1 id="page-title">Justice for<br>Jacky Liang</h1>
+          <p class="hero-cn">为梁杰才讨公道</p>
+          <p class="hero-lede">A community-led collection of memorial, advocacy, and court-watch resources in memory of Jacky Jie Cai Liang.</p>
+          <p class="hero-lede-cn">汇集社区悼念、公众倡议与庭审关注资源，纪念梁杰才。</p>
+          <div class="actions">
+            <a class="button button-primary" href="#resources">Explore resources <span lang="zh-Hans">· 浏览资源</span></a>
+            <a class="button button-outline" href="https://houniaohome.com/tracker/jacky-liang/" target="_blank" rel="noopener noreferrer">Live event tracker ↗</a>
+          </div>
+        </div>
+        <figure class="hero-image">
+          <img src="./assets/may-we-all-get-home-portrait.jpg" alt="Memorial portrait of Jacky Liang">
+          <figcaption class="image-caption">In loving memory of Jacky Jie Cai Liang · 梁杰才</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="intro shell" id="story" aria-labelledby="purpose-heading">
+      <div class="kicker">Justice · Accountability · Stop Asian Hate</div>
+      <h2 id="purpose-heading">Everyone deserves to make it home safely.</h2>
+      <p>This community archive brings together materials created to honor Jacky, support his family, advocate for accountability and due process, and promote safer communities for everyone.</p>
+      <p class="cn" lang="zh-Hans">我们汇集社区资料，缅怀杰才、支持他的家人，倡导问责与正当程序，并共同推动更安全的社区。</p>
+    </section>
+
+    <aside class="tracker shell" aria-label="Live event tracker">
+      <div>
+        <h3>Looking for current community events?</h3>
+        <p>Schedules, venues, and regional event information are maintained on the live tracker.</p>
+      </div>
+      <a href="https://houniaohome.com/tracker/jacky-liang/" target="_blank" rel="noopener noreferrer">Visit live tracker ↗</a>
+    </aside>
+
+    <section class="resources" id="resources" aria-labelledby="resources-heading">
+      <div class="shell">
+        <div class="section-heading">
+          <div>
+            <div class="kicker">Find what you need</div>
+            <h2 id="resources-heading">Community resources</h2>
+          </div>
+          <p>Browse the archive or follow its live links for current information. 社区资料汇总；最新信息请查看实时来源。</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="card-number">01 / UPDATES</div>
+            <h3>Global event tracker</h3>
+            <p>See current event schedules, locations, and community announcements.</p>
+            <a href="https://houniaohome.com/tracker/jacky-liang/" target="_blank" rel="noopener noreferrer">Open live tracker ↗</a>
+          </article>
+          <article class="card">
+            <div class="card-number">02 / COURT WATCH</div>
+            <h3>Court-watch materials</h3>
+            <p>Find recent court-watch updates, printable materials, and related media in the archive.</p>
+            <a href="https://github.com/elaine-luuu/Justice-for-Jacky-Liang/tree/main/12-14-court" target="_blank" rel="noopener noreferrer">Browse court materials ↗</a>
+          </article>
+          <article class="card">
+            <div class="card-number">03 / MEMORIAL</div>
+            <h3>Virtual memorial</h3>
+            <p>Visit a community-created 3D memorial space to light a candle or leave a flower.</p>
+            <a href="https://mayweallgethome.org" target="_blank" rel="noopener noreferrer">Visit the memorial ↗</a>
+          </article>
+          <article class="card">
+            <div class="card-number">04 / ADVOCACY</div>
+            <h3>Petitions &amp; official channels</h3>
+            <p>Review the repository’s petition information and links to public complaint channels.</p>
+            <a href="https://github.com/elaine-luuu/Justice-for-Jacky-Liang" target="_blank" rel="noopener noreferrer">Open the resource index ↗</a>
+          </article>
+          <article class="card">
+            <div class="card-number">05 / SHARE</div>
+            <h3>Posters &amp; media</h3>
+            <p>Browse community-created posters, photos, videos, and printable materials.</p>
+            <a href="https://github.com/elaine-luuu/Justice-for-Jacky-Liang/tree/main/posters" target="_blank" rel="noopener noreferrer">Browse posters ↗</a>
+          </article>
+          <article class="card">
+            <div class="card-number">06 / ARCHIVE</div>
+            <h3>Explore the repository</h3>
+            <p>Access the full public archive and its source files on GitHub.</p>
+            <a href="https://github.com/elaine-luuu/Justice-for-Jacky-Liang" target="_blank" rel="noopener noreferrer">View the repository ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="values" aria-labelledby="values-heading">
+      <div class="values-grid shell">
+        <div>
+          <div class="kicker">A shared hope</div>
+          <h2 id="values-heading">Justice. Dignity. Safety.</h2>
+        </div>
+        <blockquote>
+          “Everyone deserves to make it home safely.”
+          <span lang="zh-Hans">“每个人都应该能够平安回家。”</span>
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid shell">
+      <div>
+        <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">J</span><span>Justice for Jacky Liang</span></a>
+        <p class="footer-note">A community resource archive — not an official court or government website, and not legal advice. Verify schedules, deadlines, and case information with official sources.</p>
+        <p class="footer-note" lang="zh-Hans">本网站为社区资源汇编，并非法院或政府官方网站，也不构成法律意见。活动时间、期限及案件信息请以官方来源为准。</p>
+      </div>
+      <p>© Community archive · <a href="https://github.com/elaine-luuu/Justice-for-Jacky-Liang" target="_blank" rel="noopener noreferrer">Source repository ↗</a></p>
+    </div>
+  </footer>
+</body>
+</html>
