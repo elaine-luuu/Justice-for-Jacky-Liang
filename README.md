@@ -1,5 +1,7 @@
 ## 庭审进展 / Court Watch Updates
 
+📢 最新 12-15 新闻：[梁杰财公共安全法联署，12月30日前](https://github.com/elaine-luuu/Justice-for-Jacky-Liang/blob/main/12-15-news/jacky-liang-public-safety-law-petition-dec15.md)
+
 **Next Court Appearance December 14, 2026 2:30 PM**
 
 Kings Supreme Criminal Court, 320 Jay Street, Brooklyn, NY 11201
