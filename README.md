@@ -100,15 +100,15 @@ Justice-for-Jacky-Liang/
 
 **Live tracker (authoritative, updates continuously): https://houniaohome.com/tracker/jacky-liang/** — regions, times, venues, and counts change there; check the live tracker for the current list. The regional list in this README is a December 13 snapshot and is **not exhaustive**. 静态列表为 12 月 13 日快照，并非完整清单；请以实时追踪页面为准。
 
-Snapshot count: **184 events · 149 cities or areas** across North America and Europe (tracker fetched December 15, 2026, 7:21 PM ET).
+Snapshot count: **186 events · 149 cities or areas** across North America and Europe (tracker fetched December 16, 2026, 1:55 AM ET).
 
 - December 12 (Saturday): **144 gatherings**
-- December 13 (Sunday): **19 gatherings**
+- December 13 (Sunday): **20 gatherings**
 - Coverage: memorial events from December 9 to December 20, local times
 
 Live map, schedules, venues, and organizer announcements: https://houniaohome.com/tracker/jacky-liang/
 
-**184 场活动 · 149 个城市或地区**（北美及欧洲，2026 年 12 月 15 日晚上 7:21 美东时间抓取追踪页，持续更新；地区、时间与地点以实时追踪页为准，静态列表并非完整清单）。12 月 12 日周六 144 场集会，12 月 13 日周日 19 场集会（当地时间，覆盖 12 月 9 日至 12 月 20 日，快照数据）。
+**186 场活动 · 149 个城市或地区**（北美及欧洲，2026 年 12 月 16 日凌晨 1:55 美东时间抓取追踪页，持续更新；地区、时间与地点以实时追踪页为准，静态列表并非完整清单）。12 月 12 日周六 144 场集会，12 月 13 日周日 20 场集会（当地时间，覆盖 12 月 9 日至 12 月 20 日，快照数据）。
 
 Share photos, videos, and media coverage via the tracker page, or share Google Doc files with houniaohome@gmail.com.
 
@@ -167,7 +167,7 @@ Everyone deserves to come home safely.
 
 ## 📍 Regional Folders & National Jacky Liang Day — December 12 | 各地文件夹与全美梁杰才日（12 月 12 日）
 
-> **Live source / 实时来源:** https://houniaohome.com/tracker/jacky-liang/ — regions, times, and venues update on the live tracker. The list below is the December 13 snapshot (19 gatherings) grouped by ET / CT / PT / international and is **not exhaustive**; always check the tracker for current details. 以下为 12 月 13 日快照（19 场集会），按美东 / 美中 / 美西 / 海外分组整理，并非完整清单；地区、时间与地点以实时追踪页为准。
+> **Live source / 实时来源:** https://houniaohome.com/tracker/jacky-liang/ — regions, times, and venues update on the live tracker. The list below is the December 13 snapshot (20 gatherings) grouped by ET / CT / PT / international and is **not exhaustive**; always check the tracker for current details. 以下为 12 月 13 日快照（20 场集会），按美东 / 美中 / 美西 / 海外分组整理，并非完整清单；地区、时间与地点以实时追踪页为准。
 
 ### 📁 Folders in this repository | 本仓库文件夹
 
@@ -182,6 +182,7 @@ Everyone deserves to come home safely.
 
 ### 🕐 Eastern Time (ET) — December 13 | 美东时间（12 月 13 日）
 
+- **Manhattan, NY — SoHo 曼哈顿** — 11:00–13:45 ET, Living Gallery SoHo（570 Broome St；亚裔社区暖心茶会 & 手工活动）
 - **Leonia, NJ 利奥尼亚** — 13:00–15:00 ET, Erika & David Boyd Sculpture Garden（Broad Ave 与 Beechwood Pl 路口，Leonia, NJ 07605）
 - **Nashua, NH 纳舒厄** — 13:00–14:00 ET, Nashua City Hall（229 Main St）
 - **Queens, NY — Kew Gardens 邱园** — 13:00–14:30 ET, Queens Borough Hall（120-55 Queens Blvd）
