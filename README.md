@@ -1,5 +1,9 @@
 ## 庭审进展 / Court Watch Updates
 
+⚖️ 12-17 庭审集会：[周四上午 11 点到场，金斯县家庭法院 330 Jay Street](https://github.com/elaine-luuu/Justice-for-Jacky-Liang/blob/main/12-17-court/dec17-family-court-rally-11am-uvac-poster.jpg)
+🕊️ 12-17 主海报：[Justice for Jacky Liang, Safety for All](https://github.com/elaine-luuu/Justice-for-Jacky-Liang/blob/main/12-17-court/dec17-justice-for-jacky-liang-safety-for-all-poster.jpg)
+🚚 12-17 紧急筹款：[庭审声援 LED 大屏车，仅限今天](https://github.com/elaine-luuu/Justice-for-Jacky-Liang/blob/main/12-17-court/dec17-icec-led-truck-fundraising-poster.jpg)
+
 📢 最新 12-15 新闻：[梁杰财公共安全法联署，12月30日前](https://github.com/elaine-luuu/Justice-for-Jacky-Liang/blob/main/12-15-news/jacky-liang-public-safety-law-petition-dec15.md)
 
 ⚖️ 12-14 庭审：[17岁被告提讯现场（英文版）](https://github.com/elaine-luuu/Justice-for-Jacky-Liang/blob/main/12-14-court/dec14-arraignment-17-year-old-defendant-english.md)
