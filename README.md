@@ -100,15 +100,15 @@ Justice-for-Jacky-Liang/
 
 **Live tracker (authoritative, updates continuously): https://houniaohome.com/tracker/jacky-liang/** — regions, times, venues, and counts change there; check the live tracker for the current list. The regional list in this README is a December 13 snapshot and is **not exhaustive**. 静态列表为 12 月 13 日快照，并非完整清单；请以实时追踪页面为准。
 
-Snapshot count: **180 events · 147 cities or areas** across North America and Europe (tracker fetched December 14, 2026, 6:43 PM ET).
+Snapshot count: **183 events · 149 cities or areas** across North America and Europe (tracker fetched December 15, 2026, 12:43 PM ET).
 
 - December 12 (Saturday): **144 gatherings**
-- December 13 (Sunday): **18 gatherings**
+- December 13 (Sunday): **19 gatherings**
 - Coverage: memorial events from December 9 to December 20, local times
 
 Live map, schedules, venues, and organizer announcements: https://houniaohome.com/tracker/jacky-liang/
 
-**180 场活动 · 147 个城市或地区**（北美及欧洲，2026 年 12 月 14 日晚上 6:43 美东时间抓取追踪页，持续更新；地区、时间与地点以实时追踪页为准，静态列表并非完整清单）。12 月 12 日周六 144 场集会，12 月 13 日周日 18 场集会（当地时间，覆盖 12 月 9 日至 12 月 20 日，快照数据）。
+**183 场活动 · 149 个城市或地区**（北美及欧洲，2026 年 12 月 15 日中午 12:43 美东时间抓取追踪页，持续更新；地区、时间与地点以实时追踪页为准，静态列表并非完整清单）。12 月 12 日周六 144 场集会，12 月 13 日周日 19 场集会（当地时间，覆盖 12 月 9 日至 12 月 20 日，快照数据）。
 
 Share photos, videos, and media coverage via the tracker page, or share Google Doc files with houniaohome@gmail.com.
 
@@ -167,7 +167,7 @@ Everyone deserves to come home safely.
 
 ## 📍 Regional Folders & National Jacky Liang Day — December 12 | 各地文件夹与全美梁杰才日（12 月 12 日）
 
-> **Live source / 实时来源:** https://houniaohome.com/tracker/jacky-liang/ — regions, times, and venues update on the live tracker. The list below is the December 13 snapshot (18 gatherings) grouped by ET / CT / PT / international and is **not exhaustive**; always check the tracker for current details. 以下为 12 月 13 日快照（18 场集会），按美东 / 美中 / 美西 / 海外分组整理，并非完整清单；地区、时间与地点以实时追踪页为准。
+> **Live source / 实时来源:** https://houniaohome.com/tracker/jacky-liang/ — regions, times, and venues update on the live tracker. The list below is the December 13 snapshot (19 gatherings) grouped by ET / CT / PT / international and is **not exhaustive**; always check the tracker for current details. 以下为 12 月 13 日快照（19 场集会），按美东 / 美中 / 美西 / 海外分组整理，并非完整清单；地区、时间与地点以实时追踪页为准。
 
 ### 📁 Folders in this repository | 本仓库文件夹
 
@@ -203,6 +203,7 @@ Everyone deserves to come home safely.
 - **Ottawa, Canada 渥太华** — 10:00–17:00 ET, Canadian Tribute to Human Rights（Elgin St & Lisgar St）
 - **Bordeaux, France 波尔多** — 10:00 CET（读者提供 · 待确认）, Grand-Théâtre
 - **Berlin, Germany 柏林** — 12:00–14:00 CET, Pariser Platz 2（美国驻德国大使馆外）
+- **Madrid, Spain 马德里** — 中午 CET（具体时间未见报道）, Puerta del Sol（太阳门广场；与 12 月 20 日场次不同）
 - **London, UK 伦敦** — 13:30 UK time 集合，约 17:00 结束, U.S. Embassy（33 Nine Elms Lane）
 - **Manchester, UK 曼彻斯特** — 13:00–15:00 UK time, St Peter's Square
 - **Paris, France 巴黎** — 14:00 CET, Place de la République
