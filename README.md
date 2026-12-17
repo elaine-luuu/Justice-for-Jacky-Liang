@@ -106,7 +106,7 @@ Justice-for-Jacky-Liang/
 
 **Live tracker (authoritative, updates continuously): https://houniaohome.com/tracker/jacky-liang/** — regions, times, venues, and counts change there; check the live tracker for the current list. The regional list in this README is a December 13 snapshot and is **not exhaustive**. 静态列表为 12 月 13 日快照，并非完整清单；请以实时追踪页面为准。
 
-Snapshot count: **187 events · 149 cities or areas** across North America and Europe (tracker fetched December 16, 2026, 2:27 PM ET).
+Snapshot count: **188 events · 150 cities or areas** across North America and Europe (tracker fetched December 17, 2026, 12:43 PM ET).
 
 - December 12 (Saturday): **144 gatherings**
 - December 13 (Sunday): **20 gatherings**
@@ -114,7 +114,7 @@ Snapshot count: **187 events · 149 cities or areas** across North America and E
 
 Live map, schedules, venues, and organizer announcements: https://houniaohome.com/tracker/jacky-liang/
 
-**187 场活动 · 149 个城市或地区**（北美及欧洲，2026 年 12 月 16 日下午 2:27 美东时间抓取追踪页，持续更新；地区、时间与地点以实时追踪页为准，静态列表并非完整清单）。12 月 12 日周六 144 场集会，12 月 13 日周日 20 场集会（当地时间，覆盖 12 月 9 日至 12 月 20 日，快照数据）。
+**188 场活动 · 150 个城市或地区**（北美及欧洲，2026 年 12 月 17 日下午 12:43 美东时间抓取追踪页，持续更新；地区、时间与地点以实时追踪页为准，静态列表并非完整清单）。12 月 12 日周六 144 场集会，12 月 13 日周日 20 场集会（当地时间，覆盖 12 月 9 日至 12 月 20 日，快照数据）。
 
 Share photos, videos, and media coverage via the tracker page, or share Google Doc files with houniaohome@gmail.com.
 
