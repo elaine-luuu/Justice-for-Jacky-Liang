@@ -1,4 +1,5 @@
-- [12-17 周四法庭集会最新海报 UVAC](12-17-COURT/dec17-court-rally-uvac-poster-chinese.jpg) — 12月17日上午11点，金斯县家庭法院 330 Jay Street
+![12-17 周四法庭集会最新海报 UVAC](12-17-COURT/dec17-court-rally-uvac-poster-chinese.jpg)
+12月17日上午11点，金斯县家庭法院 330 Jay Street
 ## 庭审进展 / Court Watch Updates
 
 ⚖️ 12-17 庭审集会：[周四上午 11 点到场，金斯县家庭法院 330 Jay Street](https://github.com/elaine-luuu/Justice-for-Jacky-Liang/blob/main/12-17-court/dec17-family-court-rally-11am-uvac-poster.jpg)
