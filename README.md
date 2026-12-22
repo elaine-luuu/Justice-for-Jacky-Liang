@@ -1,3 +1,5 @@
+- [dec17-court-update-15-year-old-released.md](https://github.com/elaine-luuu/Justice-for-Jacky-Liang/blob/main/12-17-COURT/dec17-court-update-15-year-old-released.md)
+
 ## 12-22 Remembering Jacky Liang
 
 - [remembering-jacky-liang-en-cn.pdf](https://github.com/elaine-luuu/Justice-for-Jacky-Liang/blob/main/12-22-remembering-jacky-liang/remembering-jacky-liang-en-cn.pdf)
