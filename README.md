@@ -1,3 +1,16 @@
+## 12-22 Remembering Jacky Liang
+
+- [remembering-jacky-liang-en-cn.pdf](https://github.com/elaine-luuu/Justice-for-Jacky-Liang/blob/main/12-22-remembering-jacky-liang/remembering-jacky-liang-en-cn.pdf)
+- [subway-commuter-safety-card-v1.pdf](https://github.com/elaine-luuu/Justice-for-Jacky-Liang/blob/main/12-22-remembering-jacky-liang/subway-commuter-safety-card-v1.pdf)
+- [key-messages-jacky-liang-tracked.docx](https://github.com/elaine-luuu/Justice-for-Jacky-Liang/blob/main/12-22-remembering-jacky-liang/key-messages-jacky-liang-tracked.docx)
+- Senate S9938A: https://www.nysenate.gov/legislation/bills/2025/S9938
+- Assembly A11222: https://www.nysenate.gov/legislation/bills/2025/A11222
+- GoFundMe: https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway
+
+## 12-17 Court
+
+- [jacky-liang-court-briefs-2026-12-17.docx](https://github.com/elaine-luuu/Justice-for-Jacky-Liang/blob/main/12-17-COURT/jacky-liang-court-briefs-2026-12-17.docx)
+
 纽约州众议员郑永佳提案 A11222, 针对在使用公共交通工具期间所犯罪行，规定了相应的监禁刑罚；并将“在公共交通工具上实施鲁莽危害行为”设立为A-I级重罪。 https://nyassembly.gov/leg/?bn=A11222&term=2025&leg_video=1
 
 ![dec20-a11222-chang-bill-summary.jpg](legislation-news/dec20-a11222-chang-bill-summary.jpg)
