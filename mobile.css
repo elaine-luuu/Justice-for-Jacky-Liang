@@ -1,0 +1,36 @@
+.menu-toggle{display:none}
+@media(max-width:900px){
+ header{display:grid;grid-template-columns:1fr auto auto;gap:8px;padding:12px 4%;position:relative;z-index:2}
+ header>a{font-size:clamp(16px,4.3vw,21px);gap:7px;line-height:1.18;overflow-wrap:normal}
+ header svg{flex:none;width:18px}
+ header nav{display:contents}
+ header nav a,header nav .btn{display:none}
+ header nav select{grid-column:2;grid-row:1;width:clamp(98px,27vw,125px);min-height:44px;padding:6px;font-size:16px}
+ .menu-toggle{display:grid;place-items:center;grid-column:3;grid-row:1;background:none;color:#f3cf80;border:1px solid #665941;border-radius:6px;width:44px;height:44px;font-size:23px}
+ .menu-toggle[aria-expanded=true]+nav a{grid-column:1/-1;display:flex;align-items:center;min-height:46px;border-top:1px solid #ffffff22;padding:10px}
+ main.holiday{padding:16px 5% 36px;gap:22px}
+ main.holiday .poster{width:min(100%,390px)}
+ main>div{width:100%}
+ main h1{font-size:min(13vw,76px);margin:14px 0}
+ main p,section p{font-size:17px;line-height:1.58}
+ .actions{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+ .actions a:first-child{grid-column:1/-1}
+ .btn{font-size:16px;min-height:48px;line-height:1.35;text-align:center;padding:12px 8px}
+ section{padding:38px 5%}
+ h2{font-size:clamp(30px,8.4vw,44px);line-height:1.15;margin:16px 0;overflow-wrap:break-word}
+ #petitions ol{padding-left:1.6em}
+ #petitions li{padding:0}
+ #petitions li a,footer a,#petitions>a,.sources a{display:block;padding:14px 0;line-height:1.6}
+ .tribute{padding:18px;gap:14px}
+ .tribute a,#archive input,#archive select{width:100%}
+ #list{max-height:min(55svh,440px)}
+ .grid{gap:18px 12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .grid a{font-size:19px}
+ .grid img{margin-bottom:8px;aspect-ratio:1.25}
+ .atlas canvas{max-width:min(76vw,420px)}
+ .atlas button{min-height:44px}
+ .atlas .places{max-height:32svh}
+ .stats b{font-size:32px}
+ .modes button{flex:1}
+ footer{gap:4px;padding:12px 5% 32px}
+}
