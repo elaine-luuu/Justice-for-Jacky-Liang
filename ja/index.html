@@ -13,7 +13,7 @@ header,nav{flex-wrap:wrap;gap:16px}nav select{margin:0;padding:9px}main{padding-
 <script src="../files.js"></script><script>
 const root='https://github.com/elaine-luuu/Justice-for-Jacky-Liang/',q=document.querySelector('input'),s=document.querySelector('#archive select'),group=f=>f.includes('/')?f.split('/')[0]:'一般';
 document.querySelectorAll('.support').forEach(a=>a.href='https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway');
-for(const [i,title,path] of [[5,'マンハッタン','manhattan'],[13,'ロサンゼルス','LA'],[34,'ロンドン','ロンドン']])document.querySelector('.grid').insertAdjacentHTML('beforeend','<a href="'+root+'tree/main/12-12-'+path+'"><img alt="" src="../'+i+'.jpg">'+title+'</a>');
+for(const [i,title,path] of [[5,'マンハッタン','manhattan'],[13,'ロサンゼルス','LA'],[34,'ロンドン','London']])document.querySelector('.grid').insertAdjacentHTML('beforeend','<a href="'+root+'tree/main/12-12-'+path+'"><img alt="" src="../'+i+'.jpg">'+title+'</a>');
 for(const g of new Set(files.map(group)))s.add(new Option(g,g));
 function render(){const matches=files.filter(f=>(!s.value||s.value===group(f))&&f.toLowerCase().includes(q.value.trim().toLowerCase()));document.getElementById('count').textContent=matches.length?matches.length+' 件':'該当する資料がありません。別のキーワードや分類をお試しください。';
 const box=document.getElementById('list');box.replaceChildren();for(const f of matches){const a=document.createElement('a'),label=document.createElement('span');label.textContent=group(f);a.append(label,f.split('/').pop());a.href=root+'blob/main/'+f.split('/').map(encodeURIComponent).join('/');a.target='_blank';a.rel='noopener';box.append(a)}box.scrollTop=0}q.oninput=s.onchange=render;render()
