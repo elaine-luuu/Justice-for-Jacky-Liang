@@ -50,3 +50,31 @@
 @media(max-width:900px){
   #jacky-index {flex-direction:column;align-items:stretch;padding-block:32px;gap:18px}
 }
+
+.social-links {
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px 32px;
+  color:#f3cf80;
+}
+.social-links a {
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  min-height:44px;
+  padding:8px 0;
+  font-size:16px;
+}
+.social-links a::before {
+  content:"";
+  flex:0 0 23px;
+  height:23px;
+  background:currentColor;
+  -webkit-mask:var(--icon) center/contain no-repeat;
+  mask:var(--icon) center/contain no-repeat;
+}
+.social-links .instagram {--icon:url("instagram.svg")}
+.social-links .threads {--icon:url("threads.svg")}
+#petitions .social-links a {text-decoration:none}
+.social-links a:hover, .social-links a:focus-visible {color:#ffe1a3}
+footer {align-items:center}
