@@ -34,7 +34,7 @@ main.holiday:not(.snow) small:after{content:"";display:inline-block;width:40px;b
 
 /* Memorial artwork and undistorted station background */
 main.holiday.snow:before,main.holiday:before{background-size:contain;background-position:right center}
-main.holiday:after,main.holiday.snow:after,main.holiday:not(.snow):after{inset:auto;right:7%;top:50%;transform:translateY(-50%);width:clamp(180px,29vw,420px);height:auto;aspect-ratio:1;border-radius:50%;z-index:0;background:url("https://raw.githubusercontent.com/elaine-luuu/Justice-for-Jacky-Liang/main/may-we-all-get-home-portrait.jpg") center 15% / 145% auto no-repeat;box-shadow:0 0 0 2px #e6c780,0 0 35px #e6c74555;pointer-events:none}
+main.holiday:after,main.holiday.snow:after,main.holiday:not(.snow):after{inset:auto;right:7%;top:50%;transform:translateY(-50%);width:clamp(180px,29vw,420px);height:auto;aspect-ratio:1;border-radius:50%;z-index:0;background: url("./jacky-profile-clean.webp") center 54% / auto 90% no-repeat, radial-gradient(circle at 50% 40%,#26394d,#071326 74%);box-shadow:0 0 0 2px #e6c780,0 0 35px #e6c74555;pointer-events:none}
 main.holiday>div{position:relative;z-index:1;max-width:57%}
 main.holiday:not(.snow){justify-content:flex-start;text-align:left}
 main.holiday:not(.snow) .lead,main.holiday:not(.snow) .actions{margin-inline:0;justify-content:flex-start}
