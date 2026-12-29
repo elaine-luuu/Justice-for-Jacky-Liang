@@ -13,3 +13,9 @@ main.holiday a.poster:before{content:"⛶";font:20px/1 Arial}
  main.holiday a.poster{bottom:auto;top:15px;right:4%;padding:9px 14px}
  main.holiday .lead{max-width:100%}
 }
+main.holiday.snow:before{background-image:var(--snow);background-size:max(100%, min(145svh,1650px),1120px) auto;background-position:85% 73%}
+main.holiday.snow:after{background:linear-gradient(90deg,#031125ef,#031125aa 37%,transparent 70%),linear-gradient(0deg,#06112099,transparent 18%,transparent 84%,#06112080)}
+@media(max-width:900px){
+ main.holiday.snow:before{background-size:max(100%,410px) auto;background-position:50% 100%;height:clamp(340px,85vw,540px)}
+ main.holiday.snow:after{background:linear-gradient(0deg,#061120,#061120bd 17%,transparent 36%)}
+}

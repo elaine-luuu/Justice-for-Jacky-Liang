@@ -27,6 +27,19 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
      poster.textContent='查看完整海报'
      hero.append(poster)
      hero.classList.add('holiday')
+     const base='https://raw.githubusercontent.com/elaine-luuu/Justice-for-Jacky-Liang/main/Instagram/'
+     for(const name of ['portrait','snow']){
+       const image=new Image()
+       image.onload=()=>{
+         if(Date.now()>=end)return
+         if(name==='portrait')poster.href=image.src
+         else{
+           hero.style.setProperty('--snow','url("'+image.src+'")')
+           hero.classList.add('snow')
+         }
+       }
+       image.src=base+name+'.jpg'
+     }
    }
    setTimeout(update,Math.min(remaining,2147483647))
  }
