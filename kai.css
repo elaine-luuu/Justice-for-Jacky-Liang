@@ -1,0 +1,30 @@
+@font-face {
+  font-family: "LXGW WenKai";
+  src: url("wenkai-hero.woff") format("woff");
+  font-weight: 500;
+  font-display: swap;
+}
+html:lang(zh) main h1, html:lang(zh) main .lead, html:lang(zh) main em {
+  font-family: "LXGW WenKai", "Kaiti SC", "Kaiti TC", KaiTi, DFKai-SB, serif;
+  font-weight: 500;
+  font-style: normal;
+  text-shadow: 0 2px 8px #020a18, 0 0 18px #020a18;
+}
+html:lang(zh) main h1, html:lang(zh) main.holiday:not(.snow) h1 {
+  font-size: min(5.9vw, 6rem);
+  letter-spacing: .025em;
+  line-height: 1.22;
+  margin: 12px 0;
+}
+html:lang(zh) main .lead {
+  font-size: min(2.55vw, 2.625rem);
+  color: #ffead1;
+  line-height: 1.45;
+  max-width: none;
+}
+html:lang(zh) main .lead em {color: inherit}
+html:lang(zh) main.holiday:not(.snow) .lead {text-indent: 1em}
+@media(max-width:900px){
+  html:lang(zh) main h1,html:lang(zh) main.holiday:not(.snow) h1 {font-size: min(10.6vw,4.5rem)}
+  html:lang(zh) main .lead {font-size:min(6.1vw,2.2rem)}
+}
