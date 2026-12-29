@@ -19,3 +19,15 @@ main.holiday.snow:after{background:linear-gradient(90deg,#031125ef,#031125aa 37%
  main.holiday.snow:before{background-size:max(100%,410px) auto;background-position:50% 100%;height:clamp(340px,85vw,540px)}
  main.holiday.snow:after{background:linear-gradient(0deg,#061120,#061120bd 17%,transparent 36%)}
 }
+main.holiday:not(.snow):before{background:url(winter.png) center bottom/100% auto no-repeat}
+main.holiday:not(.snow){justify-content:center;text-align:center;min-height:clamp(580px,50vw,950px);background:#031027}
+main.holiday:not(.snow):after{background:radial-gradient(ellipse at 49% 48%,#020e24cc,transparent 65%),linear-gradient(0deg,#06112085,transparent 10%)}
+main.holiday:not(.snow) .lead{margin-inline:auto}
+main.holiday:not(.snow) .actions{justify-content:center;margin-inline:auto}
+main.holiday:not(.snow) small:after{content:"";display:inline-block;width:40px;border-top:1px solid;vertical-align:middle;margin-left:15px}
+@media(max-width:900px){
+ main.holiday:not(.snow){padding-top:clamp(246px,54vw,455px);min-height:0}
+ main.holiday:not(.snow):before{height:clamp(254px,55vw,465px);background-size:100% auto;background-position:center bottom}
+ main.holiday:not(.snow):after{height:clamp(254px,55vw,465px);background:linear-gradient(0deg,#031027,transparent 22%)}
+ main.holiday:not(.snow) a.poster{left:4%;right:auto}
+}
