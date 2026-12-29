@@ -14,7 +14,7 @@
  main h1{font-size:min(13vw,76px);margin:14px 0}
  main p,section p{font-size:17px;line-height:1.58}
  .actions{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
- .actions a:first-child{grid-column:1/-1}
+ .actions a{min-width:0;overflow-wrap:anywhere;height:100%}
  .btn{font-size:16px;min-height:48px;line-height:1.35;text-align:center;padding:12px 8px}
  section{padding:38px 5%}
  h2{font-size:clamp(30px,8.4vw,44px);line-height:1.15;margin:16px 0;overflow-wrap:break-word}
