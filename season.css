@@ -3,14 +3,11 @@ main.holiday:before{display:block;position:absolute;inset:0;z-index:-2;backgroun
 main.holiday:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#04101efa 0%,#061324eb 23%,#0613249c 44%,transparent 76%),linear-gradient(0deg,#061120 0%,transparent 26%,transparent 78%,#061120 100%)}
 main.holiday>div{position:relative;text-shadow:0 2px 15px #030a14}
 main.holiday .btn{ text-shadow:none}
-main.holiday .btn:not(.gold),main.holiday a.poster{background:#031020a8;backdrop-filter:blur(8px)}
-main.holiday a.poster{position:absolute;bottom:24px;right:5%;width:auto;border:1px solid #fff6;border-radius:30px;padding:10px 17px;display:flex;gap:9px;align-items:center;font-size:14px}
-main.holiday a.poster:before{content:"⛶";font:20px/1 Arial}
+main.holiday .btn:not(.gold){background:#031020a8;backdrop-filter:blur(8px)}
 @media(max-width:900px){
  main.holiday{min-height:0;display:block;padding:clamp(255px,66vw,435px) 5% 36px}
  main.holiday:before{height:clamp(340px,85vw,540px);background-size:max(208vw,880px) auto;background-position:19% 75%}
  main.holiday:after{height:clamp(340px,85vw,540px);background:linear-gradient(0deg,#061120 1%,#061120c9 19%,transparent 46%,transparent 87%,#06112065)}
- main.holiday a.poster{bottom:auto;top:15px;right:4%;padding:9px 14px}
  main.holiday .lead{max-width:100%}
 }
 main.holiday.snow:before{background-image:var(--snow);background-size:max(100%, min(145svh,1650px),1120px) auto;background-position:85% 73%}
@@ -22,52 +19,113 @@ main.holiday.snow:after{background:linear-gradient(90deg,#031125ef,#031125aa 37%
 main.holiday:not(.snow):before{background:url(station.svg) center bottom/100% auto no-repeat,url(winter.png?v=8) center bottom/100% auto no-repeat}
 main.holiday:not(.snow){justify-content:center;text-align:center;min-height:clamp(580px,50vw,950px);background:#031027}
 main.holiday:not(.snow):after{background:radial-gradient(ellipse at 49% 48%,#020e24cc,transparent 65%),linear-gradient(0deg,#06112085,transparent 10%)}
-main.holiday:not(.snow) .lead{margin-inline:auto}
-main.holiday:not(.snow) .actions{justify-content:center;margin-inline:auto}
-main.holiday:not(.snow) small:after{content:"";display:inline-block;width:40px;border-top:1px solid;vertical-align:middle;margin-left:15px}
-@media(max-width:900px){
- main.holiday:not(.snow){padding-top:clamp(246px,54vw,455px);min-height:0}
- main.holiday:not(.snow):before{height:clamp(254px,55vw,465px);background-size:100% auto;background-position:center bottom}
- main.holiday:not(.snow):after{height:clamp(254px,55vw,465px);background:linear-gradient(0deg,#031027,transparent 22%)}
- main.holiday:not(.snow) a.poster{left:4%;right:auto}
-}
-main .likeness{display:block;width:clamp(146px,12vw,210px);aspect-ratio:1;border-radius:50%;background:url(jacky-profile-clean.webp) center bottom / auto 93% no-repeat,radial-gradient(#82735e,#14263d);box-shadow:0 0 0 2px #ebcb87,0 0 0 6px #14263d,0 0 0 7px #ebcb8790,0 0 32px #fbd28c45;margin:0 0 14px}
-main.holiday .likeness{margin-inline:auto}
-main.holiday:not(.snow){padding-block:30px 65px}
-main.holiday:not(.snow)>div{max-width:62%;width:100%}
-html main.holiday:not(.snow) h1{font-size:clamp(60px,5.3vw,98px);line-height:1.02;margin:14px 0}
-html:lang(ru) main.holiday:not(.snow) h1{font-size:5vw}
-html:lang(ja) main.holiday:not(.snow) h1{font-size:3.8vw}
-main.holiday .lead{margin-block:16px}
-main.holiday .actions{margin-top:22px}
-@media(max-width:900px){
- main.holiday:not(.snow){padding-top:clamp(254px,55vw,465px);padding-bottom:36px}
- main.holiday:not(.snow)>div{max-width:100%}
- main.holiday:not(.snow) .likeness{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(100% + 14vw);width:clamp(105px,25vw,178px)}
- html main.holiday:not(.snow) h1{font-size:min(13vw,76px)}
- html:lang(ru) main.holiday:not(.snow) h1{font-size:9vw}
- html:lang(ja) main.holiday:not(.snow) h1{font-size:7vw}
- main.holiday:not(.snow) a.poster{font-size:13px;padding:6px 10px;top:8px}
-}
 
-main.holiday .likeness{margin-bottom:22px}main.holiday a.poster{display:none}
-
-html:is(:lang(en),:lang(zh)) main.holiday:not(.snow) .lead::before {
+main .likeness {
   display:block;
-  content:"";
-  width:min(42%,230px);
-  height:10px;
-  margin:0 auto 12px;
-  background:linear-gradient(90deg,transparent,#ffe0a5 43%,transparent 43% 57%,#ffe0a5 57%,transparent) center / 100% 1px no-repeat,
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath fill='%23ffe0a5' d='M5 0 10 5 5 10 0 5Z'/%3E%3C/svg%3E") center / 10px 10px no-repeat;
+  width:clamp(146px,12vw,210px);
+  aspect-ratio:1;
+  border-radius:50%;
+  background:url(jacky-profile-clean.webp) center bottom / auto 93% no-repeat,radial-gradient(#82735e,#14263d);
+  box-shadow:0 0 0 2px #ebcb87,0 0 0 6px #14263d,0 0 0 7px #ebcb8790,0 0 32px #fbd28c45;
+  margin:0 0 22px;
 }
+main.holiday .actions {justify-content:center;margin-inline:auto}
 @media(min-width:901px){
- html main.holiday:not(.snow)>div{transform:translateX(-4vw);max-width:49%}
- html:lang(en) main.holiday:not(.snow) h1{font-size:min(4.65vw,6.2rem)}
- html:lang(zh) main.holiday:not(.snow) h1{font-size:min(5.55vw,6rem)}
- main.holiday:not(.snow) .actions{gap:10px}
- main.holiday:not(.snow):after{background:radial-gradient(ellipse 27% 60% at 46% 48%,#020e24cc,transparent),linear-gradient(0deg,#06112085,transparent 10%)}
+  html main.holiday:not(.snow)>div{transform:translateX(-4vw);max-width:49%;width:100%}
+  main.holiday:not(.snow) .actions{gap:10px}
+  main.holiday:not(.snow):after{background:radial-gradient(ellipse 27% 60% at 46% 48%,#020e24cc,transparent),linear-gradient(0deg,#06112085,transparent 10%)}
 }
 @media(min-width:901px) and (max-width:1100px) {
- main.holiday:not(.snow) .btn{padding-inline:12px}
+  main.holiday:not(.snow) .btn{padding-inline:12px}
+}
+/* Christmas lettering, displayed only during the New York holiday window. */
+@font-face {
+  font-family: 'Pinyon Script';
+  src: url('pinyon-script.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  src: url('cormorant-garamond-latin-700-italic.woff2') format('woff2');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+main.holiday a.poster, .greeting, .wish, .story-intro { display:none }
+main.holiday .lead { display:none }
+main.holiday ~ #story .story-intro {
+  display:block;
+  font:italic 1.5rem/1.35 Georgia,serif;
+  color:#ffe0ac;
+}
+html:lang(zh) main.holiday ~ #story .story-intro {
+  font:500 1.6rem/1.45 "LXGW WenKai", KaiTi, serif;
+}
+.story-intro em {display:block}
+html:lang(zh) main.holiday small {font-style:normal}
+main.holiday {
+  background:#031027;
+  padding-block:18px 26px;
+  text-align:center;
+}
+main.holiday .greeting, main.holiday .wish {
+  display:block;
+  text-align:center;
+  color:#ffda9e;
+  white-space:nowrap;
+  text-shadow:0 1px 2px #120a05,0 0 14px #f99e4240;
+}
+main.holiday .greeting {
+  -webkit-text-stroke:.006em;
+  font:400 clamp(64px,min(6.7vw,11svh),118px)/.91 'Pinyon Script', 'Apple Chancery', cursive;
+  margin:0 auto calc(.22em + 14px);
+}
+main.holiday .greeting:before, main.holiday .wish:before, main.holiday .wish:after {
+  content:"";
+  display:block;
+  width:clamp(130px,15vw,230px);
+  height:clamp(15px,1.65vw,27px);
+  margin:0 auto calc(.1em + 8px);
+  background:url(flourish.svg) center/contain no-repeat;
+}
+main.holiday .likeness {
+  width:clamp(115px,10vw,170px);
+  box-shadow:0 0 0 2px #edc38d,0 0 0 6px #49372b,0 0 0 7px #eaca93,0 0 0 11px #4a3a2c,0 0 0 12px #e2b57fbd,0 0 30px 10px #f6b46352;
+  margin:0 auto 19px;
+}
+main.holiday small {color:#ffe1ad;font:italic clamp(17px,1.5vw,25px)/1.15 Georgia,serif;letter-spacing:normal;text-transform:none}
+main.holiday small::before,main.holiday:not(.snow) small::after {display:none}
+html body main.holiday:not(.snow) h1 {
+  font:normal clamp(23px,2.25vw,40px)/1.15 Georgia,serif;
+  color:#ffdda9;
+  margin:3px 0;
+  letter-spacing:.02em;
+}
+main.holiday h1 br {display:none}
+
+html:lang(zh) body main.holiday:not(.snow) h1 {
+  font:500 clamp(30px,4vw,65px)/1.15 "LXGW WenKai", KaiTi, serif;
+}
+main.holiday .wish {
+  font:italic 700 clamp(29px,2.9vw,52px)/1.03 'Cormorant Garamond',Georgia,serif;
+  color:#ffe0b2;
+  text-shadow:0 1px 5px #020918,0 0 14px #041229;
+}
+main.holiday .wish:before,main.holiday .wish:after {width:4.5em;height:.46em;margin:7px auto}
+main.holiday .actions {margin-top:16px}
+main.holiday:not(.snow) {background:#04112a url(winter.png?v=8) center top/auto 390% no-repeat}
+main.holiday:not(.snow):before {
+  mask-image:linear-gradient(to top,black 0 40vw,transparent 50vw);
+  -webkit-mask-image:linear-gradient(to top,black 0 40vw,transparent 50vw);
+}
+@media(max-width:900px){
+  html:lang(zh) body main.holiday:not(.snow) h1 {font-size:min(9.5vw,50px)}
+  main.holiday:not(.snow) {min-height:0;padding:16px 4% 26px}
+  main.holiday:not(.snow):before {height:auto;bottom:145px}
+  main.holiday:not(.snow):after {height:auto;background:linear-gradient(0deg,#031027 145px,transparent calc(145px + 7vw))}
+  main.holiday .greeting {font-size:min(13.8vw,88px);margin-bottom:calc(.2em + 14px)}
+  main.holiday:not(.snow) .likeness {position:static;transform:none;width:clamp(90px,23vw,136px)}
+  main.holiday .wish {font-size:clamp(24px,6.7vw,38px)}
+  main.holiday .actions {margin-top:35vw}
+  main.holiday:not(.snow) .actions a {padding-inline:5px}
 }
