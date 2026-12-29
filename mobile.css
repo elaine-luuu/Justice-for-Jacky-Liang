@@ -34,3 +34,19 @@
  .modes button{flex:1}
  footer{gap:4px;padding:12px 5% 32px}
 }
+
+#jacky-index {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  padding-block:40px;
+  border-block:1px solid #444;
+}
+#jacky-index h2 {font-size:clamp(30px,3vw,44px);letter-spacing:normal;margin:0 0 12px}
+#jacky-index p {margin:0;max-width:68ch}
+#jacky-index .btn {flex:none;gap:8px;color:#f3cf80;border-color:#ab9464}
+#jacky-index .btn:hover {background:#28251c}
+@media(max-width:900px){
+  #jacky-index {flex-direction:column;align-items:stretch;padding-block:32px;gap:18px}
+}
