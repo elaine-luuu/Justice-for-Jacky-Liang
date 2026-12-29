@@ -17,14 +17,16 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
 (()=>{
  const hero=document.currentScript.parentElement
  const end=Date.parse('2027-01-02T00:00:00-05:00')
- const poster=document.createElement('a')
+ const poster=document.createElement('span')
+ poster.hidden=true
+ poster.style.display='none'
  poster.className='poster'
  poster.href="portrait.png"
  function update(){
    const remaining=end-Date.now()
    if(remaining<=0){hero.classList.remove('holiday');poster.remove();return}
    if(!poster.isConnected){
-     poster.textContent='View full poster'
+     poster.textContent=''
      hero.append(poster)
      hero.classList.add('holiday')
      const base='https://raw.githubusercontent.com/elaine-luuu/Justice-for-Jacky-Liang/main/Instagram/'
