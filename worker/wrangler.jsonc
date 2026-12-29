@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "we4jacky-org",
+  "main": "index.js",
+  "compatibility_date": "2026-01-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "we4jacky.org", "custom_domain": true },
+    { "pattern": "www.we4jacky.org", "custom_domain": true }
+  ]
+}
