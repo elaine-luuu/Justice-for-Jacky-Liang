@@ -1,0 +1,7 @@
+{
+  "name": "justice-for-jacky-com",
+  "type": "module",
+  "private": true,
+  "scripts": { "deploy": "wrangler deploy", "test": "node --test" },
+  "devDependencies": { "wrangler": "^4.60.0" }
+}
