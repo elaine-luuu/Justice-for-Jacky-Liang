@@ -1,4 +1,5 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Justice for Jacky Liang</title>
+<!doctype html><html lang=en><head>
+<meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1"><title>Justice for Jacky Liang</title>
 <meta name="description" content="Everyone deserves to make it home safely. Remember Jacky Liang, read his story and sign the petitions.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Justice for Jacky Liang">
@@ -6,15 +7,20 @@
 <meta property="og:url" content="https://justice-for-jacky.org/">
 <meta property="og:site_name" content="Justice for Jacky Liang">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://justice-for-jacky.org/share-winter-en.jpg">
+<meta property="og:image" content="https://justice-for-jacky.org/preview-winter-en.jpg">
+<meta property="og:image:secure_url" content="https://justice-for-jacky.org/preview-winter-en.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Jacky Liang’s portrait above a snowy Brooklyn scene with a chef’s hat and candle on a bench.">
+<link rel="canonical" href="https://justice-for-jacky.org/">
+<link rel="image_src" href="https://justice-for-jacky.org/preview-winter-en.jpg">
+<link rel="apple-touch-icon" sizes="180x180" href="https://justice-for-jacky.org/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="48x48" href="https://justice-for-jacky.org/favicon.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Justice for Jacky Liang">
 <meta name="twitter:description" content="Everyone deserves to make it home safely. Remember Jacky Liang, read his story and sign the petitions.">
-<meta name="twitter:image" content="https://justice-for-jacky.org/share-winter-en.jpg">
+<meta name="twitter:image" content="https://justice-for-jacky.org/preview-winter-en.jpg">
 <meta name="twitter:image:alt" content="Jacky Liang’s portrait above a snowy Brooklyn scene with a chef’s hat and candle on a bench.">
 <link rel="stylesheet" href="globe.css"><script defer src="d3.min.js"></script><script defer src="land.js"></script><script defer src="globe.js"></script>
 <style>
@@ -55,6 +61,10 @@ html main .lead {
   html main .lead {font-size: min(6.7vw, 2.7rem)}
 }
 </style>
+</head>
+<body>
+<!-- Square fallback for messaging clients that look for the first image. -->
+<img src="https://justice-for-jacky.org/jacky-square.jpg" alt="" width="400" height="400" aria-hidden="true" style="position:absolute;top:0;left:0;clip-path:inset(100%);pointer-events:none;max-width:100%">
 <header><a href="#"><svg width="26" height="40" viewBox="0 0 26 40" fill="#f5ce7f"><path d="M13 0C16 8 26 14 14 19Q18 14 12 10Q9 15 11 19C1 15 12 6 13 0M6 21H20V36H6ZM2 38H24V40H2Z"/></svg>Justice for Jacky</a><button class="menu-toggle" aria-controls="navigation" aria-label="Menu" aria-expanded="false">☰</button><nav id="navigation"><a class="btn gold" href="#petitions">Petitions</a><a href="#memory">In Memory</a><a href="#archive">Archive</a><a href="#globe">Globe</a><a class="support">Support the Family</a><select aria-label="Language" onchange="location.href=this.value+location.hash"><option value="./" selected>English</option><option value="./zh/" >简体中文</option><option value="./zh-hant/" >繁體中文</option><option value="./ko/" >한국어</option><option value="./vi/" >Tiếng Việt</option><option value="./ru/" >Русский</option><option value="./ja/" >日本語</option></select></nav></header><script>
 (()=>{
  const button=document.querySelector('.menu-toggle')
@@ -140,4 +150,4 @@ for(const [i,title,path] of [[5,'Manhattan','manhattan'],[13,'Los Angeles','LA']
 for(const g of new Set(files.map(group)))s.add(new Option(g,g));
 function render(){const matches=files.filter(f=>(!s.value||s.value===group(f))&&f.toLowerCase().includes(q.value.trim().toLowerCase()));document.getElementById('count').textContent=matches.length?matches.length+' results':'No matches. Try another search or collection.';
 const box=document.getElementById('list');box.replaceChildren();for(const f of matches){const a=document.createElement('a'),label=document.createElement('span');label.textContent=group(f);a.append(label,f.split('/').pop());a.href=root+'blob/main/'+f.split('/').map(encodeURIComponent).join('/');a.target='_blank';a.rel='noopener';box.append(a)}box.scrollTop=0}q.oninput=s.onchange=render;render()
-</script></html>
+</script></body></html>
