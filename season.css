@@ -19,7 +19,7 @@ main.holiday.snow:after{background:linear-gradient(90deg,#031125ef,#031125aa 37%
  main.holiday.snow:before{background-size:max(100%,410px) auto;background-position:50% 100%;height:clamp(340px,85vw,540px)}
  main.holiday.snow:after{background:linear-gradient(0deg,#061120,#061120bd 17%,transparent 36%)}
 }
-main.holiday:not(.snow):before{background:url(winter.png?v=7) center bottom/100% auto no-repeat}
+main.holiday:not(.snow):before{background:url(station.svg) center bottom/100% auto no-repeat,url(winter.png?v=8) center bottom/100% auto no-repeat}
 main.holiday:not(.snow){justify-content:center;text-align:center;min-height:clamp(580px,50vw,950px);background:#031027}
 main.holiday:not(.snow):after{background:radial-gradient(ellipse at 49% 48%,#020e24cc,transparent 65%),linear-gradient(0deg,#06112085,transparent 10%)}
 main.holiday:not(.snow) .lead{margin-inline:auto}
@@ -40,13 +40,10 @@ html:lang(ru) main.holiday:not(.snow) h1{font-size:5vw}
 html:lang(ja) main.holiday:not(.snow) h1{font-size:3.8vw}
 main.holiday .lead{margin-block:16px}
 main.holiday .actions{margin-top:22px}
-.station-layer{display:none}
-main.holiday:not(.snow) .station-layer{display:block;position:absolute;inset:auto 0 0;width:100%;height:auto;pointer-events:none;z-index:-2}
 @media(max-width:900px){
  main.holiday:not(.snow){padding-top:clamp(254px,55vw,465px);padding-bottom:36px}
  main.holiday:not(.snow)>div{max-width:100%}
  main.holiday:not(.snow) .likeness{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(100% + 14vw);width:clamp(105px,25vw,178px)}
- main.holiday:not(.snow) .station-layer{bottom:calc(100% - clamp(254px,55vw,465px))}
  html main.holiday:not(.snow) h1{font-size:min(13vw,76px)}
  html:lang(ru) main.holiday:not(.snow) h1{font-size:9vw}
  html:lang(ja) main.holiday:not(.snow) h1{font-size:7vw}
@@ -63,4 +60,14 @@ html:is(:lang(en),:lang(zh)) main.holiday:not(.snow) .lead::before {
   margin:0 auto 12px;
   background:linear-gradient(90deg,transparent,#ffe0a5 43%,transparent 43% 57%,#ffe0a5 57%,transparent) center / 100% 1px no-repeat,
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath fill='%23ffe0a5' d='M5 0 10 5 5 10 0 5Z'/%3E%3C/svg%3E") center / 10px 10px no-repeat;
+}
+@media(min-width:901px){
+ html main.holiday:not(.snow)>div{transform:translateX(-4vw);max-width:49%}
+ html:lang(en) main.holiday:not(.snow) h1{font-size:min(4.65vw,6.2rem)}
+ html:lang(zh) main.holiday:not(.snow) h1{font-size:min(5.55vw,6rem)}
+ main.holiday:not(.snow) .actions{gap:10px}
+ main.holiday:not(.snow):after{background:radial-gradient(ellipse 27% 60% at 46% 48%,#020e24cc,transparent),linear-gradient(0deg,#06112085,transparent 10%)}
+}
+@media(min-width:901px) and (max-width:1100px) {
+ main.holiday:not(.snow) .btn{padding-inline:12px}
 }

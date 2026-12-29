@@ -11,7 +11,7 @@ html:lang(zh) main h1, html:lang(zh) main .lead, html:lang(zh) main em {
   text-shadow: 0 2px 8px #020a18, 0 0 18px #020a18;
 }
 html:lang(zh) main h1, html:lang(zh) main.holiday:not(.snow) h1 {
-  font-size: min(5.9vw, 6rem);
+  font-size: min(5.55vw, 6rem);
   letter-spacing: .025em;
   line-height: 1.22;
   margin: 12px 0;

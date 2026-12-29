@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1774 887">
+  <defs>
+    <linearGradient id="iron">
+      <stop stop-color="#0a1019"/><stop offset=".13" stop-color="#34516a"/><stop offset=".25" stop-color="#1b344a"/><stop offset=".6" stop-color="#0a1926"/><stop offset=".86" stop-color="#06101c"/><stop offset="1" stop-color="#604633"/>
+    </linearGradient>
+    <linearGradient id="panel" x2=".2" y2="1">
+      <stop stop-color="#172638"/><stop offset="1" stop-color="#060e18"/>
+    </linearGradient>
+    <radialGradient id="shade">
+      <stop stop-color="#000513" stop-opacity=".92"/><stop offset="1" stop-color="#000513" stop-opacity="0"/>
+    </radialGradient>
+    <g id="post">
+      <ellipse cx="-11" cy="0" rx="51" ry="11" fill="url(#shade)"/>
+      <path d="M-9-244H9V-6H-9Z" fill="url(#iron)" stroke="#030c17"/>
+      <path d="M-10-26H10L14-10V-5H-14V-10Z" fill="url(#iron)" stroke="#06101a"/>
+      <path d="M-17-6H17V0H-17Z" fill="#0b172a"/>
+      <path d="M-17-6L-11-9H13L17-6Z" fill="#385171"/>
+      <path d="M-19-2Q-15-5-10-2T-1-1L8 0Q14-3 21-1L21 1H-20Z" fill="#7186a5"/>
+      <path d="M-8-24H7M-14-7H-9" stroke="#748297" stroke-width="1.6"/>
+    </g>
+  </defs>
+  <use href="#post" transform="translate(1253 707) scale(.97)"/>
+  <use href="#post" transform="translate(1715 719) scale(1.05)"/>
+  <path d="M1234 396L1733 383L1738 387V493L1239 498L1234 494Z" fill="#060b12"/>
+  <path d="M1234 396L1733 383V489L1234 494Z" fill="url(#panel)" stroke="#526277" stroke-width="2"/>
+  <path d="M1235 395l6-3 15 1 23-2 29 1 12-1 9 1 44-3 27 1 11-2 44 1 12-2 39 1 44-3 20 1 9-2 43 1 26-2 11 1 33-3 14 1 20-2 6 2Z" fill="#becde0"/>
+  <path d="M1239 405L1728 392" stroke="#e7e7de" stroke-width="3"/>
+  <g transform="translate(1249 449) skewY(-1)" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#fff8eb">
+    <circle cx="31" cy="0" r="30" fill="#ee741d"/>
+    <text x="31" y="15" font-size="42" text-anchor="middle">D</text>
+    <text x="78" y="13" font-size="35" textLength="390" lengthAdjust="spacingAndGlyphs">Fort Hamilton Parkway</text>
+  </g>
+</svg>
