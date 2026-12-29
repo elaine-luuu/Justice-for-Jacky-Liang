@@ -31,12 +31,26 @@ main.holiday:not(.snow) small:after{content:"";display:inline-block;width:40px;b
  main.holiday:not(.snow):after{height:clamp(254px,55vw,465px);background:linear-gradient(0deg,#031027,transparent 22%)}
  main.holiday:not(.snow) a.poster{left:4%;right:auto}
 }
+main .likeness{display:block;width:clamp(146px,12vw,210px);aspect-ratio:1;border-radius:50%;background:url(jacky-profile-clean.webp) center bottom / auto 93% no-repeat,radial-gradient(#82735e,#14263d);box-shadow:0 0 0 2px #ebcb87,0 0 0 6px #14263d,0 0 0 7px #ebcb8790,0 0 32px #fbd28c45;margin:0 0 14px}
+main.holiday .likeness{margin-inline:auto}
+main.holiday:not(.snow){padding-block:30px 65px}
+main.holiday:not(.snow)>div{max-width:62%;width:100%}
+html main.holiday:not(.snow) h1{font-size:clamp(60px,5.3vw,98px);line-height:1.02;margin:14px 0}
+html:lang(ru) main.holiday:not(.snow) h1{font-size:5vw}
+html:lang(ja) main.holiday:not(.snow) h1{font-size:3.8vw}
+main.holiday .lead{margin-block:16px}
+main.holiday .actions{margin-top:22px}
+.station-layer{display:none}
+main.holiday:not(.snow) .station-layer{display:block;position:absolute;inset:auto 0 0;width:100%;height:auto;pointer-events:none;z-index:-2}
+@media(max-width:900px){
+ main.holiday:not(.snow){padding-top:clamp(254px,55vw,465px);padding-bottom:36px}
+ main.holiday:not(.snow)>div{max-width:100%}
+ main.holiday:not(.snow) .likeness{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(100% + 14vw);width:clamp(105px,25vw,178px)}
+ main.holiday:not(.snow) .station-layer{bottom:calc(100% - clamp(254px,55vw,465px))}
+ html main.holiday:not(.snow) h1{font-size:min(13vw,76px)}
+ html:lang(ru) main.holiday:not(.snow) h1{font-size:9vw}
+ html:lang(ja) main.holiday:not(.snow) h1{font-size:7vw}
+ main.holiday:not(.snow) a.poster{font-size:13px;padding:6px 10px;top:8px}
+}
 
-/* Memorial artwork and undistorted station background */
-main.holiday.snow:before,main.holiday:before{background-size:contain;background-position:right center}
-main.holiday:after,main.holiday.snow:after,main.holiday:not(.snow):after{inset:auto;right:7%;top:50%;transform:translateY(-50%);width:clamp(180px,29vw,420px);height:auto;aspect-ratio:1;border-radius:50%;z-index:0;background: url("./jacky-profile-clean.webp") center 54% / auto 90% no-repeat, radial-gradient(circle at 50% 40%,#26394d,#071326 74%);box-shadow:0 0 0 2px #e6c780,0 0 35px #e6c74555;pointer-events:none}
-main.holiday>div{position:relative;z-index:1;max-width:57%}
-main.holiday:not(.snow){justify-content:flex-start;text-align:left}
-main.holiday:not(.snow) .lead,main.holiday:not(.snow) .actions{margin-inline:0;justify-content:flex-start}
-main.holiday a.poster{z-index:2}
-@media(max-width:900px){main.holiday,main.holiday:not(.snow){padding:clamp(270px,76vw,480px) 6% 70px;display:block;min-height:0}main.holiday>div{max-width:100%}main.holiday:after,main.holiday.snow:after,main.holiday:not(.snow):after{top:30px;right:50%;transform:translateX(50%);width:clamp(190px,53vw,330px);height:auto}main.holiday:before,main.holiday.snow:before,main.holiday:not(.snow):before{background-size:contain;background-position:center top;height:clamp(260px,65vw,450px)}}
+main.holiday .likeness{margin-bottom:22px}main.holiday a.poster{display:none}
