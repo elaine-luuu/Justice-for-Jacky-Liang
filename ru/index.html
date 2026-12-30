@@ -36,7 +36,7 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
 #we4jacky a{display:block;width:fit-content;padding:.6rem 0;color:#f5d893;text-decoration:underline;text-underline-offset:.25em}
 #we4jacky a:hover,#we4jacky a:focus{color:white}
 </style>
-<link rel="stylesheet" href="../vigil.css?v=2">
+<link rel="stylesheet" href="../vigil.css?v=3">
 </head>
 <body>
 <!-- Square fallback for messaging clients that look for the first image. -->
@@ -61,17 +61,18 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
   </div>
   <figure class="vigil" aria-label="Фотографии акций памяти">
     <div class="frames">
-      <img class="showing" fetchpriority="high" src="../brooklyn-rachel-yu.jpg" data-city="Бруклин, Нью-Йорк" alt="Цветы и свечи на углу улицы" draggable="false">
+      <img class="holiday-photo showing" fetchpriority="high" src="../preview-winter-ru.jpg" data-city="Рождество в память о Джеки" alt="Merry Christmas, Jacky. Everyone deserves to make it home safely." draggable="false">
       <img aria-hidden="true" data-src="../0.jpg" data-city="Куинс, Нью-Йорк" alt="Свечи и цветы на тротуаре во время акции памяти" draggable="false">
       <img aria-hidden="true" data-src="../5.jpg" data-city="Манхэттен" alt="Люди с плакатами у здания суда" draggable="false">
       <img aria-hidden="true" data-src="../13.jpg" data-city="Лос-Анджелес" alt="Участники акции держат красный баннер и портреты Джеки" draggable="false">
-      <img aria-hidden="true" data-src="../34.jpg" data-city="Лондон" alt="Участники акции с плакатами у Биг-Бена" draggable="false">
+      <img aria-hidden="true" class="london-photo" data-src="../34.jpg" data-city="Лондон" alt="Участники акции с плакатами у Биг-Бена" draggable="false">
+      <img class="paris-photo" aria-hidden="true" data-src="../paris.jpg" data-city="Париж" alt="Участники вечера памяти собрались у цветов и свечей в Париже" draggable="false">
     </div>
     <figcaption>
-      <div class="place" aria-live="off" aria-atomic="true"><b>Бруклин, Нью-Йорк</b><time datetime="2026-12-12">12 декабря 2026 г.</time></div>
+      <div class="place" aria-live="off" aria-atomic="true"><b>Рождество в память о Джеки</b><time hidden datetime="2026-12-12">12 декабря 2026 г.</time></div>
       <div class="vigil-controls" role="group" aria-label="Фотографии акций памяти" dir="ltr">
         <button class="back" aria-label="Предыдущее фото"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-        <button class="dot" aria-label="1 / 5 · Бруклин, Нью-Йорк" aria-pressed="true"></button><button class="dot" aria-label="2 / 5 · Куинс, Нью-Йорк" aria-pressed="false"></button><button class="dot" aria-label="3 / 5 · Манхэттен" aria-pressed="false"></button><button class="dot" aria-label="4 / 5 · Лос-Анджелес" aria-pressed="false"></button><button class="dot" aria-label="5 / 5 · Лондон" aria-pressed="false"></button>
+        <button class="dot" aria-label="1 / 6 · Рождество в память о Джеки" aria-pressed="true"></button><button class="dot" aria-label="2 / 6 · Куинс, Нью-Йорк" aria-pressed="false"></button><button class="dot" aria-label="3 / 6 · Манхэттен" aria-pressed="false"></button><button class="dot" aria-label="4 / 6 · Лос-Анджелес" aria-pressed="false"></button><button class="dot" aria-label="5 / 6 · Лондон" aria-pressed="false"></button><button class="dot" aria-label="6 / 6 · Париж" aria-pressed="false"></button>
         <button class="forward" aria-label="Следующее фото"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
         <button class="playback" aria-label="Приостановить показ" data-play="Начать показ" data-pause="Приостановить показ">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 4l13 8-13 8Z"/></svg>
@@ -84,7 +85,7 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
     <img data-src="../preview-winter-ru.jpg" alt="Merry Christmas, Jacky. Everyone deserves to make it home safely.">
   </dialog>
 </main>
-<script src="../vigil.js?v=2"></script>
+<script src="../vigil.js?v=3"></script>
 <section id="story"><small>История Джеки</small>
 <p class="story-intro">Он просто хотел добраться домой. <em>Но домой он так и не вернулся.</em></p>
 <p>25 ноября 2026 года в Бруклине, Нью-Йорк, на Джеки Ляна (Jacky Jie Cai Liang) жестоко напали, когда он ехал с работы домой на метро. Ему было 42 года. Он приехал из Китая и много работал поваром.</p><p>Через девять дней, 4 декабря, он умер от полученных травм.</p><p>Семья потеряла близкого человека. Местные жители потеряли преданного своему сообществу соседа. Обычная дорога домой обернулась непоправимой трагедией.</p>

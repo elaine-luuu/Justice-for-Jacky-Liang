@@ -36,7 +36,7 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
 #we4jacky a{display:block;width:fit-content;padding:.6rem 0;color:#f5d893;text-decoration:underline;text-underline-offset:.25em}
 #we4jacky a:hover,#we4jacky a:focus{color:white}
 </style>
-<link rel="stylesheet" href="../vigil.css?v=2">
+<link rel="stylesheet" href="../vigil.css?v=3">
 </head>
 <body>
 <!-- Square fallback for messaging clients that look for the first image. -->
@@ -61,17 +61,18 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
   </div>
   <figure class="vigil" aria-label="追悼写真">
     <div class="frames">
-      <img class="showing" fetchpriority="high" src="../brooklyn-rachel-yu.jpg" data-city="ニューヨーク・ブルックリン" alt="街角に手向けられた花束とろうそく" draggable="false">
+      <img class="holiday-photo showing" fetchpriority="high" src="../preview-winter-ja.jpg" data-city="クリスマスの追悼" alt="Merry Christmas, Jacky. Everyone deserves to make it home safely." draggable="false">
       <img aria-hidden="true" data-src="../0.jpg" data-city="ニューヨーク・クイーンズ" alt="追悼集会で路上に並べられたろうそくと花" draggable="false">
       <img aria-hidden="true" data-src="../5.jpg" data-city="マンハッタン" alt="裁判所の前でプラカードを掲げる人々" draggable="false">
       <img aria-hidden="true" data-src="../13.jpg" data-city="ロサンゼルス" alt="赤い横断幕とジャッキーの肖像を掲げる人々" draggable="false">
-      <img aria-hidden="true" data-src="../34.jpg" data-city="ロンドン" alt="ビッグ・ベン近くでプラカードを掲げる人々" draggable="false">
+      <img aria-hidden="true" class="london-photo" data-src="../34.jpg" data-city="ロンドン" alt="ビッグ・ベン近くでプラカードを掲げる人々" draggable="false">
+      <img class="paris-photo" aria-hidden="true" data-src="../paris.jpg" data-city="パリ" alt="パリで花とろうそくを囲んで追悼する人々" draggable="false">
     </div>
     <figcaption>
-      <div class="place" aria-live="off" aria-atomic="true"><b>ニューヨーク・ブルックリン</b><time datetime="2026-12-12">2026年12月12日</time></div>
+      <div class="place" aria-live="off" aria-atomic="true"><b>クリスマスの追悼</b><time hidden datetime="2026-12-12">2026年12月12日</time></div>
       <div class="vigil-controls" role="group" aria-label="追悼写真" dir="ltr">
         <button class="back" aria-label="前の写真"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-        <button class="dot" aria-label="1 / 5 · ニューヨーク・ブルックリン" aria-pressed="true"></button><button class="dot" aria-label="2 / 5 · ニューヨーク・クイーンズ" aria-pressed="false"></button><button class="dot" aria-label="3 / 5 · マンハッタン" aria-pressed="false"></button><button class="dot" aria-label="4 / 5 · ロサンゼルス" aria-pressed="false"></button><button class="dot" aria-label="5 / 5 · ロンドン" aria-pressed="false"></button>
+        <button class="dot" aria-label="1 / 6 · クリスマスの追悼" aria-pressed="true"></button><button class="dot" aria-label="2 / 6 · ニューヨーク・クイーンズ" aria-pressed="false"></button><button class="dot" aria-label="3 / 6 · マンハッタン" aria-pressed="false"></button><button class="dot" aria-label="4 / 6 · ロサンゼルス" aria-pressed="false"></button><button class="dot" aria-label="5 / 6 · ロンドン" aria-pressed="false"></button><button class="dot" aria-label="6 / 6 · パリ" aria-pressed="false"></button>
         <button class="forward" aria-label="次の写真"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
         <button class="playback" aria-label="一時停止" data-play="再生" data-pause="一時停止">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 4l13 8-13 8Z"/></svg>
@@ -84,7 +85,7 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
     <img data-src="../preview-winter-ja.jpg" alt="Merry Christmas, Jacky. Everyone deserves to make it home safely.">
   </dialog>
 </main>
-<script src="../vigil.js?v=2"></script>
+<script src="../vigil.js?v=3"></script>
 <section id="story"><small>ジャッキーさんのこと</small>
 <p class="story-intro">ただ家に帰ろうとしていただけでした。 <em>けれど、家に帰ることは二度とありませんでした。</em></p>
 <p>2026年11月25日、中国から移住し、料理人として懸命に働いていたジャッキー・リャンさん（Jacky Jie Cai Liang、42歳）は、仕事を終えて地下鉄で帰宅する途中、ニューヨークのブルックリンで激しい暴行を受けました。</p><p>9日後の12月4日、ジャッキーさんはそのときのけががもとで亡くなりました。</p><p>家族は愛する人を、地域は献身的な仲間を失いました。いつもの帰り道が、取り返しのつかない悲劇に終わりました。</p>

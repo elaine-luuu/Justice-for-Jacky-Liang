@@ -69,7 +69,7 @@ html main .lead {
 #we4jacky a{display:block;width:fit-content;padding:.6rem 0;color:#f5d893;text-decoration:underline;text-underline-offset:.25em}
 #we4jacky a:hover,#we4jacky a:focus{color:white}
 </style>
-<link rel="stylesheet" href="./vigil.css?v=2">
+<link rel="stylesheet" href="./vigil.css?v=3">
 </head>
 <body>
 <!-- Square fallback for messaging clients that look for the first image. -->
@@ -94,17 +94,18 @@ html main .lead {
   </div>
   <figure class="vigil" aria-label="Memorial photos">
     <div class="frames">
-      <img class="showing" fetchpriority="high" src="./brooklyn-rachel-yu.jpg" data-city="Brooklyn, New York" alt="Flowers and candles at a street corner memorial" draggable="false">
+      <img class="holiday-photo showing" fetchpriority="high" src="./preview-winter-en.jpg" data-city="Christmas tribute" alt="Merry Christmas, Jacky. Everyone deserves to make it home safely." draggable="false">
       <img aria-hidden="true" data-src="./0.jpg" data-city="Queens, New York" alt="Candles and flowers laid out on the pavement at a vigil" draggable="false">
       <img aria-hidden="true" data-src="./5.jpg" data-city="Manhattan" alt="People gather with placards outside the courthouse" draggable="false">
       <img aria-hidden="true" data-src="./13.jpg" data-city="Los Angeles" alt="Demonstrators hold a red banner and portraits of Jacky" draggable="false">
-      <img aria-hidden="true" data-src="./34.jpg" data-city="London" alt="A crowd holds signs near Big Ben" draggable="false">
+      <img aria-hidden="true" class="london-photo" data-src="./34.jpg" data-city="London" alt="A crowd holds signs near Big Ben" draggable="false">
+      <img class="paris-photo" aria-hidden="true" data-src="./paris.jpg" data-city="Paris" alt="Mourners gather around candles and flowers in Paris" draggable="false">
     </div>
     <figcaption>
-      <div class="place" aria-live="off" aria-atomic="true"><b>Brooklyn, New York</b><time datetime="2026-12-12">December 12, 2026</time></div>
+      <div class="place" aria-live="off" aria-atomic="true"><b>Christmas tribute</b><time hidden datetime="2026-12-12">December 12, 2026</time></div>
       <div class="vigil-controls" role="group" aria-label="Memorial photos" dir="ltr">
         <button class="back" aria-label="Previous photo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-        <button class="dot" aria-label="1 / 5 · Brooklyn, New York" aria-pressed="true"></button><button class="dot" aria-label="2 / 5 · Queens, New York" aria-pressed="false"></button><button class="dot" aria-label="3 / 5 · Manhattan" aria-pressed="false"></button><button class="dot" aria-label="4 / 5 · Los Angeles" aria-pressed="false"></button><button class="dot" aria-label="5 / 5 · London" aria-pressed="false"></button>
+        <button class="dot" aria-label="1 / 6 · Christmas tribute" aria-pressed="true"></button><button class="dot" aria-label="2 / 6 · Queens, New York" aria-pressed="false"></button><button class="dot" aria-label="3 / 6 · Manhattan" aria-pressed="false"></button><button class="dot" aria-label="4 / 6 · Los Angeles" aria-pressed="false"></button><button class="dot" aria-label="5 / 6 · London" aria-pressed="false"></button><button class="dot" aria-label="6 / 6 · Paris" aria-pressed="false"></button>
         <button class="forward" aria-label="Next photo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
         <button class="playback" aria-label="Pause slideshow" data-play="Play slideshow" data-pause="Pause slideshow">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 4l13 8-13 8Z"/></svg>
@@ -117,7 +118,7 @@ html main .lead {
     <img data-src="./preview-winter-en.jpg" alt="Merry Christmas, Jacky. Everyone deserves to make it home safely.">
   </dialog>
 </main>
-<script src="./vigil.js?v=2"></script>
+<script src="./vigil.js?v=3"></script>
 <section id="story"><small>Jacky’s Story</small>
 <p class="story-intro">He Was Just Trying to Get Home. <em>But he never made it home.</em></p>
 <p>On November 25, 2026, Jacky Jie Cai Liang, a 42-year-old Chinese immigrant and hardworking chef, was taking the subway home from work when he was violently attacked in Brooklyn, New York.</p><p>Nine days later, on December 4, he died from his injuries.</p><p>A family lost a loved one. A community lost a devoted one. An ordinary journey home ended in an irreversible tragedy.</p>

@@ -41,8 +41,23 @@ html:lang(ru) .memorial .lead,html:lang(ko) .memorial .lead,html:lang(ja) .memor
 .frames {overflow:hidden;z-index:-1;background:var(--ink)}
 .frames img {aspect-ratio:auto;border-radius:0;margin:0;object-fit:cover;opacity:0;transition:opacity 1.05s ease-in-out;user-select:none;object-position:50% var(--focus,52%)}
 .frames img.showing {opacity:1}
-.frames img:first-child {--focus:99%;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 94%,transparent)}
-.frames img:nth-child(5) {--focus:87%}
+.frames .london-photo {--focus:87%}
+.frames .paris-photo {--focus:66%}
+.frames .holiday-photo {
+  z-index:1;left:auto;right:0;width:82%;height:auto;aspect-ratio:1200/630;
+  top:calc(50% - 48px);transform:translateY(-50%);max-height:calc(100% - 96px);
+  object-fit:contain;object-position:center;
+  mask-image:linear-gradient(90deg,transparent,black 6%),linear-gradient(transparent,#000 6%,#000 94%,transparent);
+  mask-composite:intersect;
+}
+.frames::before {
+  content:"";position:absolute;inset:-28px;opacity:0;
+  background:var(--winter-image) right center / 82% 100% no-repeat;
+  filter:blur(28px) brightness(.58);
+  transition:opacity 1s;
+}
+.frames:has(.holiday-photo.showing)::before {opacity:1}
+.place time[hidden] {display:none}
 .frames::after {content:"";background:linear-gradient(90deg,var(--ink) 0%,#0e0e0ee0 10%,#0e0e0e7a 31%,transparent 55%),linear-gradient(0deg,#090a0bea,transparent 31%)}
 .vigil figcaption {position:absolute;bottom:28px;right:6vw;left:27%;display:flex;align-items:center;justify-content:space-between;gap:10px;color:white;text-shadow:0 2px 6px #000}
 .place b,.place time {display:block}
@@ -71,6 +86,9 @@ html:lang(ru) .memorial .lead,html:lang(ko) .memorial .lead,html:lang(ja) .memor
   main.memorial {display:flex;flex-direction:column;min-height:0;padding:0 0 25px;align-items:stretch}
   .memorial .dedication {padding:0 5%;width:100%;max-width:none;text-align:center}
   .vigil {position:relative;inset:auto;order:-1;width:100%;height:clamp(285px,82vw,490px)}
+  .frames .holiday-photo {width:100%;top:calc(50% - 35px);max-height:calc(100% - 70px);
+    mask-image:linear-gradient(transparent,#000 6%,#000 94%,transparent)}
+  .frames::before {background-size:100% 100%}
   .frames::after {background:linear-gradient(0deg,var(--ink) 0%,#0e0e0ebf 13%,transparent 37%)}
   .vigil figcaption {left:5%;right:5%;bottom:16px;gap:3px}
   .place b {font:600 14px/1.25 Arial;text-wrap:balance}
@@ -101,4 +119,4 @@ html:lang(ru) .memorial .lead,html:lang(ko) .memorial .lead,html:lang(ja) .memor
   .vigil-controls .playback {height:38px;min-width:38px;margin-left:6px}
   .frames::after {background:linear-gradient(0deg,var(--ink),#0e0e0e91 24%,transparent 48%)}
 }
-@media(prefers-reduced-motion:reduce){.frames img{transition:none}}
+@media(prefers-reduced-motion:reduce){.frames img,.frames::before{transition:none}}

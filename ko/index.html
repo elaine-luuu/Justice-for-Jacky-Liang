@@ -36,7 +36,7 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
 #we4jacky a{display:block;width:fit-content;padding:.6rem 0;color:#f5d893;text-decoration:underline;text-underline-offset:.25em}
 #we4jacky a:hover,#we4jacky a:focus{color:white}
 </style>
-<link rel="stylesheet" href="../vigil.css?v=2">
+<link rel="stylesheet" href="../vigil.css?v=3">
 </head>
 <body>
 <!-- Square fallback for messaging clients that look for the first image. -->
@@ -61,17 +61,18 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
   </div>
   <figure class="vigil" aria-label="추모 사진">
     <div class="frames">
-      <img class="showing" fetchpriority="high" src="../brooklyn-rachel-yu.jpg" data-city="뉴욕 브루클린" alt="길모퉁이에 놓인 추모 꽃다발과 촛불" draggable="false">
+      <img class="holiday-photo showing" fetchpriority="high" src="../preview-winter-ko.jpg" data-city="성탄 추모" alt="Merry Christmas, Jacky. Everyone deserves to make it home safely." draggable="false">
       <img aria-hidden="true" data-src="../0.jpg" data-city="뉴욕 퀸스" alt="추모식에서 보도에 놓인 촛불과 꽃" draggable="false">
       <img aria-hidden="true" data-src="../5.jpg" data-city="맨해튼" alt="법원 앞에서 팻말을 든 사람들" draggable="false">
       <img aria-hidden="true" data-src="../13.jpg" data-city="로스앤젤레스" alt="붉은 현수막과 재키의 사진을 든 사람들" draggable="false">
-      <img aria-hidden="true" data-src="../34.jpg" data-city="런던" alt="빅벤 근처에서 팻말을 든 사람들" draggable="false">
+      <img aria-hidden="true" class="london-photo" data-src="../34.jpg" data-city="런던" alt="빅벤 근처에서 팻말을 든 사람들" draggable="false">
+      <img class="paris-photo" aria-hidden="true" data-src="../paris.jpg" data-city="파리" alt="파리에서 꽃과 촛불 앞에 모여 추모하는 사람들" draggable="false">
     </div>
     <figcaption>
-      <div class="place" aria-live="off" aria-atomic="true"><b>뉴욕 브루클린</b><time datetime="2026-12-12">2026년 12월 12일</time></div>
+      <div class="place" aria-live="off" aria-atomic="true"><b>성탄 추모</b><time hidden datetime="2026-12-12">2026년 12월 12일</time></div>
       <div class="vigil-controls" role="group" aria-label="추모 사진" dir="ltr">
         <button class="back" aria-label="이전 사진"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-        <button class="dot" aria-label="1 / 5 · 뉴욕 브루클린" aria-pressed="true"></button><button class="dot" aria-label="2 / 5 · 뉴욕 퀸스" aria-pressed="false"></button><button class="dot" aria-label="3 / 5 · 맨해튼" aria-pressed="false"></button><button class="dot" aria-label="4 / 5 · 로스앤젤레스" aria-pressed="false"></button><button class="dot" aria-label="5 / 5 · 런던" aria-pressed="false"></button>
+        <button class="dot" aria-label="1 / 6 · 성탄 추모" aria-pressed="true"></button><button class="dot" aria-label="2 / 6 · 뉴욕 퀸스" aria-pressed="false"></button><button class="dot" aria-label="3 / 6 · 맨해튼" aria-pressed="false"></button><button class="dot" aria-label="4 / 6 · 로스앤젤레스" aria-pressed="false"></button><button class="dot" aria-label="5 / 6 · 런던" aria-pressed="false"></button><button class="dot" aria-label="6 / 6 · 파리" aria-pressed="false"></button>
         <button class="forward" aria-label="다음 사진"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
         <button class="playback" aria-label="일시 정지" data-play="재생" data-pause="일시 정지">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 4l13 8-13 8Z"/></svg>
@@ -84,7 +85,7 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
     <img data-src="../preview-winter-ko.jpg" alt="Merry Christmas, Jacky. Everyone deserves to make it home safely.">
   </dialog>
 </main>
-<script src="../vigil.js?v=2"></script>
+<script src="../vigil.js?v=3"></script>
 <section id="story"><small>재키 량의 이야기</small>
 <p class="story-intro">그는 그저 집에 가고 싶었습니다. <em>하지만 끝내 집에 돌아오지 못했습니다.</em></p>
 <p>2026년 11월 25일, 중국에서 이민 온 성실한 요리사 재키 량(Jacky Jie Cai Liang, 42세)은 퇴근 후 지하철로 귀가하던 중 뉴욕 브루클린에서 폭행을 당했습니다.</p><p>9일 뒤인 12월 4일, 그는 부상으로 세상을 떠났습니다.</p><p>가족은 사랑하는 이를 잃었고 지역 사회는 헌신적인 이웃을 잃었습니다. 평범한 귀갓길이 돌이킬 수 없는 비극으로 끝났습니다.</p>

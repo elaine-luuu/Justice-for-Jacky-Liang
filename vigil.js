@@ -49,11 +49,12 @@
         dots[j].setAttribute('aria-pressed', String(j === i))
       })
       caption.querySelector('b').textContent = frame.dataset.city
+      caption.querySelector('time').hidden = frame.classList.contains('holiday-photo')
       break
     }
     schedule()
   }
-  dots.forEach((dot, i) => dot.onclick = () => show(i, true))
+  dots.forEach(dot => dot.onclick = () => show(dots.indexOf(dot), true))
   gallery.querySelector('.back').onclick = () => show(requested - 1, true)
   gallery.querySelector('.forward').onclick = () => show(requested + 1, true)
   toggle.onclick = () => { playing = !playing; schedule() }
@@ -88,7 +89,18 @@
   function season() {
     const remaining = until - Date.now()
     winter.hidden = remaining <= 0
-    if (!winter.hidden) setTimeout(season, Math.min(remaining, 2147483647))
+    if (!winter.hidden) {
+      setTimeout(season, Math.min(remaining, 2147483647))
+    } else if (frames[0].classList.contains('holiday-photo')) {
+      if (card.open) card.close()
+      frames.shift().remove()
+      dots.shift().remove()
+      dots.forEach((dot, i) => {
+        dot.setAttribute('aria-label', (i + 1) + ' / ' + frames.length + ' · ' + frames[i].dataset.city)
+      })
+      current = Math.max(0, current - 1)
+      show(current)
+    }
   }
   winter.onclick = () => {
     const poster = card.querySelector('img')
@@ -98,7 +110,10 @@
   }
   card.onclick = e => { if (e.target === card || e.target.closest('button')) card.close() }
   card.onclose = schedule
+  window.addEventListener('pageshow', e => { if (e.persisted && Date.now() >= until) season() })
   season()
+  if (winter.hidden) return
+  gallery.style.setProperty('--winter-image', 'url("' + frames[0].src + '")')
   if (frames[0].complete && !frames[0].naturalWidth) show(1)
   else {
     frames[0].addEventListener('error', () => show(1), {once:true})
