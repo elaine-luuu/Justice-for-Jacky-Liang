@@ -1,6 +1,7 @@
 (() => {
   const hero = document.querySelector('.memorial')
   const gallery = hero.querySelector('.vigil')
+  const scene = gallery.querySelector('.station-scene')
   const frames = [...gallery.querySelectorAll('.frames img')]
   const dots = [...gallery.querySelectorAll('.dot')]
   const toggle = gallery.querySelector('.playback')
@@ -50,7 +51,7 @@
       })
       caption.querySelector('b').textContent = frame.dataset.city
       const station = frame.classList.contains('holiday-photo')
-      hero.classList.toggle('station', station)
+      scene.classList.toggle('active', station)
       caption.querySelector('time').hidden = station
       break
     }
@@ -95,8 +96,8 @@
       setTimeout(season, Math.min(remaining, 2147483647))
     } else if (frames[0].classList.contains('holiday-photo')) {
       if (card.open) card.close()
-      hero.classList.remove('station')
-      frames.shift().remove()
+      scene.remove()
+      frames.shift()
       dots.shift().remove()
       dots.forEach((dot, i) => {
         dot.setAttribute('aria-label', (i + 1) + ' / ' + frames.length + ' · ' + frames[i].dataset.city)

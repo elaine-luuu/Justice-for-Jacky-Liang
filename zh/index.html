@@ -36,11 +36,9 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
 #we4jacky a{display:block;width:fit-content;padding:.6rem 0;color:#f5d893;text-decoration:underline;text-underline-offset:.25em}
 #we4jacky a:hover,#we4jacky a:focus{color:white}
 </style>
-<link rel="stylesheet" href="../vigil.css?v=7">
+<link rel="stylesheet" href="../vigil.css?v=8">
 </head>
 <body>
-<!-- Square fallback for messaging clients that look for the first image. -->
-<img src="https://justice-for-jacky.org/jacky-square.jpg" alt="" width="400" height="400" aria-hidden="true" style="position:absolute;top:0;left:0;clip-path:inset(100%);pointer-events:none;max-width:100%">
 <header><a href="#"><svg width="26" height="40" viewBox="0 0 26 40" fill="#f5ce7f"><path d="M13 0C16 8 26 14 14 19Q18 14 12 10Q9 15 11 19C1 15 12 6 13 0M6 21H20V36H6ZM2 38H24V40H2Z"/></svg>为梁杰财讨公道</a><button class="menu-toggle" aria-controls="navigation" aria-label="菜单" aria-expanded="false">☰</button><nav id="navigation"><a class="btn gold" href="#we4jacky">We4Jacky</a><a class="btn" href="#petitions">请愿联署</a><a href="#memory">缅怀</a><a href="#archive">档案</a><a href="#globe">全球悼念</a><a lang="en" href="#jacky-index">Jacky Index</a><a class="support">支持家属</a><select aria-label="语言" onchange="location.href=this.value+location.hash"><option value="../" >English</option><option value="../zh/" selected>简体中文</option><option value="../zh-hant/" >繁體中文</option><option value="../ko/" >한국어</option><option value="../vi/" >Tiếng Việt</option><option value="../ru/" >Русский</option><option value="../ja/" >日本語</option></select></nav></header><script>
 (()=>{
  const button=document.querySelector('.menu-toggle')
@@ -50,12 +48,11 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&button.getAttribute('aria-expanded')==='true'){openMenu(false);button.focus()}})
 })()
 </script>
-<main class="memorial station">
+<main class="memorial">
   <div class="dedication">
     <div class="titles">
-      <span class="likeness" role="img" aria-label="Jacky Liang 梁杰财"></span>
+      <img class="likeness" src="../jacky-square.jpg" width="400" height="400" alt="Jacky Liang 梁杰财" loading="eager" fetchpriority="high" onerror="this.onerror=null;this.src='../apple-touch-icon.png'">
       <div class="photo-title"><small>深切悼念</small><h1>为<em>梁杰财</em>讨公道</h1></div>
-      <div class="station-title"><small>深切悼念</small><h1>为<em>梁杰财</em><br>讨公道</h1></div>
     </div>
     <p class="lead">他只是想回家。 <em>可他再也没能回到家。</em></p>
     <div class="actions"><a class="btn gold" href="#we4jacky">We4Jacky</a><a class="btn" href="#petitions">请愿联署</a><a class="index-button" href="#jacky-index"><svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 20h18M6 16v-5m6 5V4m6 12V8"/></svg><span lang="en">Jacky Index</span></a><a class="btn" href="#archive">浏览档案</a><a class="support">支持家属</a></div>
@@ -68,9 +65,11 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
   </div>
   <figure class="vigil" aria-label="悼念照片">
     <div class="frames">
-      <div class="station-scene">
-        <img class="holiday-photo showing" fetchpriority="high" src="../winter.png" data-city="圣诞追思" alt="汉密尔顿堡公园大道站的雪夜，长椅上放着厨师帽和点亮的蜡烛" draggable="false">
-        <span class="station-sign" aria-hidden="true"></span>
+      <div class="station-scene active">
+        <div class="station-art">
+          <img class="holiday-photo showing" fetchpriority="high" src="../winter.png" data-city="圣诞追思" alt="汉密尔顿堡公园大道站的雪夜，长椅上放着厨师帽和点亮的蜡烛" draggable="false">
+          <span class="station-sign" aria-hidden="true"></span>
+        </div>
       </div>
       <img aria-hidden="true" data-src="../0.jpg" data-city="纽约皇后区" alt="悼念会上，地面排满烛光与鲜花" draggable="false">
       <img aria-hidden="true" data-src="../5.jpg" data-city="曼哈顿" alt="民众在法院外高举标语" draggable="false">
@@ -96,7 +95,7 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
     <img data-src="../preview-winter-zh.jpg" alt="Merry Christmas, Jacky. 每个人都理应平安回家">
   </dialog>
 </main>
-<script src="../vigil.js?v=4"></script>
+<script src="../vigil.js?v=5"></script>
 <section id="story"><small>梁杰财的故事</small>
 <p class="story-intro">他只是想回家。 <em>可他再也没能回到家。</em></p>
 <p>2026 年 11 月 25 日，42 岁的梁杰财（Jacky Jie Cai Liang）下班后乘地铁回家，在纽约布鲁克林遭到暴力袭击。他是一名来自中国的移民，也是一位勤恳的厨师。</p><p>九天后，12 月 4 日，他因伤去世。</p><p>一个家庭失去了至亲，社区失去了一位热心付出的成员。一次平常的归途，成了一场无法挽回的悲剧。</p>
