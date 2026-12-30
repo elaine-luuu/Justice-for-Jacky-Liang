@@ -69,7 +69,7 @@ html main .lead {
 #we4jacky a{display:block;width:fit-content;padding:.6rem 0;color:#f5d893;text-decoration:underline;text-underline-offset:.25em}
 #we4jacky a:hover,#we4jacky a:focus{color:white}
 </style>
-<link rel="stylesheet" href="./vigil.css?v=6">
+<link rel="stylesheet" href="./vigil.css?v=7">
 </head>
 <body>
 <!-- Square fallback for messaging clients that look for the first image. -->
@@ -86,7 +86,8 @@ html main .lead {
 <main class="memorial station">
   <div class="dedication">
     <div class="titles">
-      <div class="photo-title"><span class="likeness" role="img" aria-label="Jacky Liang 梁杰财"></span><small>In loving memory of</small><h1>Jacky Liang <span lang="zh">梁杰财</span></h1></div>
+      <span class="likeness" role="img" aria-label="Jacky Liang 梁杰财"></span>
+      <div class="photo-title"><small>In loving memory of</small><h1>Jacky Liang <span lang="zh">梁杰财</span></h1></div>
       <div class="station-title"><small>In remembrance</small><h1>Justice for<br><em>Jacky Liang</em></h1></div>
     </div>
     <p class="lead">He Was Just Trying to Get Home. <em>But he never made it home.</em></p>
@@ -100,7 +101,10 @@ html main .lead {
   </div>
   <figure class="vigil" aria-label="Memorial photos">
     <div class="frames">
-      <img class="holiday-photo showing" fetchpriority="high" src="./station-night.png" data-city="Christmas tribute" alt="Snow at Fort Hamilton Parkway, with a Christmas tree and a chef’s hat on a bench" draggable="false">
+      <div class="station-scene">
+        <img class="holiday-photo showing" fetchpriority="high" src="./winter.png" data-city="Christmas tribute" alt="Snow at Fort Hamilton Parkway, with a chef’s hat and a lit candle on a bench" draggable="false">
+        <span class="station-sign" aria-hidden="true"></span>
+      </div>
       <img aria-hidden="true" data-src="./0.jpg" data-city="Queens, New York" alt="Candles and flowers laid out on the pavement at a vigil" draggable="false">
       <img aria-hidden="true" data-src="./5.jpg" data-city="Manhattan" alt="People gather with placards outside the courthouse" draggable="false">
       <img aria-hidden="true" data-src="./13.jpg" data-city="Los Angeles" alt="Demonstrators hold a red banner and portraits of Jacky" draggable="false">

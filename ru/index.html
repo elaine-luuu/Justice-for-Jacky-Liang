@@ -36,7 +36,7 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
 #we4jacky a{display:block;width:fit-content;padding:.6rem 0;color:#f5d893;text-decoration:underline;text-underline-offset:.25em}
 #we4jacky a:hover,#we4jacky a:focus{color:white}
 </style>
-<link rel="stylesheet" href="../vigil.css?v=6">
+<link rel="stylesheet" href="../vigil.css?v=7">
 </head>
 <body>
 <!-- Square fallback for messaging clients that look for the first image. -->
@@ -53,7 +53,8 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
 <main class="memorial station">
   <div class="dedication">
     <div class="titles">
-      <div class="photo-title"><span class="likeness" role="img" aria-label="Jacky Liang 梁杰财"></span><small>В память о Джеки</small><h1>Справедливость <br>для <em>Джеки Ляна</em></h1></div>
+      <span class="likeness" role="img" aria-label="Jacky Liang 梁杰财"></span>
+      <div class="photo-title"><small>В память о Джеки</small><h1>Справедливость <br>для <em>Джеки Ляна</em></h1></div>
       <div class="station-title"><small>В память о Джеки</small><h1>Справедливость<br>для <em>Джеки Ляна</em></h1></div>
     </div>
     <p class="lead">Он просто хотел добраться домой. <em>Но домой он так и не вернулся.</em></p>
@@ -67,7 +68,10 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
   </div>
   <figure class="vigil" aria-label="Фотографии акций памяти">
     <div class="frames">
-      <img class="holiday-photo showing" fetchpriority="high" src="../station-night.png" data-city="Рождество в память о Джеки" alt="Снег у станции Форт-Гамильтон-Паркуэй, рождественская ёлка и поварской колпак на скамейке" draggable="false">
+      <div class="station-scene">
+        <img class="holiday-photo showing" fetchpriority="high" src="../winter.png" data-city="Рождество в память о Джеки" alt="Снег у станции Форт-Гамильтон-Паркуэй, поварской колпак и горящая свеча на скамейке" draggable="false">
+        <span class="station-sign" aria-hidden="true"></span>
+      </div>
       <img aria-hidden="true" data-src="../0.jpg" data-city="Куинс, Нью-Йорк" alt="Свечи и цветы на тротуаре во время акции памяти" draggable="false">
       <img aria-hidden="true" data-src="../5.jpg" data-city="Манхэттен" alt="Люди с плакатами у здания суда" draggable="false">
       <img aria-hidden="true" data-src="../13.jpg" data-city="Лос-Анджелес" alt="Участники акции держат красный баннер и портреты Джеки" draggable="false">

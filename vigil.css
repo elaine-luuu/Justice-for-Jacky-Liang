@@ -83,6 +83,11 @@ html:lang(ru) .memorial .lead,html:lang(ko) .memorial .lead,html:lang(ja) .memor
   .vigil .place b {font-size:17px}
   .memorial .actions .btn:nth-child(-n+2) {min-width:140px}
 }
+@media (min-width:901px) and (max-width:1050px) {
+  .memorial .actions {grid-template-columns:13vw 13vw 86px;column-gap:6px}
+  .memorial .actions .btn:nth-child(-n+2) {min-width:0;padding-inline:6px}
+  .memorial .actions :is(a[href="#archive"],a.support),.index-button span {font-size:13px}
+}
 @media (max-width:900px) {
   main.memorial {display:flex;flex-direction:column;min-height:0;padding:0 0 25px;align-items:stretch}
   .memorial .dedication {padding:0 5%;width:100%;max-width:none;text-align:center}
@@ -125,20 +130,36 @@ html:lang(ru) .memorial .lead,html:lang(ko) .memorial .lead,html:lang(ja) .memor
   .vigil-controls .playback {height:38px;min-width:38px;margin-left:6px}
   .frames::after {background:linear-gradient(0deg,var(--ink),#0e0e0e91 24%,transparent 48%)}
 }
-@media(prefers-reduced-motion:reduce){.frames img,.frames::after,.frames::before{transition:none!important}}
+@media(prefers-reduced-motion:reduce){.frames img,.frames::after,.frames::before,.station-scene{transition:none!important}}
 
 /* Both titles share one grid cell to keep the controls still between slides. */
 .titles {display:grid}
-.titles > div {grid-area:1/1;align-self:center}
+.titles > div {grid-area:2/1;align-self:center}
+.titles .likeness {grid-area:1/1}
+.station .likeness {margin-inline:auto}
+.station-scene {
+  position:absolute;inset:auto 0 0;width:100%;max-width:2400px;margin:auto;
+  aspect-ratio:2;container-type:inline-size;opacity:0;transition:opacity 1.05s ease-in-out;
+}
+.station .station-scene,.station-scene .holiday-photo {opacity:1}
+.station-sign {
+  /* Place the left upright at (1246,565) on the 1774 × 887 scene horizon.
+     Both bases sit on the snow, just outside the edges of the bench. */
+  position:absolute;left:67.926%;top:39.459%;width:30.44%;aspect-ratio:540/402;
+  background:url(station.svg?v=2) center/contain no-repeat;
+  transform-origin:7.5926% 53.4826%;
+  transform:perspective(90cqw) rotateY(-29deg);
+  pointer-events:none;
+}
 .station-title,.station .photo-title {visibility:hidden}
 .station .station-title {visibility:visible}
 .station .dedication {text-align:center;text-shadow:0 2px 12px #020a18}
-.station .station-title small {color:#f4d28e}
-.station .station-title small::after {content:"";display:inline-block;width:28px;vertical-align:middle;margin-left:12px;border-top:1px solid}
-html .station .station-title h1 {color:#fffbf2;margin:18px auto 0}
-html:lang(en) .station .station-title h1 {font:normal clamp(60px,6.75vw,125px)/1.02 Georgia,serif;letter-spacing:-.045em}
+.memorial .station-title small {color:#f4d28e}
+.memorial .station-title small::after {content:"";display:inline-block;width:28px;vertical-align:middle;margin-left:12px;border-top:1px solid}
+html .memorial .station-title h1 {color:#fffbf2;margin:18px auto 0}
+html:lang(en) .memorial .station-title h1 {font:normal clamp(60px,6.75vw,125px)/1.02 Georgia,serif;letter-spacing:-.045em}
 html:lang(en) .station .lead {font:400 clamp(20px,2vw,39px)/1.28 Georgia,serif}
-.station .station-title h1 em,.station .dedication .lead em {color:#f6d48d}
+.memorial .station-title h1 em,.station .dedication .lead em {color:#f6d48d}
 .station .actions {justify-content:center}
 .station .actions .gold {text-shadow:none}
 .station .actions a[href="#petitions"] {background:#041023c9}
@@ -151,13 +172,18 @@ html:lang(en) .station .lead {font:400 clamp(20px,2vw,39px)/1.28 Georgia,serif}
   main.memorial.station {padding-left:0}
   main.station .dedication {width:44.18%}
   .station .dedication {margin-inline:auto}
-  .station .station-title {align-self:end}
+  main.memorial {padding-top:clamp(38px,3.5vw,75px)}
+  .memorial .titles {--portrait:clamp(88px,7.4vw,135px);grid-template-rows:1fr auto}
+  .memorial .likeness {width:var(--portrait);margin-bottom:21px;align-self:end}
+  .memorial.station .likeness {align-self:start}
+  .titles .station-title {grid-area:1/1/3/2;padding-top:calc(var(--portrait) + 21px);align-self:start}
+  html .memorial .station-title h1 {margin-top:12px}
+  .memorial .actions {margin-top:24px}
   html:lang(en) .memorial .lead {line-height:clamp(31px,2.98vw,57px)}
   .frames img:not(.holiday-photo),.frames::after {left:31%;width:69%}
-  .frames .holiday-photo {object-fit:cover;object-position:center 64%}
+  .station .frames {background:#020e24 url(winter.png) center top/210% auto no-repeat}
   @media (max-width:1499px) {
-    .frames .holiday-photo {height:auto;aspect-ratio:2;top:auto;bottom:0;mask-image:linear-gradient(transparent,#000 7%)}
-    .station .frames {background:#020e24 url(station-night.png) center top/210% auto no-repeat}
+    .station-scene {mask-image:linear-gradient(transparent,#000 7%)}
   }
   .frames::before {
     content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;transition:opacity .8s;
@@ -171,19 +197,24 @@ html:lang(en) .station .lead {font:400 clamp(20px,2vw,39px)/1.28 Georgia,serif}
   .station .winter-link {left:auto;right:5vw;bottom:clamp(9px,calc(5vw - 36px),24px)}
   @media (min-width:1934px) {
     main.memorial {min-height:min(45vw,1080px)}
-    .frames .holiday-photo {max-width:2400px;margin:auto}
+    .station-scene {top:64%;bottom:auto;transform:translateY(-64%)}
   }
 }
 @media(max-width:900px){
-  .station .frames {background:linear-gradient(transparent 25%,#0e0e0e 85%),url(station-night.png) center top/max(240%,1050px) auto no-repeat,#020e24}
-  .frames .holiday-photo {
-    height:auto;aspect-ratio:2;top:auto;bottom:51px;background:none;
+  .station .frames {background:linear-gradient(transparent 25%,#0e0e0e 85%),url(winter.png) center top/max(240%,1050px) auto no-repeat,#020e24}
+  .station-scene {
+    bottom:51px;
     mask-image:linear-gradient(transparent,#000 7%,#000 90%,transparent)
+  }
+  .titles > .station-title {grid-area:1/1/3/2}
+  .station .likeness {
+    width:72px;pointer-events:none;
+    transform:translateY(calc(22px - clamp(285px,82vw,490px)));
   }
   .station .vigil figcaption {bottom:0;justify-content:center}
   .station .vigil .place {position:absolute}
-  html:lang(en) .station .station-title h1 {font-size:clamp(44px,12vw,72px)}
+  html:lang(en) .memorial .station-title h1 {font-size:clamp(44px,12vw,72px)}
   html:lang(en) .station .lead {font-size:clamp(18px,5vw,30px)}
   html:lang(en) .memorial .lead {line-height:clamp(26px,7.63vw,39.36px)}
-  .station .station-title h1 {line-height:1.12}
+  .memorial .station-title h1 {line-height:1.12}
 }

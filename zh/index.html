@@ -36,7 +36,7 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
 #we4jacky a{display:block;width:fit-content;padding:.6rem 0;color:#f5d893;text-decoration:underline;text-underline-offset:.25em}
 #we4jacky a:hover,#we4jacky a:focus{color:white}
 </style>
-<link rel="stylesheet" href="../vigil.css?v=6">
+<link rel="stylesheet" href="../vigil.css?v=7">
 </head>
 <body>
 <!-- Square fallback for messaging clients that look for the first image. -->
@@ -53,7 +53,8 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
 <main class="memorial station">
   <div class="dedication">
     <div class="titles">
-      <div class="photo-title"><span class="likeness" role="img" aria-label="Jacky Liang 梁杰财"></span><small>深切悼念</small><h1>为<em>梁杰财</em>讨公道</h1></div>
+      <span class="likeness" role="img" aria-label="Jacky Liang 梁杰财"></span>
+      <div class="photo-title"><small>深切悼念</small><h1>为<em>梁杰财</em>讨公道</h1></div>
       <div class="station-title"><small>深切悼念</small><h1>为<em>梁杰财</em><br>讨公道</h1></div>
     </div>
     <p class="lead">他只是想回家。 <em>可他再也没能回到家。</em></p>
@@ -67,7 +68,10 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
   </div>
   <figure class="vigil" aria-label="悼念照片">
     <div class="frames">
-      <img class="holiday-photo showing" fetchpriority="high" src="../station-night.png" data-city="圣诞追思" alt="汉密尔顿堡公园大道站的雪夜，圣诞树旁的长椅上放着一顶厨师帽" draggable="false">
+      <div class="station-scene">
+        <img class="holiday-photo showing" fetchpriority="high" src="../winter.png" data-city="圣诞追思" alt="汉密尔顿堡公园大道站的雪夜，长椅上放着厨师帽和点亮的蜡烛" draggable="false">
+        <span class="station-sign" aria-hidden="true"></span>
+      </div>
       <img aria-hidden="true" data-src="../0.jpg" data-city="纽约皇后区" alt="悼念会上，地面排满烛光与鲜花" draggable="false">
       <img aria-hidden="true" data-src="../5.jpg" data-city="曼哈顿" alt="民众在法院外高举标语" draggable="false">
       <img aria-hidden="true" data-src="../13.jpg" data-city="洛杉矶" alt="民众拉起红色横幅，举着梁杰财的肖像" draggable="false">
