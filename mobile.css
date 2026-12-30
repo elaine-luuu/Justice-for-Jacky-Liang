@@ -1,5 +1,5 @@
 .menu-toggle{display:none}
-@media(max-width:900px){
+@media(max-width:1149px){
  header{display:grid;grid-template-columns:1fr auto auto;gap:8px;padding:12px 4%;position:relative;z-index:2}
  header>a{font-size:clamp(16px,4.3vw,21px);gap:7px;line-height:1.18;overflow-wrap:normal}
  header svg{flex:none;width:18px}
@@ -8,6 +8,8 @@
  header nav select{grid-column:2;grid-row:1;width:clamp(98px,27vw,125px);min-height:44px;padding:6px;font-size:16px}
  .menu-toggle{display:grid;place-items:center;grid-column:3;grid-row:1;background:none;color:#f3cf80;border:1px solid #665941;border-radius:6px;width:44px;height:44px;font-size:23px}
  .menu-toggle[aria-expanded=true]+nav a{grid-column:1/-1;display:flex;align-items:center;min-height:46px;border-top:1px solid #ffffff22;padding:10px}
+}
+@media(max-width:900px){
  main.holiday{padding:16px 5% 36px;gap:22px}
  main.holiday .poster{width:min(100%,390px)}
  main>div{width:100%}
@@ -35,20 +37,32 @@
  footer{gap:4px;padding:12px 5% 32px}
 }
 
-#jacky-index {
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:24px;
-  padding-block:40px;
-  border-block:1px solid #444;
+@media(min-width:1150px) and (max-width:1399px) {
+  header {padding-inline:3%;gap:12px}
+  header nav {gap:clamp(9px,1vw,14px)}
+  header nav a,header nav .btn {font-size:14px}
+  header nav .btn {padding-inline:14px}
 }
-#jacky-index h2 {font-size:clamp(30px,3vw,44px);letter-spacing:normal;margin:0 0 12px}
-#jacky-index p {margin:0;max-width:68ch}
-#jacky-index .btn {flex:none;gap:8px;color:#f3cf80;border-color:#ab9464}
-#jacky-index .btn:hover {background:#28251c}
+#jacky-index {
+  display:flex; align-items:center; justify-content:space-between;
+  gap:32px; border-block:1px solid #444;
+  background:linear-gradient(110deg,#1d1b15,#101110 65%);
+}
+#jacky-index h2 {margin:20px 0 14px;letter-spacing:-.02em;line-height:1.15}
+#jacky-index h2 span {display:inline-block;font:italic .62em Georgia,serif;letter-spacing:normal}
+#jacky-index p {margin:0;max-width:65ch;line-height:1.6}
+.index-external {
+  display:inline-flex;align-items:center;gap:14px;flex:none;
+  font:600 16px Arial,sans-serif;color:#f3cf80;
+}
+.index-external svg {
+  box-sizing:border-box;width:46px;height:46px;padding:13px;
+  border-radius:50%;border:1px solid #e8c27b;
+}
+.index-external:is(:hover,:focus-visible) svg {background:#f3cf80;color:#161512}
 @media(max-width:900px){
-  #jacky-index {flex-direction:column;align-items:stretch;padding-block:32px;gap:18px}
+  #jacky-index {flex-direction:column;align-items:flex-start;gap:18px}
+  #jacky-index small {line-height:1.5;letter-spacing:2px}
 }
 
 .social-links {
