@@ -36,6 +36,7 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
 #we4jacky a{display:block;width:fit-content;padding:.6rem 0;color:#f5d893;text-decoration:underline;text-underline-offset:.25em}
 #we4jacky a:hover,#we4jacky a:focus{color:white}
 </style>
+<link rel="stylesheet" href="../vigil.css"><script defer src="../vigil.js"></script>
 </head>
 <body>
 <!-- Square fallback for messaging clients that look for the first image. -->
@@ -49,44 +50,24 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&button.getAttribute('aria-expanded')==='true'){openMenu(false);button.focus()}})
 })()
 </script>
-<main><div>
+<main class="vigil">
+<figure>
+<img class="active" fetchpriority="high" src="../brooklyn-rachel-yu.jpg" alt="布魯克林燭光守夜">
+<img fetchpriority="low" src="../0.jpg" alt="皇后區燭光守夜">
+<img fetchpriority="low" src="../5.jpg" alt="曼哈頓">
+<img fetchpriority="low" src="../13.jpg" alt="洛杉磯">
+<img fetchpriority="low" src="../34.jpg" alt="倫敦">
+<figcaption>
+<output aria-live="off">布魯克林燭光守夜 · 1 / 5</output>
+<button aria-label="上一張">‹</button>
+<button aria-label="暫停" data-pause="暫停" data-play="播放">Ⅱ</button>
+<button aria-label="下一張">›</button>
+</figcaption></figure>
+<div>
   <div lang="en" class="greeting">Merry Christmas,<br>Jacky.</div>
   <span class="likeness" role="img" aria-label="Jacky Liang 梁杰财"></span><small>深切悼念</small><h1>為<em>梁傑財</em>討公道</h1><p class="lead">他只是想回家。 <em>可他再也沒能回到家。</em></p>
   <div class="wish">每個人都理應平安回家</div>
-  <div class="actions"><a class="btn gold" href="#we4jacky">WE4JACKY</a><a class="btn" href="#petitions">請願連署</a><a class="btn" href="#archive">瀏覽檔案</a><a class="support">支持家屬</a></div></div><aside>紐約皇后區燭光悼念會 · 12月12日</aside><script>
-(()=>{
- const hero=document.currentScript.parentElement
- const end=Date.parse('2027-01-16T00:00:00-05:00')
- const poster=document.createElement('a')
- poster.className='poster'
- poster.href="../portrait.png"
- function update(){
-   const remaining=end-Date.now()
-   if(remaining<=0){hero.classList.remove('holiday');poster.remove();return}
-   if(!poster.isConnected){
-     poster.textContent='查看完整海報'
-     hero.append(poster)
-     hero.classList.add('holiday')
-     const base='https://raw.githubusercontent.com/elaine-luuu/Justice-for-Jacky-Liang/main/Instagram/'
-     for(const name of ['portrait','snow']){
-       const image=new Image()
-       image.onload=()=>{
-         if(Date.now()>=end)return
-         if(name==='portrait')poster.href=image.src
-         else{
-           hero.style.setProperty('--snow','url("'+image.src+'")')
-           hero.classList.add('snow')
-         }
-       }
-       image.src=base+name+'.jpg'
-     }
-   }
-   setTimeout(update,Math.min(remaining,2147483647))
- }
- update()
- window.addEventListener('pageshow',()=>{if(Date.now()>=end)update()})
-})()
-</script></main>
+  <div class="actions"><a class="btn gold" href="#we4jacky">WE4JACKY</a><a class="btn" href="#petitions">請願連署</a><a class="btn" href="#archive">瀏覽檔案</a><a class="support">支持家屬</a></div></div></main>
 <section id="story"><small>梁傑財的故事</small>
 <p class="story-intro">他只是想回家。 <em>可他再也沒能回到家。</em></p>
 <p>2026 年 11 月 25 日，42 歲的梁傑財（Jacky Jie Cai Liang）下班後搭地鐵回家，在紐約布魯克林遭到暴力襲擊。他是一名來自中國的移民，也是一位勤懇的廚師。</p><p>九天後，12 月 4 日，他因傷離世。</p><p>一個家庭失去了至親，社區失去了一位熱心付出的成員。一次平常的歸途，成了一場無法挽回的悲劇。</p>
