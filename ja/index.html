@@ -36,7 +36,7 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
 #we4jacky a{display:block;width:fit-content;padding:.6rem 0;color:#f5d893;text-decoration:underline;text-underline-offset:.25em}
 #we4jacky a:hover,#we4jacky a:focus{color:white}
 </style>
-<link rel="stylesheet" href="../vigil.css"><script defer src="../vigil.js"></script>
+<link rel="stylesheet" href="../vigil.css?v=2">
 </head>
 <body>
 <!-- Square fallback for messaging clients that look for the first image. -->
@@ -50,24 +50,41 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&button.getAttribute('aria-expanded')==='true'){openMenu(false);button.focus()}})
 })()
 </script>
-<main class="vigil">
-<figure>
-<img class="active" fetchpriority="high" src="../brooklyn-rachel-yu.jpg" alt="ブルックリンの追悼集会">
-<img fetchpriority="low" src="../0.jpg" alt="クイーンズの追悼集会">
-<img fetchpriority="low" src="../5.jpg" alt="マンハッタン">
-<img fetchpriority="low" src="../13.jpg" alt="ロサンゼルス">
-<img fetchpriority="low" src="../34.jpg" alt="ロンドン">
-<figcaption>
-<output aria-live="off">ブルックリンの追悼集会 · 1 / 5</output>
-<button aria-label="前の写真">‹</button>
-<button aria-label="一時停止" data-pause="一時停止" data-play="再生">Ⅱ</button>
-<button aria-label="次の写真">›</button>
-</figcaption></figure>
-<div>
-  <div lang="en" class="greeting">Merry Christmas,<br>Jacky.</div>
-  <span class="likeness" role="img" aria-label="Jacky Liang 梁杰财"></span><small>哀悼の意を込めて</small><h1><em>ジャッキー・リャン</em>さんに<br>正義を</h1><p class="lead">ただ家に帰ろうとしていただけでした。 <em>けれど、家に帰ることは二度とありませんでした。</em></p>
-  <div lang="en" class="wish">Everyone deserves to<br> make it home safely.</div>
-  <div class="actions"><a class="btn gold" href="#we4jacky">WE4JACKY</a><a class="btn" href="#petitions">署名活動</a><a class="btn" href="#archive">資料を見る</a><a class="support">ご遺族を支援する</a></div></div></main>
+<main class="memorial">
+  <div class="dedication">
+    <span class="likeness" role="img" aria-label="Jacky Liang 梁杰财"></span><small>哀悼の意を込めて</small><h1><em>ジャッキー・リャン</em>さんに<br>正義を</h1><p class="lead">ただ家に帰ろうとしていただけでした。 <em>けれど、家に帰ることは二度とありませんでした。</em></p>
+    <div class="actions"><a class="btn gold" href="#we4jacky">WE4JACKY</a><a class="btn" href="#petitions">署名活動</a><a class="btn" href="#archive">資料を見る</a><a class="support">ご遺族を支援する</a></div>
+    <button class="winter-link" aria-label="クリスマスカードを開く" aria-haspopup="dialog" hidden>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 1Q12 12 1 12Q12 12 12 23Q12 12 23 12Q12 12 12 1Z"/></svg>
+      <i lang="en">Merry Christmas, Jacky.</i> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+    </button>
+  </div>
+  <figure class="vigil" aria-label="追悼写真">
+    <div class="frames">
+      <img class="showing" fetchpriority="high" src="../brooklyn-rachel-yu.jpg" data-city="ニューヨーク・ブルックリン" alt="街角に手向けられた花束とろうそく" draggable="false">
+      <img aria-hidden="true" data-src="../0.jpg" data-city="ニューヨーク・クイーンズ" alt="追悼集会で路上に並べられたろうそくと花" draggable="false">
+      <img aria-hidden="true" data-src="../5.jpg" data-city="マンハッタン" alt="裁判所の前でプラカードを掲げる人々" draggable="false">
+      <img aria-hidden="true" data-src="../13.jpg" data-city="ロサンゼルス" alt="赤い横断幕とジャッキーの肖像を掲げる人々" draggable="false">
+      <img aria-hidden="true" data-src="../34.jpg" data-city="ロンドン" alt="ビッグ・ベン近くでプラカードを掲げる人々" draggable="false">
+    </div>
+    <figcaption>
+      <div class="place" aria-live="off" aria-atomic="true"><b>ニューヨーク・ブルックリン</b><time datetime="2026-12-12">2026年12月12日</time></div>
+      <div class="vigil-controls" role="group" aria-label="追悼写真" dir="ltr">
+        <button class="back" aria-label="前の写真"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="dot" aria-label="1 / 5 · ニューヨーク・ブルックリン" aria-pressed="true"></button><button class="dot" aria-label="2 / 5 · ニューヨーク・クイーンズ" aria-pressed="false"></button><button class="dot" aria-label="3 / 5 · マンハッタン" aria-pressed="false"></button><button class="dot" aria-label="4 / 5 · ロサンゼルス" aria-pressed="false"></button><button class="dot" aria-label="5 / 5 · ロンドン" aria-pressed="false"></button>
+        <button class="forward" aria-label="次の写真"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="playback" aria-label="一時停止" data-play="再生" data-pause="一時停止">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 4l13 8-13 8Z"/></svg>
+        </button>
+      </div>
+    </figcaption>
+  </figure>
+  <dialog class="winter-card" aria-label="クリスマスカードを開く">
+    <button aria-label="閉じる"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg></button>
+    <img data-src="../preview-winter-ja.jpg" alt="Merry Christmas, Jacky. Everyone deserves to make it home safely.">
+  </dialog>
+</main>
+<script src="../vigil.js?v=2"></script>
 <section id="story"><small>ジャッキーさんのこと</small>
 <p class="story-intro">ただ家に帰ろうとしていただけでした。 <em>けれど、家に帰ることは二度とありませんでした。</em></p>
 <p>2026年11月25日、中国から移住し、料理人として懸命に働いていたジャッキー・リャンさん（Jacky Jie Cai Liang、42歳）は、仕事を終えて地下鉄で帰宅する途中、ニューヨークのブルックリンで激しい暴行を受けました。</p><p>9日後の12月4日、ジャッキーさんはそのときのけががもとで亡くなりました。</p><p>家族は愛する人を、地域は献身的な仲間を失いました。いつもの帰り道が、取り返しのつかない悲劇に終わりました。</p>

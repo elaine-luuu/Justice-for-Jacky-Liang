@@ -1,35 +1,107 @@
 (() => {
-  const frame = document.querySelector('.vigil figure')
-  const photos = [...frame.querySelectorAll('img')]
-  const [back, toggle, next] = frame.querySelectorAll('button')
+  const hero = document.querySelector('.memorial')
+  const gallery = hero.querySelector('.vigil')
+  const frames = [...gallery.querySelectorAll('.frames img')]
+  const dots = [...gallery.querySelectorAll('.dot')]
+  const toggle = gallery.querySelector('.playback')
+  const caption = gallery.querySelector('.place')
   const motion = matchMedia('(prefers-reduced-motion: reduce)')
-  let playing = !motion.matches
-  let current = 0
-  let timer
-  function schedule() {
-    clearTimeout(timer)
-    toggle.textContent = ''
-    toggle.classList.toggle('playing', playing)
-    toggle.setAttribute('aria-label', playing ? toggle.dataset.pause : toggle.dataset.play)
-    if (playing && !document.hidden) timer = setTimeout(() => show(1), 6500)
+  const card = hero.querySelector('.winter-card')
+  let playing = !motion.matches && !navigator.connection?.saveData
+  let current = 0, requested = 0, timer, revision = 0
+  let visible = true
+
+  function load(i) {
+    const frame = frames[i]
+    if (!frame.hasAttribute('src')) frame.src = frame.dataset.src
+    return frame
   }
-  function show(step) {
-    for (let i = 1; i <= photos.length; i++) {
-      const index = (current + step * i + photos.length) % photos.length
-      const photo = photos[index]
-      if (!photo.naturalWidth) continue
-      photos[current].classList.remove('active')
-      current = index
-      photo.classList.add('active')
-      frame.querySelector('output').textContent = photo.alt + ' · ' + (index + 1) + ' / ' + photos.length
+  function updateControls() {
+    clearTimeout(timer)
+    toggle.classList.toggle('paused', !playing)
+    toggle.setAttribute('aria-label', playing ? toggle.dataset.pause : toggle.dataset.play)
+    caption.setAttribute('aria-live', playing ? 'off' : 'polite')
+  }
+  function schedule() {
+    updateControls()
+    if (playing && visible && !document.hidden && !card.open) {
+      load((current + 1) % frames.length)
+      timer = setTimeout(() => show(current + 1), 7000)
+    }
+  }
+  async function show(index, manual = false) {
+    const id = ++revision
+    requested = (index + frames.length) % frames.length
+    if (manual) playing = false
+    updateControls()
+    for (let n = 0; n < frames.length; n++) {
+      const i = (requested + n) % frames.length
+      const frame = load(i)
+      try { await frame.decode() } catch {
+        if (id !== revision) return
+        continue
+      }
+      if (id !== revision) return
+      current = requested = i
+      frames.forEach((image, j) => {
+        image.classList.toggle('showing', j === i)
+        image.setAttribute('aria-hidden', String(j !== i))
+        dots[j].setAttribute('aria-pressed', String(j === i))
+      })
+      caption.querySelector('b').textContent = frame.dataset.city
       break
     }
     schedule()
   }
-  back.onclick = () => show(-1)
-  next.onclick = () => show(1)
+  dots.forEach((dot, i) => dot.onclick = () => show(i, true))
+  gallery.querySelector('.back').onclick = () => show(requested - 1, true)
+  gallery.querySelector('.forward').onclick = () => show(requested + 1, true)
   toggle.onclick = () => { playing = !playing; schedule() }
+  gallery.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+      e.preventDefault()
+      show(requested + (e.key === 'ArrowRight' ? 1 : -1), true)
+    }
+  })
+  let start
+  gallery.addEventListener('touchstart', e => {
+    start = e.touches.length === 1 && !e.target.closest('button') ? e.touches[0] : null
+  }, {passive:true})
+  gallery.addEventListener('touchcancel', () => start = null)
+  gallery.addEventListener('touchend', e => {
+    if (!start) return
+    const dx = e.changedTouches[0].clientX - start.clientX
+    const dy = e.changedTouches[0].clientY - start.clientY
+    start = null
+    if (Math.abs(dx) > Math.max(40, Math.abs(dy) * 1.5)) show(requested + (dx < 0 ? 1 : -1), true)
+  }, {passive:true})
+  motion.addEventListener('change', e => { if (e.matches) { playing = false; schedule() } })
   document.addEventListener('visibilitychange', schedule)
-  motion.onchange = () => { playing = !motion.matches; schedule() }
-  schedule()
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting
+      schedule()
+    }).observe(gallery)
+  }
+  const winter = hero.querySelector('.winter-link')
+  const until = Date.parse('2027-01-16T00:00:00-05:00')
+  function season() {
+    const remaining = until - Date.now()
+    winter.hidden = remaining <= 0
+    if (!winter.hidden) setTimeout(season, Math.min(remaining, 2147483647))
+  }
+  winter.onclick = () => {
+    const poster = card.querySelector('img')
+    poster.src = poster.dataset.src
+    card.showModal()
+    schedule()
+  }
+  card.onclick = e => { if (e.target === card || e.target.closest('button')) card.close() }
+  card.onclose = schedule
+  season()
+  if (frames[0].complete && !frames[0].naturalWidth) show(1)
+  else {
+    frames[0].addEventListener('error', () => show(1), {once:true})
+    schedule()
+  }
 })()

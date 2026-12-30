@@ -36,7 +36,7 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
 #we4jacky a{display:block;width:fit-content;padding:.6rem 0;color:#f5d893;text-decoration:underline;text-underline-offset:.25em}
 #we4jacky a:hover,#we4jacky a:focus{color:white}
 </style>
-<link rel="stylesheet" href="../vigil.css"><script defer src="../vigil.js"></script>
+<link rel="stylesheet" href="../vigil.css?v=2">
 </head>
 <body>
 <!-- Square fallback for messaging clients that look for the first image. -->
@@ -50,24 +50,41 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&button.getAttribute('aria-expanded')==='true'){openMenu(false);button.focus()}})
 })()
 </script>
-<main class="vigil">
-<figure>
-<img class="active" fetchpriority="high" src="../brooklyn-rachel-yu.jpg" alt="Thắp nến tại Brooklyn">
-<img fetchpriority="low" src="../0.jpg" alt="Thắp nến tại Queens">
-<img fetchpriority="low" src="../5.jpg" alt="Manhattan">
-<img fetchpriority="low" src="../13.jpg" alt="Los Angeles">
-<img fetchpriority="low" src="../34.jpg" alt="Luân Đôn">
-<figcaption>
-<output aria-live="off">Thắp nến tại Brooklyn · 1 / 5</output>
-<button aria-label="Ảnh trước">‹</button>
-<button aria-label="Tạm dừng" data-pause="Tạm dừng" data-play="Phát">Ⅱ</button>
-<button aria-label="Ảnh tiếp">›</button>
-</figcaption></figure>
-<div>
-  <div lang="en" class="greeting">Merry Christmas,<br>Jacky.</div>
-  <span class="likeness" role="img" aria-label="Jacky Liang 梁杰财"></span><small>Kính nhớ</small><h1>Công lý cho <br><em>Jacky Liang</em></h1><p class="lead">Anh chỉ muốn về nhà. <em>Nhưng anh đã không bao giờ về được nhà.</em></p>
-  <div lang="en" class="wish">Everyone deserves to<br> make it home safely.</div>
-  <div class="actions"><a class="btn gold" href="#we4jacky">WE4JACKY</a><a class="btn" href="#petitions">Kiến nghị</a><a class="btn" href="#archive">Xem kho tư liệu</a><a class="support">Ủng hộ gia đình</a></div></div></main>
+<main class="memorial">
+  <div class="dedication">
+    <span class="likeness" role="img" aria-label="Jacky Liang 梁杰财"></span><small>Kính nhớ</small><h1>Công lý cho <br><em>Jacky Liang</em></h1><p class="lead">Anh chỉ muốn về nhà. <em>Nhưng anh đã không bao giờ về được nhà.</em></p>
+    <div class="actions"><a class="btn gold" href="#we4jacky">WE4JACKY</a><a class="btn" href="#petitions">Kiến nghị</a><a class="btn" href="#archive">Xem kho tư liệu</a><a class="support">Ủng hộ gia đình</a></div>
+    <button class="winter-link" aria-label="Mở thiệp Giáng sinh" aria-haspopup="dialog" hidden>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 1Q12 12 1 12Q12 12 12 23Q12 12 23 12Q12 12 12 1Z"/></svg>
+      <i lang="en">Merry Christmas, Jacky.</i> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+    </button>
+  </div>
+  <figure class="vigil" aria-label="Ảnh tưởng niệm">
+    <div class="frames">
+      <img class="showing" fetchpriority="high" src="../brooklyn-rachel-yu.jpg" data-city="Brooklyn, New York" alt="Hoa và nến tưởng niệm ở góc phố" draggable="false">
+      <img aria-hidden="true" data-src="../0.jpg" data-city="Queens, New York" alt="Nến và hoa xếp trên vỉa hè trong buổi tưởng niệm" draggable="false">
+      <img aria-hidden="true" data-src="../5.jpg" data-city="Manhattan" alt="Mọi người giơ biểu ngữ trước tòa án" draggable="false">
+      <img aria-hidden="true" data-src="../13.jpg" data-city="Los Angeles" alt="Đám đông giương băng rôn đỏ và ảnh Jacky" draggable="false">
+      <img aria-hidden="true" data-src="../34.jpg" data-city="Luân Đôn" alt="Mọi người giơ biểu ngữ gần tháp đồng hồ Big Ben" draggable="false">
+    </div>
+    <figcaption>
+      <div class="place" aria-live="off" aria-atomic="true"><b>Brooklyn, New York</b><time datetime="2026-12-12">12 tháng 12 năm 2026</time></div>
+      <div class="vigil-controls" role="group" aria-label="Ảnh tưởng niệm" dir="ltr">
+        <button class="back" aria-label="Ảnh trước"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="dot" aria-label="1 / 5 · Brooklyn, New York" aria-pressed="true"></button><button class="dot" aria-label="2 / 5 · Queens, New York" aria-pressed="false"></button><button class="dot" aria-label="3 / 5 · Manhattan" aria-pressed="false"></button><button class="dot" aria-label="4 / 5 · Los Angeles" aria-pressed="false"></button><button class="dot" aria-label="5 / 5 · Luân Đôn" aria-pressed="false"></button>
+        <button class="forward" aria-label="Ảnh tiếp theo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="playback" aria-label="Tạm dừng" data-play="Phát trình chiếu" data-pause="Tạm dừng">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 4l13 8-13 8Z"/></svg>
+        </button>
+      </div>
+    </figcaption>
+  </figure>
+  <dialog class="winter-card" aria-label="Mở thiệp Giáng sinh">
+    <button aria-label="Đóng"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg></button>
+    <img data-src="../preview-winter-vi.jpg" alt="Merry Christmas, Jacky. Everyone deserves to make it home safely.">
+  </dialog>
+</main>
+<script src="../vigil.js?v=2"></script>
 <section id="story"><small>Câu chuyện của Jacky</small>
 <p class="story-intro">Anh chỉ muốn về nhà. <em>Nhưng anh đã không bao giờ về được nhà.</em></p>
 <p>Ngày 25 tháng 11 năm 2026, Jacky Jie Cai Liang, 42 tuổi, một người nhập cư từ Trung Quốc và là đầu bếp chăm chỉ, bị tấn công dã man ở Brooklyn, New York khi đang đi tàu điện ngầm về nhà sau giờ làm.</p><p>Chín ngày sau, vào ngày 4 tháng 12, anh qua đời vì những vết thương đó.</p><p>Một gia đình mất đi người thân yêu. Cộng đồng mất đi một thành viên tận tâm. Chuyến về nhà bình thường kết thúc trong bi kịch không thể cứu vãn.</p>

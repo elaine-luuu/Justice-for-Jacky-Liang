@@ -36,7 +36,7 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
 #we4jacky a{display:block;width:fit-content;padding:.6rem 0;color:#f5d893;text-decoration:underline;text-underline-offset:.25em}
 #we4jacky a:hover,#we4jacky a:focus{color:white}
 </style>
-<link rel="stylesheet" href="../vigil.css"><script defer src="../vigil.js"></script>
+<link rel="stylesheet" href="../vigil.css?v=2">
 </head>
 <body>
 <!-- Square fallback for messaging clients that look for the first image. -->
@@ -50,24 +50,41 @@ main .lead{font:clamp(22px,2.2vw,36px)/1.32 Georgia,serif;max-width:28ch;text-wr
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&button.getAttribute('aria-expanded')==='true'){openMenu(false);button.focus()}})
 })()
 </script>
-<main class="vigil">
-<figure>
-<img class="active" fetchpriority="high" src="../brooklyn-rachel-yu.jpg" alt="布魯克林燭光守夜">
-<img fetchpriority="low" src="../0.jpg" alt="皇后區燭光守夜">
-<img fetchpriority="low" src="../5.jpg" alt="曼哈頓">
-<img fetchpriority="low" src="../13.jpg" alt="洛杉磯">
-<img fetchpriority="low" src="../34.jpg" alt="倫敦">
-<figcaption>
-<output aria-live="off">布魯克林燭光守夜 · 1 / 5</output>
-<button aria-label="上一張">‹</button>
-<button aria-label="暫停" data-pause="暫停" data-play="播放">Ⅱ</button>
-<button aria-label="下一張">›</button>
-</figcaption></figure>
-<div>
-  <div lang="en" class="greeting">Merry Christmas,<br>Jacky.</div>
-  <span class="likeness" role="img" aria-label="Jacky Liang 梁杰财"></span><small>深切悼念</small><h1>為<em>梁傑財</em>討公道</h1><p class="lead">他只是想回家。 <em>可他再也沒能回到家。</em></p>
-  <div class="wish">每個人都理應平安回家</div>
-  <div class="actions"><a class="btn gold" href="#we4jacky">WE4JACKY</a><a class="btn" href="#petitions">請願連署</a><a class="btn" href="#archive">瀏覽檔案</a><a class="support">支持家屬</a></div></div></main>
+<main class="memorial">
+  <div class="dedication">
+    <span class="likeness" role="img" aria-label="Jacky Liang 梁杰财"></span><small>深切悼念</small><h1>為<em>梁傑財</em>討公道</h1><p class="lead">他只是想回家。 <em>可他再也沒能回到家。</em></p>
+    <div class="actions"><a class="btn gold" href="#we4jacky">WE4JACKY</a><a class="btn" href="#petitions">請願連署</a><a class="btn" href="#archive">瀏覽檔案</a><a class="support">支持家屬</a></div>
+    <button class="winter-link" aria-label="開啟聖誕紀念卡" aria-haspopup="dialog" hidden>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 1Q12 12 1 12Q12 12 12 23Q12 12 23 12Q12 12 12 1Z"/></svg>
+      <i lang="en">Merry Christmas, Jacky.</i> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+    </button>
+  </div>
+  <figure class="vigil" aria-label="悼念照片">
+    <div class="frames">
+      <img class="showing" fetchpriority="high" src="../brooklyn-rachel-yu.jpg" data-city="紐約布魯克林" alt="街角的花束與悼念蠟燭" draggable="false">
+      <img aria-hidden="true" data-src="../0.jpg" data-city="紐約皇后區" alt="悼念會上，地面排滿燭光與鮮花" draggable="false">
+      <img aria-hidden="true" data-src="../5.jpg" data-city="曼哈頓" alt="民眾在法院外高舉標語" draggable="false">
+      <img aria-hidden="true" data-src="../13.jpg" data-city="洛杉磯" alt="民眾拉起紅色橫幅，舉著梁傑財的肖像" draggable="false">
+      <img aria-hidden="true" data-src="../34.jpg" data-city="倫敦" alt="民眾在大笨鐘附近舉牌聲援" draggable="false">
+    </div>
+    <figcaption>
+      <div class="place" aria-live="off" aria-atomic="true"><b>紐約布魯克林</b><time datetime="2026-12-12">2026 年 12 月 12 日</time></div>
+      <div class="vigil-controls" role="group" aria-label="悼念照片" dir="ltr">
+        <button class="back" aria-label="上一張"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="dot" aria-label="1 / 5 · 紐約布魯克林" aria-pressed="true"></button><button class="dot" aria-label="2 / 5 · 紐約皇后區" aria-pressed="false"></button><button class="dot" aria-label="3 / 5 · 曼哈頓" aria-pressed="false"></button><button class="dot" aria-label="4 / 5 · 洛杉磯" aria-pressed="false"></button><button class="dot" aria-label="5 / 5 · 倫敦" aria-pressed="false"></button>
+        <button class="forward" aria-label="下一張"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="playback" aria-label="暫停輪播" data-play="播放輪播" data-pause="暫停輪播">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 4l13 8-13 8Z"/></svg>
+        </button>
+      </div>
+    </figcaption>
+  </figure>
+  <dialog class="winter-card" aria-label="開啟聖誕紀念卡">
+    <button aria-label="關閉"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg></button>
+    <img data-src="../preview-winter-zh-hant.jpg" alt="Merry Christmas, Jacky. 每個人都理應平安回家">
+  </dialog>
+</main>
+<script src="../vigil.js?v=2"></script>
 <section id="story"><small>梁傑財的故事</small>
 <p class="story-intro">他只是想回家。 <em>可他再也沒能回到家。</em></p>
 <p>2026 年 11 月 25 日，42 歲的梁傑財（Jacky Jie Cai Liang）下班後搭地鐵回家，在紐約布魯克林遭到暴力襲擊。他是一名來自中國的移民，也是一位勤懇的廚師。</p><p>九天後，12 月 4 日，他因傷離世。</p><p>一個家庭失去了至親，社區失去了一位熱心付出的成員。一次平常的歸途，成了一場無法挽回的悲劇。</p>

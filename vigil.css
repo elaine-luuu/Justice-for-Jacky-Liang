@@ -1,26 +1,104 @@
-main.vigil{background:#080908;padding:4% 5%;overflow:hidden}
-main.vigil:before{display:none}
-main.vigil>div{width:48%;max-width:none}
-.vigil figure{position:absolute;inset:0 0 0 45%;margin:0;background:#080908}
-.vigil figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s}
-.vigil figure img:first-child{object-position:center 62%}
-.vigil figure img.active{opacity:1}
-.vigil figure:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#080908,transparent 32%),linear-gradient(transparent 67%,#000e);pointer-events:none}
-.vigil>div{position:relative;z-index:1;pointer-events:none}
-.vigil>div>*{pointer-events:auto}
-.vigil figcaption{position:absolute;bottom:22px;right:6%;left:18%;z-index:2;display:flex;align-items:center;justify-content:flex-end;gap:6px;color:white;font:15px/1.4 Arial;text-shadow:0 1px 4px black}
-.vigil output{margin-right:8px;text-align:right}
-.vigil button{width:44px;height:44px;flex:none;border-radius:50%;background:#080908b0;color:#ffde99;border:1px solid #ffde9990;font:22px Arial;cursor:pointer}
-.vigil button:hover,.vigil button:focus-visible{background:#f3cf80;color:#111}
-@media(max-width:900px){
- main.vigil{display:block;padding:0 0 30px;min-height:0}
- main.vigil>div{width:auto;padding:0 5%;margin-top:-38px}
- .vigil figure{position:relative;inset:auto;height:clamp(310px,85vw,500px)}
- .vigil figure:after{background:linear-gradient(transparent 56%,#080908)}
- .vigil figcaption{left:4%;right:4%;bottom:42px;justify-content:space-between}
- .vigil output{margin-right:auto;text-align:left}
- .vigil .likeness{width:84px;margin-bottom:16px}
+main.memorial {
+  --ink:#0e0e0e;
+  --warm:#f3cf87;
+  display:flex;
+  background:var(--ink);
+  min-height:clamp(640px,49vw,870px);
+  padding:clamp(48px,5vw,95px) 0 clamp(36px,4vw,78px) 6%;
+  border-bottom:1px solid #ffffff20;
 }
-@media(prefers-reduced-motion:reduce){.vigil figure img{transition:none}}
-.vigil button[data-play]::before{content:"";display:block;margin:auto;width:0;border:7px solid transparent;border-right:0;border-left:12px solid currentColor}
-.vigil button.playing::before{width:5px;height:14px;border:0;border-inline:4px solid currentColor;box-sizing:content-box}
+main.memorial::before { content:none }
+.memorial .dedication {width:47%;max-width:790px;z-index:1;pointer-events:none}
+.memorial .dedication > * {pointer-events:auto}
+.memorial .likeness {width:clamp(100px,8vw,145px);margin:0 0 31px 6px}
+.memorial small {font:600 clamp(11px,.9vw,15px)/1.4 Arial;letter-spacing:.18em}
+.memorial small::before {width:28px;vertical-align:middle;margin-right:12px}
+html .memorial h1 {margin:6px 0 0;font-size:clamp(55px,6.3vw,115px);line-height:1.1;color:#ffe0a5;text-shadow:0 2px 15px #0009}
+.memorial h1 span {display:inline-block;font:normal .39em/1.1 serif;letter-spacing:.04em;color:var(--warm);white-space:nowrap}
+html:lang(ja) .memorial h1 {font:500 min(3.3vw,62px)/1.35 serif}
+html:lang(ko) .memorial h1,html:lang(ru) .memorial h1,html:lang(vi) .memorial h1 {font-size:min(4.6vw,85px)}
+html:lang(ru) .memorial h1 {font-family:Georgia,serif;font-weight:400}
+html .memorial .lead {color:#f6eee0;font-size:clamp(25px,2.42vw,46px);line-height:1.23;max-width:none;text-shadow:0 1px 6px #000;margin:18px 0 0}
+html:lang(ru) .memorial .lead,html:lang(ko) .memorial .lead,html:lang(ja) .memorial .lead {font:400 min(2vw,31px)/1.5 Georgia,serif}
+.memorial .lead em {color:inherit}
+.memorial .actions {display:grid;grid-template-columns:max-content max-content;align-items:center;gap:8px 12px;margin:32px 0 0;max-width:100%}
+.memorial .actions .btn {padding:15px clamp(20px,2vw,44px);min-width:145px}
+.memorial .actions a:nth-child(n+3) {padding:6px 0;min-height:40px;font:normal 15px/1.4 Arial;color:#eee6d8;border:0;min-width:0}
+.memorial button {color:#fff6e4;background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;border:0;padding:0;touch-action:manipulation}
+.memorial button[hidden] {display:none}
+.memorial button:focus-visible,.memorial a:focus-visible {outline:2px solid var(--warm);outline-offset:2px}
+.memorial .winter-link {gap:10px;color:var(--warm);margin-top:24px;min-height:44px}
+.winter-link i {font:italic 700 23px/1.1 "Cormorant Garamond",Georgia,serif}
+.winter-link svg:first-child {width:17px;fill:currentColor}
+.winter-link svg:last-child {width:16px}
+.winter-link:hover i {color:white}
+.winter-card {width:min(96vw,1200px);max-width:96vw;padding:0;border:none;background:#06152b;border-radius:6px}
+.winter-card::backdrop {background:#040405ed}
+.winter-card img {margin:0;aspect-ratio:1200/630;max-height:88svh;object-fit:contain}
+.winter-card button {position:absolute;right:6px;top:6px;background:#000a;border-radius:50%;width:44px;height:44px}
+.vigil {margin:0;position:absolute;inset:0 0 0 31%;touch-action:pan-y pinch-zoom;isolation:isolate}
+.frames,.frames::after,.frames img {position:absolute;inset:0;width:100%;height:100%}
+.frames {overflow:hidden;z-index:-1;background:var(--ink)}
+.frames img {aspect-ratio:auto;border-radius:0;margin:0;object-fit:cover;opacity:0;transition:opacity 1.05s ease-in-out;user-select:none;object-position:50% var(--focus,52%)}
+.frames img.showing {opacity:1}
+.frames img:first-child {--focus:99%;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 94%,transparent)}
+.frames img:nth-child(5) {--focus:87%}
+.frames::after {content:"";background:linear-gradient(90deg,var(--ink) 0%,#0e0e0ee0 10%,#0e0e0e7a 31%,transparent 55%),linear-gradient(0deg,#090a0bea,transparent 31%)}
+.vigil figcaption {position:absolute;bottom:28px;right:6vw;left:27%;display:flex;align-items:center;justify-content:space-between;gap:10px;color:white;text-shadow:0 2px 6px #000}
+.place b,.place time {display:block}
+.place b {font:500 clamp(18px,1.55vw,28px)/1.2 Georgia,serif}
+.place time {font:13px/1.5 Arial;color:#e2dcd2;margin-top:3px}
+.vigil-controls {display:flex;align-items:center;gap:0;flex-shrink:0}
+.vigil-controls button {min-width:44px;height:44px;border-radius:50%;transition:background .2s}
+.vigil-controls .dot {min-width:24px}
+.dot::before {content:"";height:7px;width:7px;border-radius:50%;background:#ffffff85;box-shadow:0 0 4px #0007}
+.dot[aria-pressed=true]::before {background:var(--warm);box-shadow:0 0 0 3px #edc47947}
+.forward svg {transform:rotate(180deg)}
+.vigil-controls .playback {border:1px solid #fffa;margin-left:10px}
+.playback svg {width:17px;stroke-width:3.8}
+.playback svg+svg {stroke-width:1;fill:currentColor}
+.playback:not(.paused) svg+svg,.playback.paused svg:first-child {display:none}
+@media (hover:hover) {
+  .vigil-controls button:not(.dot):hover {background:#fff2}
+  .dot:hover::before {background:white}
+}
+@media (min-width:901px) and (max-width:1150px) {
+  .vigil figcaption {left:24%;right:3vw}
+  .vigil .place b {font-size:17px}
+  .memorial .actions .btn:nth-child(-n+2) {min-width:140px}
+}
+@media (max-width:900px) {
+  main.memorial {display:flex;flex-direction:column;min-height:0;padding:0 0 25px;align-items:stretch}
+  .memorial .dedication {padding:0 5%;width:100%;max-width:none;text-align:center}
+  .vigil {position:relative;inset:auto;order:-1;width:100%;height:clamp(285px,82vw,490px)}
+  .frames::after {background:linear-gradient(0deg,var(--ink) 0%,#0e0e0ebf 13%,transparent 37%)}
+  .vigil figcaption {left:5%;right:5%;bottom:16px;gap:3px}
+  .place b {font:600 14px/1.25 Arial;text-wrap:balance}
+  .place time {font-size:11px;margin-top:3px}
+  .vigil-controls button {min-width:36px}
+  .vigil-controls .dot {min-width:24px}
+  .vigil-controls .playback {width:36px;height:36px;margin-left:4px}
+  .memorial .likeness {width:72px;margin:10px auto 20px}
+  .memorial small::before,.memorial small::after {content:"";display:inline-block;width:22px;border-top:1px solid;vertical-align:middle;margin:0 10px}
+  html .memorial h1 {font-size:clamp(39px,11vw,66px);margin:4px auto 0}
+  html:lang(zh) .memorial h1 {font-size:min(10.5vw,64px);margin:4px auto}
+  html:lang(ja) .memorial h1,html:lang(ko) .memorial h1,html:lang(vi) .memorial h1,html:lang(ru) .memorial h1 {font-size:min(8.7vw,50px)}
+  html .memorial .lead,html:lang(zh) .memorial .lead {font-size:clamp(21px,6.2vw,32px);margin:12px auto 0}
+  html:lang(ru) .memorial .lead,html:lang(ko) .memorial .lead,html:lang(ja) .memorial .lead {font-size:clamp(16px,4.3vw,24px);margin-top:10px}
+  .memorial .actions {grid-template-columns:1fr 1fr;max-width:425px;margin:23px auto 0;gap:4px 10px}
+  .memorial .actions a:first-child {grid-column:auto}
+  .memorial .actions .btn {min-width:0;padding:11px 4px;font-size:15px}
+  .memorial .actions a:nth-child(n+3) {font-size:14px;min-height:44px}
+  .memorial .winter-link {margin:8px auto 0}
+}
+@media (max-width:535px) {
+  .vigil figcaption {flex-direction:column;bottom:0;gap:1px}
+  .place {display:flex;align-items:center;gap:8px;justify-content:center}
+  .place time {margin:0;font-size:12px}
+  .place time::before {content:"·";margin-right:8px}
+  .place b {font-size:13px}
+  .vigil-controls button {min-width:44px}
+  .vigil-controls .playback {height:38px;min-width:38px;margin-left:6px}
+  .frames::after {background:linear-gradient(0deg,var(--ink),#0e0e0e91 24%,transparent 48%)}
+}
+@media(prefers-reduced-motion:reduce){.frames img{transition:none}}
