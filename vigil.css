@@ -2,7 +2,7 @@ main.memorial {
   --ink:#0e0e0e;
   --warm:#f3cf87;
   display:flex;
-  background:var(--ink);
+  background:radial-gradient(ellipse at 53% 38%,#132338 0%,#0c141f 40%,var(--ink) 81%);
   min-height:clamp(640px,49vw,870px);
   padding:clamp(48px,5vw,95px) 0 clamp(36px,4vw,78px) 6%;
   border-bottom:1px solid #ffffff20;
@@ -14,7 +14,7 @@ main.memorial::before { content:none }
 .memorial .likeness {
   display:block;width:clamp(102px,8.5vw,148px);height:auto;aspect-ratio:1;
   margin:0 0 20px;border-radius:50%;background:#14263d;
-  box-shadow:0 0 28px #fbd28c30;
+  box-shadow:0 0 24px #fbd28c29,0 0 64px #eabb7520;
 }
 .memorial small {font:600 clamp(11px,.9vw,15px)/1.4 Arial;letter-spacing:.18em}
 .memorial small::before {width:28px;vertical-align:middle;margin-right:12px}
@@ -56,15 +56,23 @@ html:lang(ru) .memorial .lead,html:lang(ko) .memorial .lead,html:lang(ja) .memor
 .winter-card img {margin:0;aspect-ratio:1200/630;max-height:88svh;object-fit:contain}
 .winter-card button {position:absolute;right:6px;top:6px;background:#000a;border-radius:50%;width:44px;height:44px}
 .vigil {margin:0;position:absolute;inset:0;touch-action:pan-y pinch-zoom;isolation:isolate}
+/* Blend the photographs together, then feather the resulting view into the page. */
 .frames,.frames::after,.frames img {position:absolute;inset:0;width:100%;height:100%}
-.frames {overflow:hidden;z-index:-1;background:var(--ink)}
-.frames img {aspect-ratio:auto;border-radius:0;margin:0;object-fit:cover;opacity:0;transition:opacity 1.05s ease-in-out;user-select:none;object-position:50% var(--focus,52%)}
-.frames img.showing {opacity:1}
+.frames {overflow:hidden;z-index:-1;isolation:isolate}
+.frames > img,.station-scene {
+  opacity:0;transition:opacity 1.8s cubic-bezier(.4,0,.6,1);
+  mix-blend-mode:plus-lighter;
+}
+.frames img {aspect-ratio:auto;border-radius:0;margin:0;object-fit:cover;user-select:none;object-position:50% var(--focus,52%)}
+.frames img.showing,.station-scene.active {opacity:1}
 .frames .london-photo {--focus:87%}
 .frames .paris-photo {--focus:66%}
 .frames .brooklyn-photo {--focus:99%;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 94%,transparent)}
 .place time[hidden] {display:none}
-.frames::after {content:"";background:linear-gradient(90deg,var(--ink) 0%,#0e0e0ee0 10%,#0e0e0e7a 31%,transparent 55%),linear-gradient(0deg,#090a0bea,transparent 31%)}
+.frames::after {
+  content:"";pointer-events:none;
+  background:linear-gradient(to top,#070b12e6,#070b1259 16%,#070b1214 28%,transparent 41%);
+}
 .vigil figcaption {position:absolute;bottom:28px;right:6vw;left:27%;display:flex;align-items:center;justify-content:space-between;gap:10px;color:white;text-shadow:0 2px 6px #000}
 .place b,.place time {display:block}
 .place b {font:500 clamp(18px,1.55vw,28px)/1.2 Georgia,serif}
@@ -72,7 +80,7 @@ html:lang(ru) .memorial .lead,html:lang(ko) .memorial .lead,html:lang(ja) .memor
 .vigil-controls {display:flex;align-items:center;gap:0;flex-shrink:0}
 .vigil-controls button {min-width:44px;height:44px;border-radius:50%;transition:background .2s}
 .vigil-controls .dot {min-width:24px}
-.dot::before {content:"";height:7px;width:7px;border-radius:50%;background:#ffffff85;box-shadow:0 0 4px #0007}
+.dot::before {transition:background-color .55s,box-shadow .55s;content:"";height:7px;width:7px;border-radius:50%;background:#ffffff85;box-shadow:0 0 4px #0007}
 .dot[aria-pressed=true]::before {background:var(--warm);box-shadow:0 0 0 3px #edc47947}
 .forward svg {transform:rotate(180deg)}
 .vigil-controls .playback {border:1px solid #fffa;margin-left:10px}
@@ -97,7 +105,9 @@ html:lang(ru) .memorial .lead,html:lang(ko) .memorial .lead,html:lang(ja) .memor
   main.memorial {display:flex;flex-direction:column;min-height:0;padding:0 0 25px;align-items:stretch}
   .memorial .dedication {padding:0 5%;width:100%;max-width:none;text-align:center}
   .vigil {position:relative;inset:auto;order:-1;width:100%;height:clamp(285px,82vw,490px)}
-  .frames::after {background:linear-gradient(0deg,var(--ink) 0%,#0e0e0ebf 13%,transparent 37%)}
+  main.memorial {background:radial-gradient(ellipse 105% 54% at 50% 33%,#1b2d48,#101a28 51%,var(--ink) 100%)}
+  .frames {mask-image:linear-gradient(to top,transparent,#0003 8%,#000a 19%,#000f 30%,#000 46%)}
+  .frames::after {background:linear-gradient(to top,#050b17d9,transparent 30%)}
   .vigil figcaption {left:5%;right:5%;bottom:16px;gap:3px}
   .place b {font:600 14px/1.25 Arial;text-wrap:balance}
   .place time {font-size:11px;margin-top:3px}
@@ -133,21 +143,21 @@ html:lang(ru) .memorial .lead,html:lang(ko) .memorial .lead,html:lang(ja) .memor
   .place b {font-size:13px}
   .vigil-controls button {min-width:44px}
   .vigil-controls .playback {height:38px;min-width:38px;margin-left:6px}
-  .frames::after {background:linear-gradient(0deg,var(--ink),#0e0e0e91 24%,transparent 48%)}
 }
-@media(prefers-reduced-motion:reduce){.frames img,.station-scene{transition:none!important}}
+@media(prefers-reduced-motion:reduce){.frames img,.station-scene,.dot::before{transition:none!important}}
 
 /* All slides occupy the same frame. Scale the sign with the snowy illustration. */
 .station-scene {
-  position:absolute;inset:0;z-index:1;opacity:0;transition:opacity 1.05s ease-in-out;
-  background:linear-gradient(transparent 12%,#020e24 54%,var(--ink) 95%),
-             #020e24 url(winter.png) center top/max(230%,1100px) auto no-repeat;
+  position:absolute;inset:0;
+  background:linear-gradient(transparent 8%,#06132b 55%,#192d48 100%),
+             #020e24 url(winter.png) center top/max(230%,1150px) auto no-repeat;
 }
-.station-scene.active,.station-scene .holiday-photo {opacity:1}
 .station-art {
-  position:absolute;inset:auto 0 54px;width:100%;aspect-ratio:2;
+  --snow-fade:linear-gradient(transparent,#0005 7%,#000d 17%,#000 26%,
+                              #000 76%,#000e 86%,#0008 93%,transparent);
+  position:absolute;inset:auto 0 44px auto;width:100%;aspect-ratio:2;
   container-type:inline-size;
-  mask-image:linear-gradient(transparent,#000 7%,#000 91%,transparent);
+  mask-image:var(--snow-fade);
 }
 .station-sign {
   /* Place the left upright at (1246,565) on the 1774 × 887 scene horizon.
@@ -163,10 +173,16 @@ html:lang(ru) .memorial .lead,html:lang(ko) .memorial .lead,html:lang(ja) .memor
   main.memorial {padding-top:clamp(38px,3.5vw,75px);overflow:hidden}
   .memorial .actions {margin-top:24px}
   html:lang(en) .memorial .lead {line-height:clamp(31px,2.98vw,57px)}
-  .frames {left:31%;width:69%}
-  .station-scene {left:16%;mask-image:linear-gradient(90deg,transparent,#000 10%)}
-  html:lang(zh) .station-scene {left:23%}
-  .station-art {bottom:clamp(56px,5.2vw,92px)}
+  .frames {
+    left:31%;width:69%;
+    mask-image:linear-gradient(to right,transparent,#0002 9%,#0008 20%,#000d 34%,#000 54%);
+  }
+  .station-art {
+    width:84%;bottom:clamp(32px,3.2vw,60px);
+    mask-image:var(--snow-fade),linear-gradient(to right,transparent,#0008 3.5%,#000e 8%,#000 16%);
+    mask-composite:intersect;
+  }
+  html:lang(zh) .station-art {width:77%}
   .vigil figcaption {left:0;right:0;bottom:20px;justify-content:center;min-height:52px}
   .vigil .place {position:absolute;right:5%;max-width:26%;text-align:right}
   .vigil-controls {border-radius:32px;background:#04102399;padding:3px 5px;backdrop-filter:blur(5px)}

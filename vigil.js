@@ -30,6 +30,26 @@
       timer = setTimeout(() => show(current + 1), 7000)
     }
   }
+  let captionFade
+  function updateCaption(city, station) {
+    const name = caption.querySelector('b')
+    const date = caption.querySelector('time')
+    const replace = () => {
+      name.textContent = city
+      date.hidden = station
+    }
+    const opacity = getComputedStyle(caption).opacity
+    captionFade?.cancel()
+    if (motion.matches || !caption.animate || name.textContent === city) {
+      replace()
+      return
+    }
+    captionFade = caption.animate({opacity: [opacity, 0]}, {duration: 400, easing: 'ease-in'})
+    captionFade.onfinish = () => {
+      replace()
+      captionFade = caption.animate({opacity: [0, 1]}, {duration: 700, easing: 'ease-out'})
+    }
+  }
   async function show(index, manual = false) {
     const id = ++revision
     requested = (index + frames.length) % frames.length
@@ -49,10 +69,9 @@
         image.setAttribute('aria-hidden', String(j !== i))
         dots[j].setAttribute('aria-pressed', String(j === i))
       })
-      caption.querySelector('b').textContent = frame.dataset.city
       const station = frame.classList.contains('holiday-photo')
       scene.classList.toggle('active', station)
-      caption.querySelector('time').hidden = station
+      updateCaption(frame.dataset.city, station)
       break
     }
     schedule()
