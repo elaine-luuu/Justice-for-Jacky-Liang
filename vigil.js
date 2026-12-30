@@ -49,7 +49,9 @@
         dots[j].setAttribute('aria-pressed', String(j === i))
       })
       caption.querySelector('b').textContent = frame.dataset.city
-      caption.querySelector('time').hidden = frame.classList.contains('holiday-photo')
+      const station = frame.classList.contains('holiday-photo')
+      hero.classList.toggle('station', station)
+      caption.querySelector('time').hidden = station
       break
     }
     schedule()
@@ -93,6 +95,7 @@
       setTimeout(season, Math.min(remaining, 2147483647))
     } else if (frames[0].classList.contains('holiday-photo')) {
       if (card.open) card.close()
+      hero.classList.remove('station')
       frames.shift().remove()
       dots.shift().remove()
       dots.forEach((dot, i) => {
@@ -113,7 +116,6 @@
   window.addEventListener('pageshow', e => { if (e.persisted && Date.now() >= until) season() })
   season()
   if (winter.hidden) return
-  gallery.style.setProperty('--winter-image', 'url("' + frames[0].src + '")')
   if (frames[0].complete && !frames[0].naturalWidth) show(1)
   else {
     frames[0].addEventListener('error', () => show(1), {once:true})

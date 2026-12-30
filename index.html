@@ -69,7 +69,7 @@ html main .lead {
 #we4jacky a{display:block;width:fit-content;padding:.6rem 0;color:#f5d893;text-decoration:underline;text-underline-offset:.25em}
 #we4jacky a:hover,#we4jacky a:focus{color:white}
 </style>
-<link rel="stylesheet" href="./vigil.css?v=5">
+<link rel="stylesheet" href="./vigil.css?v=6">
 </head>
 <body>
 <!-- Square fallback for messaging clients that look for the first image. -->
@@ -83,18 +83,24 @@ html main .lead {
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&button.getAttribute('aria-expanded')==='true'){openMenu(false);button.focus()}})
 })()
 </script>
-<main class="memorial">
+<main class="memorial station">
   <div class="dedication">
-    <span class="likeness" role="img" aria-label="Jacky Liang 梁杰财"></span><small>In loving memory of</small><h1>Jacky Liang <span lang="zh">梁杰财</span></h1><p class="lead">He Was Just Trying to Get Home. <em>But he never made it home.</em></p>
+    <div class="titles">
+      <div class="photo-title"><span class="likeness" role="img" aria-label="Jacky Liang 梁杰财"></span><small>In loving memory of</small><h1>Jacky Liang <span lang="zh">梁杰财</span></h1></div>
+      <div class="station-title"><small>In remembrance</small><h1>Justice for<br><em>Jacky Liang</em></h1></div>
+    </div>
+    <p class="lead">He Was Just Trying to Get Home. <em>But he never made it home.</em></p>
     <div class="actions"><a class="btn gold" href="#we4jacky">We4Jacky</a><a class="btn" href="#petitions">Petitions</a><a class="index-button" href="#jacky-index"><svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 20h18M6 16v-5m6 5V4m6 12V8"/></svg><span lang="en">Jacky Index</span></a><a class="btn" href="#archive">Explore the Archive</a><a class="support">Support the Family</a></div>
-    <button class="winter-link" aria-label="Open Christmas card" aria-haspopup="dialog" hidden>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 1Q12 12 1 12Q12 12 12 23Q12 12 23 12Q12 12 12 1Z"/></svg>
-      <i lang="en">Merry Christmas, Jacky.</i> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
-    </button>
+    <div class="poster-slot">
+      <button class="winter-link" aria-label="View full poster" aria-haspopup="dialog" hidden>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+        View full poster
+      </button>
+    </div>
   </div>
   <figure class="vigil" aria-label="Memorial photos">
     <div class="frames">
-      <img class="holiday-photo showing" fetchpriority="high" src="./preview-winter-en.jpg" data-city="Christmas tribute" alt="Merry Christmas, Jacky. Everyone deserves to make it home safely." draggable="false">
+      <img class="holiday-photo showing" fetchpriority="high" src="./station-night.png" data-city="Christmas tribute" alt="Snow at Fort Hamilton Parkway, with a Christmas tree and a chef’s hat on a bench" draggable="false">
       <img aria-hidden="true" data-src="./0.jpg" data-city="Queens, New York" alt="Candles and flowers laid out on the pavement at a vigil" draggable="false">
       <img aria-hidden="true" data-src="./5.jpg" data-city="Manhattan" alt="People gather with placards outside the courthouse" draggable="false">
       <img aria-hidden="true" data-src="./13.jpg" data-city="Los Angeles" alt="Demonstrators hold a red banner and portraits of Jacky" draggable="false">
@@ -119,7 +125,7 @@ html main .lead {
     <img data-src="./preview-winter-en.jpg" alt="Merry Christmas, Jacky. Everyone deserves to make it home safely.">
   </dialog>
 </main>
-<script src="./vigil.js?v=3"></script>
+<script src="./vigil.js?v=4"></script>
 <section id="story"><small>Jacky’s Story</small>
 <p class="story-intro">He Was Just Trying to Get Home. <em>But he never made it home.</em></p>
 <p>On November 25, 2026, Jacky Jie Cai Liang, a 42-year-old Chinese immigrant and hardworking chef, was taking the subway home from work when he was violently attacked in Brooklyn, New York.</p><p>Nine days later, on December 4, he died from his injuries.</p><p>A family lost a loved one. A community lost a devoted one. An ordinary journey home ended in an irreversible tragedy.</p>

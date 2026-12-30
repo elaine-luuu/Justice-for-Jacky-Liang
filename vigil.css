@@ -38,16 +38,19 @@ html:lang(ru) .memorial .lead,html:lang(ko) .memorial .lead,html:lang(ja) .memor
 .memorial button {color:#fff6e4;background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;border:0;padding:0;touch-action:manipulation}
 .memorial button[hidden] {display:none}
 .memorial button:focus-visible,.memorial a:focus-visible {outline:2px solid var(--warm);outline-offset:2px}
-.memorial .winter-link {gap:10px;color:var(--warm);margin-top:24px;min-height:44px}
-.winter-link i {font:italic 700 23px/1.1 "Cormorant Garamond",Georgia,serif}
-.winter-link svg:first-child {width:17px;fill:currentColor}
-.winter-link svg:last-child {width:16px}
-.winter-link:hover i {color:white}
+.memorial .winter-link {
+  color:var(--warm);font:600 14px/1.3 Arial;gap:9px;min-height:44px;
+  padding:8px 16px;border-radius:30px;background:#061120ae;border:1px solid #fff6;
+}
+.winter-link:hover {color:white;border-color:white}
+.memorial .dedication .poster-slot {margin-top:24px;height:44px;pointer-events:none}
+.poster-slot button {pointer-events:auto}
+.poster-slot:has([hidden]) {display:none}
 .winter-card {width:min(96vw,1200px);max-width:96vw;padding:0;border:none;background:#06152b;border-radius:6px}
 .winter-card::backdrop {background:#040405ed}
 .winter-card img {margin:0;aspect-ratio:1200/630;max-height:88svh;object-fit:contain}
 .winter-card button {position:absolute;right:6px;top:6px;background:#000a;border-radius:50%;width:44px;height:44px}
-.vigil {margin:0;position:absolute;inset:0 0 0 31%;touch-action:pan-y pinch-zoom;isolation:isolate}
+.vigil {margin:0;position:absolute;inset:0;touch-action:pan-y pinch-zoom;isolation:isolate}
 .frames,.frames::after,.frames img {position:absolute;inset:0;width:100%;height:100%}
 .frames {overflow:hidden;z-index:-1;background:var(--ink)}
 .frames img {aspect-ratio:auto;border-radius:0;margin:0;object-fit:cover;opacity:0;transition:opacity 1.05s ease-in-out;user-select:none;object-position:50% var(--focus,52%)}
@@ -55,20 +58,6 @@ html:lang(ru) .memorial .lead,html:lang(ko) .memorial .lead,html:lang(ja) .memor
 .frames .london-photo {--focus:87%}
 .frames .paris-photo {--focus:66%}
 .frames .brooklyn-photo {--focus:99%;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 94%,transparent)}
-.frames .holiday-photo {
-  z-index:1;left:auto;right:0;width:82%;height:auto;aspect-ratio:1200/630;
-  top:calc(50% - 48px);transform:translateY(-50%);max-height:calc(100% - 96px);
-  object-fit:contain;object-position:center;
-  mask-image:linear-gradient(90deg,transparent,black 6%),linear-gradient(transparent,#000 6%,#000 94%,transparent);
-  mask-composite:intersect;
-}
-.frames::before {
-  content:"";position:absolute;inset:-28px;opacity:0;
-  background:var(--winter-image) right center / 82% 100% no-repeat;
-  filter:blur(28px) brightness(.58);
-  transition:opacity 1s;
-}
-.frames:has(.holiday-photo.showing)::before {opacity:1}
 .place time[hidden] {display:none}
 .frames::after {content:"";background:linear-gradient(90deg,var(--ink) 0%,#0e0e0ee0 10%,#0e0e0e7a 31%,transparent 55%),linear-gradient(0deg,#090a0bea,transparent 31%)}
 .vigil figcaption {position:absolute;bottom:28px;right:6vw;left:27%;display:flex;align-items:center;justify-content:space-between;gap:10px;color:white;text-shadow:0 2px 6px #000}
@@ -98,9 +87,6 @@ html:lang(ru) .memorial .lead,html:lang(ko) .memorial .lead,html:lang(ja) .memor
   main.memorial {display:flex;flex-direction:column;min-height:0;padding:0 0 25px;align-items:stretch}
   .memorial .dedication {padding:0 5%;width:100%;max-width:none;text-align:center}
   .vigil {position:relative;inset:auto;order:-1;width:100%;height:clamp(285px,82vw,490px)}
-  .frames .holiday-photo {width:100%;top:calc(50% - 35px);max-height:calc(100% - 70px);
-    mask-image:linear-gradient(transparent,#000 6%,#000 94%,transparent)}
-  .frames::before {background-size:100% 100%}
   .frames::after {background:linear-gradient(0deg,var(--ink) 0%,#0e0e0ebf 13%,transparent 37%)}
   .vigil figcaption {left:5%;right:5%;bottom:16px;gap:3px}
   .place b {font:600 14px/1.25 Arial;text-wrap:balance}
@@ -120,7 +106,8 @@ html:lang(ru) .memorial .lead,html:lang(ko) .memorial .lead,html:lang(ja) .memor
   .memorial .actions a:first-child {grid-column:auto}
   .memorial .actions .btn {min-width:0;padding:11px 4px;font-size:15px}
   .memorial .actions :is(a[href="#archive"],a.support) {font-size:14px;min-height:44px}
-  .memorial .winter-link {margin:8px auto 0}
+  .memorial .dedication .poster-slot {margin-top:8px}
+  .memorial .winter-link {margin:auto}
 }
 @media (max-width:365px) {
   .memorial .actions {grid-template-columns:1fr 1fr 74px;column-gap:5px}
@@ -138,4 +125,65 @@ html:lang(ru) .memorial .lead,html:lang(ko) .memorial .lead,html:lang(ja) .memor
   .vigil-controls .playback {height:38px;min-width:38px;margin-left:6px}
   .frames::after {background:linear-gradient(0deg,var(--ink),#0e0e0e91 24%,transparent 48%)}
 }
-@media(prefers-reduced-motion:reduce){.frames img,.frames::before{transition:none}}
+@media(prefers-reduced-motion:reduce){.frames img,.frames::after,.frames::before{transition:none!important}}
+
+/* Both titles share one grid cell to keep the controls still between slides. */
+.titles {display:grid}
+.titles > div {grid-area:1/1;align-self:center}
+.station-title,.station .photo-title {visibility:hidden}
+.station .station-title {visibility:visible}
+.station .dedication {text-align:center;text-shadow:0 2px 12px #020a18}
+.station .station-title small {color:#f4d28e}
+.station .station-title small::after {content:"";display:inline-block;width:28px;vertical-align:middle;margin-left:12px;border-top:1px solid}
+html .station .station-title h1 {color:#fffbf2;margin:18px auto 0}
+html:lang(en) .station .station-title h1 {font:normal clamp(60px,6.75vw,125px)/1.02 Georgia,serif;letter-spacing:-.045em}
+html:lang(en) .station .lead {font:400 clamp(20px,2vw,39px)/1.28 Georgia,serif}
+.station .station-title h1 em,.station .dedication .lead em {color:#f6d48d}
+.station .actions {justify-content:center}
+.station .actions .gold {text-shadow:none}
+.station .actions a[href="#petitions"] {background:#041023c9}
+.station .actions :is(a.support,a[href="#archive"]),.station .index-button span {text-shadow:0 1px 4px #030918,0 1px 9px #000}
+.frames::after {transition:opacity .65s}
+.station .frames::after {opacity:0}
+.station .place {visibility:hidden}
+@media(min-width:901px){
+  .memorial {overflow:hidden}
+  main.memorial.station {padding-left:0}
+  main.station .dedication {width:44.18%}
+  .station .dedication {margin-inline:auto}
+  .station .station-title {align-self:end}
+  html:lang(en) .memorial .lead {line-height:clamp(31px,2.98vw,57px)}
+  .frames img:not(.holiday-photo),.frames::after {left:31%;width:69%}
+  .frames .holiday-photo {object-fit:cover;object-position:center 64%}
+  @media (max-width:1499px) {
+    .frames .holiday-photo {height:auto;aspect-ratio:2;top:auto;bottom:0;mask-image:linear-gradient(transparent,#000 7%)}
+    .station .frames {background:#020e24 url(station-night.png) center top/210% auto no-repeat}
+  }
+  .frames::before {
+    content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;transition:opacity .8s;
+    background:radial-gradient(ellipse at 49% 49%,#020e24a6,transparent 64%),linear-gradient(0deg,#0611207a,transparent 13%)
+  }
+  .station .frames::before {opacity:1}
+  .vigil figcaption {left:0;right:0;bottom:20px;justify-content:center;min-height:52px}
+  .vigil .place {position:absolute;right:5%;max-width:26%;text-align:right}
+  .vigil-controls {border-radius:32px;background:#04102399;padding:3px 5px;backdrop-filter:blur(5px)}
+  .memorial .winter-link {position:absolute;bottom:24px;left:6vw}
+  .station .winter-link {left:auto;right:5vw;bottom:clamp(9px,calc(5vw - 36px),24px)}
+  @media (min-width:1934px) {
+    main.memorial {min-height:min(45vw,1080px)}
+    .frames .holiday-photo {max-width:2400px;margin:auto}
+  }
+}
+@media(max-width:900px){
+  .station .frames {background:linear-gradient(transparent 25%,#0e0e0e 85%),url(station-night.png) center top/max(240%,1050px) auto no-repeat,#020e24}
+  .frames .holiday-photo {
+    height:auto;aspect-ratio:2;top:auto;bottom:51px;background:none;
+    mask-image:linear-gradient(transparent,#000 7%,#000 90%,transparent)
+  }
+  .station .vigil figcaption {bottom:0;justify-content:center}
+  .station .vigil .place {position:absolute}
+  html:lang(en) .station .station-title h1 {font-size:clamp(44px,12vw,72px)}
+  html:lang(en) .station .lead {font-size:clamp(18px,5vw,30px)}
+  html:lang(en) .memorial .lead {line-height:clamp(26px,7.63vw,39.36px)}
+  .station .station-title h1 {line-height:1.12}
+}
