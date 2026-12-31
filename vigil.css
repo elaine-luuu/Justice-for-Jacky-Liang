@@ -28,7 +28,7 @@ html:lang(ru) .memorial .lead,html:lang(ko) .memorial .lead,html:lang(ja) .memor
 .memorial .lead em {color:inherit}
 .memorial .actions {display:grid;grid-template-columns:max-content max-content 94px;align-items:center;gap:8px 12px;margin:32px 0 0;max-width:100%}
 .memorial .actions .btn {padding:15px clamp(20px,2vw,44px);min-width:145px}
-.memorial .actions :is(a[href="#archive"],a.support) {padding:6px 0;min-height:40px;font:normal 15px/1.4 Arial;color:#eee6d8;border:0;min-width:0}
+.memorial .actions a[href="#archive"] {grid-column:1 / span 2;padding:6px 0;min-height:40px;font:normal 15px/1.4 Arial;color:#eee6d8;border:0;min-width:0}
 .memorial .actions .index-button {
   position:relative;display:grid;place-items:center;justify-self:center;
   width:46px;height:46px;min-width:46px;min-height:46px;
@@ -99,7 +99,7 @@ html:lang(ru) .memorial .lead,html:lang(ko) .memorial .lead,html:lang(ja) .memor
 @media (min-width:901px) and (max-width:1050px) {
   .memorial .actions {grid-template-columns:13vw 13vw 86px;column-gap:6px}
   .memorial .actions .btn:nth-child(-n+2) {min-width:0;padding-inline:6px}
-  .memorial .actions :is(a[href="#archive"],a.support),.index-button span {font-size:13px}
+  .memorial .actions a[href="#archive"],.index-button span {font-size:13px}
 }
 @media (max-width:900px) {
   main.memorial {display:flex;flex-direction:column;min-height:0;padding:0 0 25px;align-items:stretch}
@@ -125,14 +125,14 @@ html:lang(ru) .memorial .lead,html:lang(ko) .memorial .lead,html:lang(ja) .memor
   .index-button span {top:calc(100% + 5px);line-height:44px;font-size:13px}
   .memorial .actions a:first-child {grid-column:auto}
   .memorial .actions .btn {min-width:0;padding:11px 4px;font-size:15px}
-  .memorial .actions :is(a[href="#archive"],a.support) {font-size:14px;min-height:44px}
+  .memorial .actions a[href="#archive"] {font-size:14px;min-height:44px}
   .memorial .dedication .poster-slot {margin-top:8px}
   .memorial .winter-link {margin:auto}
 }
 @media (max-width:365px) {
   .memorial .actions {grid-template-columns:1fr 1fr 74px;column-gap:5px}
   .memorial .actions .btn {font-size:14px;padding-inline:2px}
-  .memorial .actions :is(a[href="#archive"],a.support) {font-size:13px}
+  .memorial .actions a[href="#archive"] {font-size:13px}
   .index-button span {font-size:12px}
 }
 @media (max-width:535px) {
